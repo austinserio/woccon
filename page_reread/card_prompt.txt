@@ -1,0 +1,29 @@
+These are photographs of a linguist's index cards on the Catawba language, handwritten in the 1940s. One image is one card.
+Write down EVERYTHING on the card, not only the headword: every verb form, sentence, small note, bracket, later addition, date and initials.
+
+Write one line for each thing on the card, in the order it stands there, starting with one of these labels:
+HEAD   form = English          the headword and its meaning (keep (1), (2), (n.) and so on in the English)
+FORM   form = English          any other form with its meaning. If the meaning is missing or only a ditto or a number, write what is there, or nothing after =
+SENT   sentence = English      a sentence or phrase of several words
+OTHER  source: form = English  a form he copies from someone else (Gatschet, Speck, Lieber and so on)
+NOTE   text                    any remark, cross-reference, synonym, grammar label (Weak Verb), boxed text
+WHO    text                    initials, names and dates of speakers, exactly as written (SB, BH, '46), usually at the right edge
+Two people spoke these words, Sally Brown (SB) and Bob Harris (BH), and who said what matters. When initials, a name or a date stand beside ONE form rather
+than at the edge for the whole card, end that form's line with them in braces, as written: FORM abc = paddle {Bob Harris '46}
+Don't work out a speaker the card doesn't show: no braces if it isn't clear which form they belong to; write a WHO line instead.
+Struck-out writing goes in [struck: ...]. A later addition in other ink: put [added] at the end of the line. Ignore plain ticks and the underlining of words.
+
+Copy exactly what the ink shows. Never correct, normalize, modernize, complete or guess a word, and never make a form agree with another on the card
+or with another card: the differences between them are what we need. If a mark or letter can't be made out, write [?] in its place.
+Reproduce every mark on the Catawba words. Use exactly these characters:
+- glottal stop (a raised or full-size question mark without its dot)     ʔ
+- raised dot after a vowel (length)                                      ·
+- hook below a vowel (nasal)                                             ą ę į ǫ ų   (don't mistake the underline for a hook)
+- small capital A, a vowel of its own, different from a                  ᴀ
+- upside-down e                                                          ə
+- open o                                                                 ɔ
+- c, s or z with a háček                                                 č š ž
+- acute accent                                                           á, also ᴀ́ ə́
+- a dot written over or through a vowel, or a letter written over another   transcribe the final letter, and add a NOTE line saying so
+Look under every vowel for a hook, over every vowel for an accent, and after every syllable for raised marks: they are small.
+If a card is blank write [blank]. The number printed or stamped by the archive is not part of the card.

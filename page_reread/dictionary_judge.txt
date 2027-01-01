@@ -1,0 +1,10 @@
+Two people transcribed pages of a handwritten Catawba dictionary (photographs in pages/). ASK.txt lists every line where they differ, as A and B, with the page it is on.
+For each one find the line on the page, enlarge it (crop and scale it up 4 times or more), and decide what the ink shows. A and B are in random order; either may be
+right, or both wrong, so read the ink first and then compare. "(nothing)" means that reader has no such line: is it on the page, and not already covered by another line?
+
+Write ANSWERS.txt with one line for each number, in full, in the same format as A and B, and nothing else:
+7. FORM he bit | mąbe′’be′’ | mąBAY’BAY’
+Write "7. (nothing)" if the line should be left out. End the line with " ?" if the ink leaves real doubt. Where the two only divide or label the same text differently,
+follow the rules below. If you must choose between equal ways of writing the same ink, take A. Look at several crops in one message where you can.
+Keep crops and any script inside this folder (other readers share the scratchpad) and delete them at the end. Use only this folder; don't open keyed.json.
+When all numbers have an answer, reply with one line: how many, and how many marked " ?".

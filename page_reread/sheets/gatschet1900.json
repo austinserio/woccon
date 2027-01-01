@@ -1,0 +1,89 @@
+{
+  "id": "gatschet1900",
+  "title": "Gatschet, Grammatic Sketch of the Catawba Language (American Anthropologist, 1900)",
+  "source_description": "pages of a 1900 journal article (American Anthropologist) describing the Catawba language",
+  "layout_note": "The text is English prose in roman type; Catawba words and phrases are printed in italics, usually followed by their English meaning, and are often run into the sentence. Transcribe the whole strip, English and Catawba alike, keeping line breaks as printed. Running page headers (author, journal, page number) and footers are part of the strip. A word broken by a hyphen at the end of a line: copy it as printed, hyphen included.",
+  "marks": [
+    [
+      "acute accent over a vowel (stress)",
+      "á é í ó ú ý"
+    ],
+    [
+      "grave accent over a vowel",
+      "à è ì ò ù"
+    ],
+    [
+      "macron over a vowel (long)",
+      "ā ē ī ō ū"
+    ],
+    [
+      "breve over a vowel (short / neutral)",
+      "ă ĕ ĭ ŏ ŭ"
+    ],
+    [
+      "circumflex or small cap over a vowel (â; Gatschet's 'hollow' i and u)",
+      "â î û"
+    ],
+    [
+      "two dots over a vowel (umlaut)",
+      "ä ö ü"
+    ],
+    [
+      "two marks on one vowel (e.g. a breve with an acute)",
+      "both on the vowel, in the order printed, e.g. ĕ́"
+    ],
+    [
+      "small raised n after a vowel (nasal)",
+      "ⁿ"
+    ],
+    [
+      "small raised c (epenthetic h)",
+      "ᶜ"
+    ],
+    [
+      "straight slanted raised tick (stress), after a vowel that already carries another mark, e.g. nĕ'pa, dĕpä'ⁿ, dürubî'",
+      "'"
+    ],
+    [
+      "CURLED raised mark, shaped like a comma, e.g. pitchin’, k’ré, ’honhire, atché’hre (a different mark from the straight tick)",
+      "’ (U+2019)"
+    ],
+    [
+      "Greek chi / gamma used as letters",
+      "χ γ"
+    ],
+    [
+      "other superscript letters",
+      "Unicode superscripts where they exist, otherwise ^ + letter"
+    ]
+  ],
+  "folds": [
+    [
+      "ǝ",
+      "ə"
+    ],
+    [
+      "ɑ",
+      "a"
+    ],
+    [
+      "ı",
+      "i"
+    ]
+  ],
+  "apostrophe_class": "'ʼʾ′´`‘",
+  "legacy_ocr_fixes": [],
+  "calibration": {
+    "min_key_exact": 0.95,
+    "min_double_read_agreement": 0.9,
+    "min_key_entries": 15
+  },
+  "symbol_key": {
+    "source": "Gatschet 1900, pp. 527-530 (PDF pp. 3-5): vowels, consonants and accent",
+    "vowels": "u, o, a, e, i with lengths ū, ō; neutral vowels ĕ and â (â between a and o, as in English all); umlauts ä ö ü (óma himself, túhö small, dürûbi iron); hollow î and û",
+    "nasal": "nasalization written with a raised n: iⁿti, nĕ'paⁿ, nepáⁿ",
+    "consonants": "k g χ; tch, dsh (j), sh, y; t d (nd) s n ⁿ; p b w v m mb; r; h, written ᶜ when epenthetic (nuᶜtú thorny)",
+    "accent": "acute accent marks stress; a raised tick after a syllable (nĕ'pa, dĕ'pa) marks the accent on the 'urvocal' ĕ",
+    "curled_mark": "A comma-shaped raised mark his key does not explain. It is not the stress tick and not the raised c: káᶜne and k’ré look different in print. Confirmed curled by a human check on 4 words and checked on every occurrence the readers found, Dec 28 2026. Meaning unknown."
+  }
+}

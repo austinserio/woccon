@@ -1,0 +1,26 @@
+{
+  "id": "speck1913",
+  "title": "Speck, Some Catawba Texts and Folk-Lore (1913)",
+  "source_description": "pages of a 1913 journal article of Catawba texts",
+  "layout_note": "Most pages print a line of Catawba words with a line of smaller English glosses under it (sometimes two or three lines of gloss); some pages have numbered notes, where Catawba forms are in italics and glosses in small capitals, and plain English text. Keep each Catawba line followed by its English gloss lines, with spacing so each Catawba word stays roughly above its gloss. The italic a is an ordinary a. Small raised numbers after a Catawba word are references to the notes, not part of the word: write them as ^ + number (hitc^10). A Catawba word divided by a hyphen at the end of a line: leave it divided, with the hyphen, as printed.",
+  "marks": [
+    ["stress accent printed over a vowel", "á é í ó ú"],
+    ["stress accent printed after a vowel that already has another mark (a slanting tick)", "′ (U+2032)"],
+    ["glottal stop: a small raised sign like a tiny 3 turned round, or a tiny epsilon", "ᵋ (U+1D4B)"],
+    ["aspiration: a small raised comma shaped like a 6, open to the right, often after t, p or k", "ʽ (U+02BD)"],
+    ["raised small n (the vowel before it is nasal)", "ⁿ"],
+    ["bar over a vowel (long)", "ā ē ī ō ū"],
+    ["two dots over e", "ë"],
+    ["hat over a", "â"],
+    ["n with a tilde", "ñ"],
+    ["small capital E inside a Catawba word (short obscure vowel)", "ᴇ (U+1D07); with an accent, ᴇ́"],
+    ["small capital A inside a Catawba word (like u in sun)", "ᴀ (U+1D00); with an accent, ᴀ́"]
+  ],
+  "folds": [["ı", "i"], ["ʿ", "ʽ"], ["‘", "ʽ"], ["ɛ", "ᵋ"], ["ᵉ", "ᵋ"]],
+  "apostrophe_class": "′'’´`",
+  "legacy_ocr_fixes": [],
+  "calibration": {"min_key_exact": 0.95, "min_double_read_agreement": 0.90, "min_key_entries": 15},
+  "symbol_key": {"source": "Speck 1913, Phonetic key, Journal of American Folk-Lore 26: 319-320 (copy in data/archives/other_libraries/speck1913.pdf)",
+    "ᵋ": "glottal stop, fairly strong", "ʽ": "aspiration following stop; vowels followed by aspiration", "c": "like English sh", "tc": "like English ch", "x": "soft palatal spirant surd",
+    "′": "stress, over the vowel; after it when the vowel has another mark", "aⁿ": "nasalized, long when marked āⁿ", "ᴇ": "short obscure vowel", "ᴀ": "like u in sun", "â": "as in English fall", "ē": "like a in may", "ë": "long open e"}
+}

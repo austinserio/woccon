@@ -1,0 +1,18 @@
+{
+  "id": "voorhis1984",
+  "title": "Voorhis, Catawba Morphology in the Texts of Frank Speck and of Matthews and Red Thunder Cloud (1984)",
+  "source_description": "pages of a typewritten paper listing Catawba stems and endings",
+  "layout_note": "Catawba forms are underlined; do not write the underlining. Each entry is a form, an English meaning in quotation marks and text references in brackets; copy all of it, digits included. Keep table columns apart with | and keep empty cells.",
+  "marks": [
+    ["the letter v standing for a vowel (like u in cut), exactly as typed", "v"],
+    ["hook (ogonek) drawn below a vowel, also below v and on the underlining", "letter + U+0328, e.g. ą ę į ǫ ų v̨"],
+    ["typed question mark standing for a glottal stop inside or after a form", "ʔ"],
+    ["colon after a vowel (length)", ":"],
+    ["upside-down e", "ə (U+0259)"],
+    ["s with a háček", "š"]
+  ],
+  "folds": [["ǝ", "ə"], ["ı", "i"], ["?", "ʔ"]],
+  "apostrophe_class": "'’′´`‘",
+  "legacy_ocr_fixes": [],
+  "calibration": {"min_key_exact": 0.95, "min_double_read_agreement": 0.90, "min_key_entries": 15}
+}

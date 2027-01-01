@@ -1,0 +1,27 @@
+{
+  "id": "taukchiray",
+  "title": "Taukchiray, handwritten Catawba dictionary (APS Mss. Coll. 97)",
+  "source_description": "one Catawba form, often with its respelling beside it, cut from a handwritten dictionary page",
+  "layout_note": "The Catawba form stands first; a respelling for English readers, with the stressed part in capitals, may follow it.",
+  "marks": [
+    ["ordinary a: one closed loop with a straight stem at its right", "a"],
+    ["curled a, one stroke whose ends cross at the right like a fish tail", "ɑ"],
+    ["hook below a vowel", "letter + U+0328, e.g. ą ę į ǫ ų ɑ̨"],
+    ["one hook below a doubled ee or oo in the respelling (it stands between the two)", "hook typed under the first: ęe ǫo"],
+    ["slanting tick over or after a vowel (stress)", "′ after the vowel, e.g. a′"],
+    ["raised dot after a vowel (length)", "·"],
+    ["raised comma curled like a 9", "’"],
+    ["raised comma curled like a 6", "‘"],
+    ["raised question mark", "ʔ"],
+    ["raised exclamation mark", "!"],
+    ["short and long marks, hat or two dots above a vowel", "ă ā â ä"],
+    ["upside-down e", "ə (U+0259), capital Ǝ"],
+    ["small raised n", "ⁿ"],
+    ["n with a tail", "ŋ"],
+    ["single letter underlined", "letter + U+0331, e.g. e̱"]
+  ],
+  "folds": [["á", "a′"], ["é", "e′"], ["í", "i′"], ["ó", "o′"], ["ú", "u′"], ["\u0301", "′"], ["ǝ", "ə"]],
+  "apostrophe_class": "'’´`‘",
+  "legacy_ocr_fixes": [],
+  "calibration": {"min_key_exact": 0.95, "min_double_read_agreement": 0.90, "min_key_entries": 15}
+}

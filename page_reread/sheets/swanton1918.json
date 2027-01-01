@@ -1,0 +1,20 @@
+{
+  "id": "swanton1918",
+  "title": "Swanton, Catawba Notes (1918)",
+  "source_description": "pages of a 1918 journal article in English with Catawba words set in it",
+  "layout_note": "Plain English prose with Catawba words printed in the same roman type, often in parentheses, before a comma, or at the start of a paragraph. Latin plant names are in italics. The marks to watch are on the Catawba words. The scan has stray specks: a speck is not a mark unless it sits where a mark would and looks like the same mark elsewhere on the page. A Catawba word divided by a hyphen at the end of a line: leave it divided, with the hyphen, as printed.",
+  "marks": [
+    ["bar over a vowel (long)", "ā ē ī ō ū"],
+    ["hat over a vowel", "â ô û"],
+    ["raised small n (the vowel before it is nasal)", "ⁿ"],
+    ["dot under a vowel", "ạ ẹ ọ"],
+    ["hook under a vowel, open to one side", "ą ę ǫ"],
+    ["curve over a vowel", "ă ĕ"],
+    ["two dots over a vowel", "ä ö"],
+    ["apostrophe or tick after a vowel or word", "’"]
+  ],
+  "folds": [["ı", "i"]],
+  "apostrophe_class": "′'’´`",
+  "legacy_ocr_fixes": [],
+  "calibration": {"min_key_exact": 0.95, "min_double_read_agreement": 0.90, "min_key_entries": 15}
+}

@@ -1,0 +1,26 @@
+{
+  "id": "lieber1858",
+  "title": "Lieber, Vocabulary of the Catawba Language (1858)",
+  "source_description": "pages of an 1858 pamphlet giving a Catawba vocabulary in English-style spelling, with remarks on grammar and pronunciation",
+  "layout_note": "Catawba words are spelt with English letters, split into syllables by hyphens, with short and long marks over vowels; they are usually in italics in the prose and in roman type in the lists. Keep every hyphen exactly as printed, including a hyphen at the end of a line where a word continues on the next line. Vocabulary lists are printed in two columns of 'English, Catawba.' entries: transcribe each printed line across the page, writing the left-column entry, then ' || ', then the right-column entry. Copy the running header and page number if they are in the strip. Old print: the long s does not occur here; read ſ as s only if you see it.",
+  "marks": [
+    ["breve (short mark, a small cup) over a vowel", "ă ĕ ĭ ŏ ŭ"],
+    ["macron (long mark, a small bar) over a vowel", "ā ē ī ō ū"],
+    ["two marks over one vowel or a mark over a double letter (e.g. oŏ, aā)", "put each mark on the letter it is printed over"],
+    ["two dots over a vowel", "ä ë ö ü"],
+    ["acute / grave accent over a vowel", "á à"],
+    ["syllable hyphen", "- (keep every one)"]
+  ],
+  "folds": [["ǝ", "ə"], ["ɑ", "a"], ["ı", "i"]],
+  "apostrophe_class": "'’′´`‘",
+  "legacy_ocr_fixes": [],
+  "calibration": {"min_key_exact": 0.95, "min_double_read_agreement": 0.90, "min_key_entries": 15},
+  "symbol_key": {
+    "source": "Lieber 1858, p. 6 (PDF p. 12): remarks on pronunciation",
+    "ch / tch": "ch spells one sound; tch is the sound in English 'cheese' (i-tch-weh pine, tri-tchick-neh plum)",
+    "u": "a peculiar u (he-hun screech-owl); short u as German 'kuss' (cus corn); broad u as in sook house",
+    "a": "frequently very broad (a-ge-raap they; hoo-kaat now; haap up)",
+    "ai": "rare, a passage from broad a to e (cai-yah turtle)",
+    "marks": "breves and macrons over vowels mark short and long; hyphens divide syllables"
+  }
+}

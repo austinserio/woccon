@@ -1,0 +1,354 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Look and rules: docs/PANEL_DESIGN.md. Three layers: page, card, raised tile. */
+@layer base {
+  html {
+    -webkit-text-size-adjust: 100%;
+  }
+  body {
+    margin: 0;
+    @apply bg-render-canvas text-render-text font-sans antialiased;
+  }
+
+  ::selection {
+    @apply bg-white/20 text-white;
+  }
+
+  :focus-visible {
+    outline: 2px solid #7bedd8;
+    outline-offset: 2px;
+  }
+
+  input[type="checkbox"] {
+    @apply h-[18px] w-[18px] shrink-0;
+    accent-color: #3fbfa7;
+  }
+
+  summary {
+    list-style: none;
+    cursor: pointer;
+  }
+  summary::-webkit-details-marker {
+    display: none;
+  }
+}
+
+@layer components {
+  .panel-card {
+    @apply rounded-2xl border border-water-sky/[0.13] bg-water-abyss/[0.28] transition-colors duration-200 hover:border-water-sky/25;
+  }
+  /* The one thing a page is about: deepest blue, with <Water /> along its foot */
+  .hero {
+    @apply relative isolate overflow-hidden rounded-3xl border border-water-sky/20 bg-gradient-to-b from-water-abyss/90 to-water-abyss/40
+      px-5 pb-20 pt-6 sm:px-8 sm:pt-8;
+  }
+  /* Clear panels for reading, over a soft glow */
+  .glass {
+    @apply rounded-2xl border border-water-ice/20 bg-gradient-to-b from-water-sky/[0.14] to-water-sky/[0.04] backdrop-blur-xl;
+    box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.1);
+  }
+  /* A short note over the page: dark frosted glass, so what is under it only shows as a blur */
+  .glass-tip {
+    @apply absolute z-40 m-0 text-left font-sans text-sm leading-5 text-render-text;
+    width: max-content;
+    max-width: min(360px, calc(100vw - 32px));
+    padding: 12px 16px;
+    border: 1px solid rgba(255, 255, 255, 0.14);
+    border-radius: 12px;
+    background: rgba(0, 0, 0, 0.78);
+    -webkit-backdrop-filter: blur(16px);
+    backdrop-filter: blur(16px);
+    box-shadow: 0 4px 24px rgba(0, 0, 0, 0.3), inset 0 1px 0 rgba(255, 255, 255, 0.05);
+  }
+  /* The chat page. Same dark frosted glass; sizes are docs/PANEL_DESIGN.md, "Chat". It floats over <PageWater />, so the wave shows round it and,
+     blurred, through it. On a phone only a thin edge of water is left. */
+  .chat-panel {
+    @apply relative -mx-2.5 -my-[18px] flex flex-col rounded-[20px] border border-white/[0.14] p-4 text-render-text;
+    height: calc(100dvh - 76px);
+    background: rgba(0, 0, 0, 0.78);
+    -webkit-backdrop-filter: blur(16px);
+    backdrop-filter: blur(16px);
+    box-shadow: 0 4px 24px rgba(0, 0, 0, 0.3), inset 0 1px 0 rgba(255, 255, 255, 0.05);
+  }
+  /* The phone bar and menu, and the side menu on a page with <PageWater />: the same glass, edge to edge */
+  .glass-nav {
+    border-color: rgba(255, 255, 255, 0.14);
+    background: rgba(0, 0, 0, 0.78);
+    -webkit-backdrop-filter: blur(16px);
+    backdrop-filter: blur(16px);
+  }
+  .phone-water {
+    @apply pointer-events-none fixed inset-x-0 top-0 z-20 bg-render-canvas lg:hidden;
+  }
+  /* The 56px bar has no line under it: its last 16px fade out, and so does what scrolls under it */
+  .phone-water-bar {
+    @apply h-16;
+    -webkit-mask-image: linear-gradient(#000 calc(100% - 16px), transparent);
+    mask-image: linear-gradient(#000 calc(100% - 16px), transparent);
+  }
+  .phone-menu {
+    -webkit-mask-image: linear-gradient(transparent, #000 16px);
+    mask-image: linear-gradient(transparent, #000 16px);
+  }
+  /* On a phone the glass is clearer, so its words are the brightest */
+  @media (max-width: 1023px) {
+    .glass-nav {
+      background: rgba(0, 0, 0, 0.45);
+    }
+    .over-water :is(a, p) {
+      @apply text-render-text;
+    }
+  }
+  /* The form on a sign-in screen, floating on the water */
+  .sign-in-card {
+    @apply relative w-full max-w-md rounded-[20px] border border-white/[0.14] p-8;
+    background: rgba(0, 0, 0, 0.78);
+    -webkit-backdrop-filter: blur(16px);
+    backdrop-filter: blur(16px);
+    box-shadow: 0 4px 24px rgba(0, 0, 0, 0.3), inset 0 1px 0 rgba(255, 255, 255, 0.05);
+  }
+  .chat-title {
+    @apply m-0 font-display text-[22px] font-medium leading-[33px] tracking-[-0.55px];
+  }
+  .chat-log {
+    @apply -mx-4 mt-3 flex min-h-0 flex-1 flex-col gap-3 overflow-y-auto overscroll-contain border-t border-white/[0.08] px-4 pb-4 pt-4
+      focus-visible:outline-none;
+  }
+  .chat-msg {
+    @apply flex flex-col gap-2 rounded-[18px] border px-5 py-4;
+  }
+  .chat-msg-us {
+    @apply max-w-[92%] self-start border-water-sky/50 bg-water-sky/[0.08];
+  }
+  .chat-msg-you {
+    @apply max-w-[85%] self-end border-white/10 bg-white/[0.06];
+  }
+  .chat-msg-label {
+    @apply font-mono text-[11px] font-medium uppercase leading-6 tracking-[0.14em] text-water-sky;
+  }
+  .chat-msg-word strong {
+    @apply text-lg font-semibold leading-[26px] text-woccon;
+  }
+  .chat-text {
+    @apply m-0 whitespace-pre-line text-[15px] leading-[26px] [overflow-wrap:anywhere];
+  }
+  .chat-status {
+    @apply m-0 text-sm leading-5 text-white/60;
+  }
+  .chat-foot {
+    @apply -mx-4 flex flex-col gap-3 border-t border-white/[0.08] px-4 pt-4;
+  }
+  .chat-chip {
+    @apply inline-flex min-h-[44px] items-center rounded-full border border-white/50 px-4 text-xs font-semibold leading-6 text-render-text
+      transition-colors duration-200 hover:border-water-ice hover:bg-white/5 disabled:opacity-60 sm:min-h-[32px];
+  }
+  .chat-input {
+    @apply min-h-[44px] min-w-0 flex-1 resize-none rounded-[18px] border border-transparent bg-white/5 px-4 py-[11px] text-base leading-5
+      text-render-text placeholder:text-white/40 focus:border-water-teal focus:outline-none sm:text-sm sm:leading-5;
+    max-height: 120px;
+  }
+  .chat-hint {
+    @apply m-0 text-xs leading-4 text-render-muted;
+  }
+  .chat-hint a {
+    @apply underline hover:text-white;
+  }
+  @media (min-width: 1024px) {
+    .chat-panel {
+      @apply mx-auto my-0 max-w-[760px] p-[22px];
+      height: calc(100dvh - 96px);
+    }
+    .chat-log {
+      @apply -mx-[22px] mt-4 px-[22px];
+    }
+    .chat-foot {
+      @apply -mx-[22px] px-[22px];
+    }
+  }
+  /* "Ask about this": the chat over the page it was asked from */
+  .ask-window {
+    @apply m-auto w-[calc(100vw-20px)] max-w-[640px] border-0 bg-transparent p-0;
+    max-height: none;
+  }
+  .ask-window::backdrop {
+    background: rgba(0, 0, 0, 0.35);
+  }
+  .ask-window .chat-panel {
+    @apply m-0;
+    height: min(680px, calc(100dvh - 20px));
+  }
+  .ask-window .chat-title {
+    @apply font-sans first-letter:uppercase [overflow-wrap:anywhere];
+  }
+  /* Raised: something you open */
+  .tile {
+    @apply rounded-2xl border border-water-sky/20 bg-gradient-to-b from-water-abyss/75 to-water-abyss/35
+      transition-colors duration-200 hover:border-water-teal/60;
+  }
+
+  /* A word waiting for review: the top edge says whose it is */
+  .word-top {
+    border-top-width: 3px;
+  }
+  .word-grid {
+    @apply grid grid-flow-row-dense gap-4 sm:grid-cols-2;
+  }
+  /* One opened tile must not stretch its neighbours */
+  .word-grid:has([aria-expanded="true"]) {
+    align-items: start;
+  }
+  .word-grid > li {
+    @apply min-w-0;
+  }
+
+  .btn-primary,
+  .btn-secondary,
+  .btn-ghost,
+  .btn-text,
+  .btn-danger,
+  .btn-success {
+    @apply inline-flex min-h-[36px] items-center justify-center gap-2 rounded-full px-4 py-1.5 font-display text-sm font-medium
+      transition-colors duration-200 disabled:pointer-events-none disabled:opacity-50;
+  }
+  .btn-primary {
+    @apply bg-water-teal px-5 text-water-ink hover:bg-water-mint;
+  }
+  .btn-secondary {
+    @apply bg-water-deep/30 text-render-text hover:bg-water-deep/50;
+  }
+  .btn-ghost {
+    @apply text-render-muted hover:bg-white/5 hover:text-render-text;
+  }
+  /* Words only, so its left edge lines up with the text around it */
+  .btn-text {
+    @apply px-0 text-render-muted hover:text-render-text;
+  }
+  .btn-danger {
+    @apply bg-water-blue/15 text-water-blue hover:bg-water-blue/25;
+  }
+  .btn-success {
+    @apply bg-water-teal px-5 text-water-ink hover:bg-water-mint;
+  }
+
+  .input-field {
+    @apply w-full min-w-0 rounded-xl border border-water-sky/20 bg-water-abyss/30 px-4 py-2.5 text-sm text-render-text
+      placeholder:text-render-subtle transition-colors duration-200
+      focus:border-render-accent focus:outline-none;
+  }
+  select.input-field {
+    @apply appearance-none truncate bg-no-repeat pr-10;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20' fill='%23a6a6a6'%3E%3Cpath fill-rule='evenodd' d='M5.23 7.21a.75.75 0 0 1 1.06.02L10 11.17l3.71-3.94a.75.75 0 1 1 1.08 1.04l-4.25 4.5a.75.75 0 0 1-1.08 0l-4.25-4.5a.75.75 0 0 1 .02-1.06Z' clip-rule='evenodd'/%3E%3C/svg%3E");
+    background-position: right 0.75rem center;
+    background-size: 1.1rem;
+  }
+  select.input-field option {
+    @apply bg-render-surface text-render-text;
+  }
+
+  /* Where you are: the views of one page, in one blue rail. Scrolls sideways if a phone can't fit it. */
+  .tab-strip {
+    @apply inline-flex max-w-full gap-1 overflow-x-auto overflow-y-hidden rounded-full border border-water-sky/20 bg-water-abyss/40 p-1;
+    scrollbar-width: none;
+  }
+  .tab-strip::-webkit-scrollbar {
+    display: none;
+  }
+  .tab-link {
+    @apply inline-flex min-h-[40px] shrink-0 items-center gap-2 whitespace-nowrap rounded-full px-4 font-display text-[15px]
+      text-render-muted transition-colors duration-200 hover:text-render-text sm:px-5;
+  }
+  .tab-link-active {
+    @apply bg-water-tide font-medium text-white hover:text-white;
+  }
+  .tab-link-active .count-pill {
+    @apply bg-white/20 text-white;
+  }
+
+  /* What you are looking at inside it: black and white, so it never competes with the rail */
+  .pill-tab {
+    @apply inline-flex min-h-[34px] items-center gap-1.5 whitespace-nowrap rounded-full border px-3.5 py-1 font-display text-sm
+      transition-colors duration-200;
+  }
+  .pill-tab-active {
+    @apply border-white bg-white font-medium text-black;
+  }
+  .pill-tab-inactive {
+    @apply border-white/20 bg-black/40 text-render-muted hover:border-white/45 hover:text-render-text;
+  }
+  .count-pill {
+    @apply inline-flex min-w-[1.4rem] items-center justify-center rounded-full bg-water-deep/35 px-2 font-mono text-[11px]
+      leading-5 text-render-text;
+  }
+  .pill-tab .count-pill {
+    @apply bg-white/10;
+  }
+  .pill-tab-active .count-pill {
+    @apply bg-black/10 text-black;
+  }
+
+  .nav-link {
+    @apply relative flex min-h-[40px] items-center justify-between gap-2 rounded-lg py-2 pl-5 pr-2 font-display text-[15px]
+      text-render-muted transition-colors duration-200 hover:text-render-text;
+  }
+  .nav-link-active {
+    @apply font-medium text-render-text;
+  }
+  .nav-label {
+    @apply relative;
+  }
+  .nav-link-active .nav-label::before {
+    content: "";
+    @apply absolute -left-4 top-1/2 h-1.5 w-1.5 -translate-y-1/2 rounded-full bg-render-accent;
+  }
+
+  /* The phone menu: names centred, each row a full-width target, and a count beside its name without moving it */
+  .phone-nav a {
+    @apply grid min-h-[52px] shrink-0 grid-cols-[1fr_auto_1fr] px-0 text-xl;
+  }
+  .phone-nav .nav-label {
+    @apply col-start-2;
+  }
+  .phone-nav .count-pill {
+    @apply justify-self-start;
+  }
+
+  .badge {
+    @apply inline-flex items-center rounded-full px-2.5 py-0.5 text-xs font-medium;
+  }
+  .badge-warn {
+    @apply badge border border-water-sky/45 bg-water-deep/40 text-water-ice;
+  }
+
+  .page-title {
+    @apply font-display text-[30px] font-semibold leading-[1.1] tracking-tight text-render-text sm:text-[38px];
+  }
+  .page-subtitle {
+    @apply mt-2 max-w-2xl text-[15px] leading-relaxed text-render-muted;
+  }
+  .section-title {
+    @apply font-display text-xl font-medium tracking-tight text-render-text;
+  }
+  .eyebrow {
+    @apply font-mono text-[11px] uppercase leading-tight tracking-[0.14em] text-water-sky;
+  }
+}
+
+/* Fingers need bigger targets, and iOS zooms the page into any field under 16px. */
+@media (pointer: coarse) {
+  .btn-primary,
+  .btn-secondary,
+  .btn-ghost,
+  .btn-text,
+  .btn-danger,
+  .btn-success,
+  .pill-tab {
+    min-height: 44px !important;
+  }
+  input:not([type="checkbox"]),
+  textarea,
+  select {
+    font-size: 16px !important;
+  }
+}

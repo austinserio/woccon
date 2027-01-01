@@ -1,0 +1,2103 @@
+{
+  "language_name": "Woccon",
+  "language_family": "Eastern Siouan (Coastal Catawban)",
+  "historical_location": "North Carolina coastal plain (lower Neuse River), between Neuse River and Contentnea Creek",
+  "documentation_source": "John Lawson's word list (1709), containing 143 attested words",
+  "historical_context": {
+    "tribe_information": "Woccon tribe first documented in 1701 by John Lawson",
+    "population": "Estimated 500-600 individuals in early 1700s",
+    "location": "About two leagues east of the southern villages of the Tuscarora tribe, near present-day Goldsboro/Snow Hill (Wayne/Greene County)",
+    "fate": "Last mentioned in 1712 treaty; likely absorbed by Tuscarora following the Tuscarora wars of 1711-1713"
+  },
+  "phonology": {
+    "vocalic_phonemes": {
+      "short_oral_vowels": [
+        "i",
+        "e",
+        "a",
+        "u"
+      ],
+      "long_oral_vowels": [
+        "i·",
+        "e·",
+        "a·",
+        "u·"
+      ],
+      "nasal_vowels": [
+        "į",
+        "ę",
+        "ą",
+        "ų"
+      ]
+    },
+    "consonantal_phonemes": [
+      {
+        "grapheme": "p",
+        "features": "bilabial stop"
+      },
+      {
+        "grapheme": "t",
+        "features": "alveolar stop"
+      },
+      {
+        "grapheme": "k",
+        "features": "velar stop"
+      },
+      {
+        "grapheme": "ʔ",
+        "features": "glottal stop",
+        "note": "assumed from Catawba; Lawson's spelling does not show it (Rudes 2000:231)"
+      },
+      {
+        "grapheme": "č",
+        "features": "palatal affricate",
+        "note": "represented as 'č' in linguistic notation"
+      },
+      {
+        "grapheme": "s",
+        "features": "alveolar fricative"
+      },
+      {
+        "grapheme": "h",
+        "features": "glottal fricative"
+      },
+      {
+        "grapheme": "m",
+        "features": "bilabial nasal"
+      },
+      {
+        "grapheme": "n",
+        "features": "alveolar nasal"
+      },
+      {
+        "grapheme": "r",
+        "features": "liquid",
+        "note": "defective in Catawba, cannot occur word-initially"
+      },
+      {
+        "grapheme": "w",
+        "features": "labial-velar approximant"
+      },
+      {
+        "grapheme": "y",
+        "features": "palatal approximant"
+      }
+    ],
+    "phonological_processes": [
+      {
+        "process": "nasalization",
+        "description": "Woccon usually has a long oral vowel where Catawba has a nasal vowel (Rudes 2000:230)",
+        "examples": [
+          {
+            "Woccon": "iktá·ʔ",
+            "Catawba": "iktą́re·",
+            "gloss": "bread"
+          },
+          {
+            "Woccon": "tá·si",
+            "Catawba": "tą́si",
+            "gloss": "dog"
+          }
+        ]
+      },
+      {
+        "process": "nasalization (the other way)",
+        "description": "In a few words Woccon has a nasal vowel where Catawba has a long oral vowel (Rudes 2000:231)",
+        "examples": [
+          {
+            "Woccon": "á·hąʔ",
+            "Catawba": "á·ha·ʔ",
+            "gloss": "goose"
+          },
+          {
+            "Woccon": "į́pą",
+            "Catawba": "į́pa·",
+            "gloss": "tobacco"
+          }
+        ]
+      },
+      {
+        "process": "r to n near a nasal vowel",
+        "description": "In Woccon 'four' the r's became n's because of the nasal vowel in the middle of the word, so Lawson wrote Punnum-punne for older párąpari (Rudes 2000, item 18). One word shows it; 'two' (Num-perre) keeps its r, so it is possible, not automatic",
+        "examples": [
+          {
+            "Woccon": "Punnum-punne (párąpari)",
+            "Catawba": "párapari",
+            "gloss": "four"
+          }
+        ]
+      },
+      {
+        "process": "denasalization",
+        "description": "Many instances of m and n before oral vowels became b and d in Catawba but not in Woccon (Rudes 2000:231)",
+        "examples": [
+          {
+            "Woccon": "nápusa·",
+            "Catawba": "dábusa·",
+            "gloss": "eight"
+          }
+        ]
+      },
+      {
+        "process": "voicing between vowels (Catawba only)",
+        "description": "An older t became d between vowels in Catawba. Woccon keeps the t (Rudes 2000:234)",
+        "examples": [
+          {
+            "Woccon": "kú·wate·",
+            "Catawba": "kú·wade·",
+            "gloss": "come along!"
+          }
+        ]
+      }
+    ],
+    "sound_correspondences": {
+      "Woccon_to_Catawba": [
+        {
+          "Woccon": "p",
+          "Catawba": "p"
+        },
+        {
+          "Woccon": "t",
+          "Catawba": "t"
+        },
+        {
+          "Woccon": "k",
+          "Catawba": "k"
+        },
+        {
+          "Woccon": "č",
+          "Catawba": "č"
+        },
+        {
+          "Woccon": "s",
+          "Catawba": "s"
+        },
+        {
+          "Woccon": "sy",
+          "Catawba": "š",
+          "note": "Tentative. Rudes 2000:231: Lawson gives no evidence of š in Woccon; Catawba š derives in some cases from an underlying |sy| cluster, in others is an archaic retention from Proto-Siouan-Catawban."
+        },
+        {
+          "Woccon": "h",
+          "Catawba": "h"
+        },
+        {
+          "Woccon": "m",
+          "Catawba": "m",
+          "note": "In Catawba, m often became b before oral vowels (Rudes 2000:231)"
+        },
+        {
+          "Woccon": "n",
+          "Catawba": "n",
+          "note": "In Catawba, n often became d before oral vowels"
+        },
+        {
+          "Woccon": "n",
+          "Catawba": "r",
+          "note": "From 'four' only (Punnum-punne), where r became n near a nasal vowel (Rudes 2000, item 18)"
+        },
+        {
+          "Woccon": "r",
+          "Catawba": "n",
+          "note": "In some words. Woccon keeps an initial r that Catawba changed to n before nasal vowels (Rudes 2000:231)"
+        },
+        {
+          "Woccon": "r",
+          "Catawba": "r",
+          "note": "In Catawba, initial r appears as d before oral vowels and n before nasal vowels"
+        },
+        {
+          "Woccon": "w",
+          "Catawba": "w"
+        },
+        {
+          "Woccon": "y",
+          "Catawba": "y"
+        },
+        {
+          "Woccon": "m",
+          "Catawba": "mn",
+          "note": "A hint, not a rule: one known word, Nam-mee 'three' beside Catawba ná·mina"
+        },
+        {
+          "Woccon": "a·",
+          "Catawba": "į",
+          "note": "Occasional: 'Indians' yá·ye beside yį́ye, 'potato' wá·ti beside wį́ti 'root' (Rudes 2000:239)"
+        }
+      ]
+    }
+  },
+  "morphology": {
+    "lexical_morphology": {
+      "simple_words": {
+        "description": "Words composed of a single morpheme",
+        "examples": [
+          {
+            "word": "kus",
+            "gloss": "corn"
+          },
+          {
+            "word": "suk",
+            "gloss": "house"
+          }
+        ]
+      },
+      "complex_words": {
+        "description": "Words composed of two or more morphemes",
+        "examples": [
+          {
+            "word": "yéhu·",
+            "gloss": "wind",
+            "components": "ye (air) + hu· (come)"
+          }
+        ]
+      }
+    },
+    "common_roots": [
+      {
+        "root": "ya-",
+        "meaning": "water, fluid, natural element",
+        "derivatives": [
+          {
+            "form": "yawowa",
+            "gloss": "rain"
+          },
+          {
+            "form": "yéhiya·",
+            "gloss": "water"
+          }
+        ]
+      },
+      {
+        "root": "roo-",
+        "meaning": "opening piece on words for made things",
+        "derivatives": [
+          {
+            "form": "roo-iune",
+            "gloss": "blankets"
+          },
+          {
+            "form": "rooe-pu",
+            "gloss": "hoe"
+          }
+        ]
+      }
+    ],
+    "reduplication": {
+      "description": "Repetition of all or part of a root to signal frequency or intensity",
+      "examples": [
+        {
+          "word": "sapí pé·ʔpe·ʔ",
+          "gloss": "mat",
+          "derivation": "From sapí (on top) and the root pe·ʔ (step), repeated to show frequency"
+        },
+        {
+          "word": "ʔyápʔyap í·suwą",
+          "gloss": "rundlet",
+          "derivation": "From ʔyap (tree), repeated to show intensity, and í·suwą (river)"
+        }
+      ]
+    },
+    "number_system": {
+      "type": "subtractive for seven and eight",
+      "description": "Numbers show internal structure with identifiable roots",
+      "numerals": [
+        {
+          "value": 1,
+          "form": "Tonne",
+          "woccon": "tų",
+          "catawba": "tų",
+          "note": "the Catawba word means 'little'"
+        },
+        {
+          "value": 2,
+          "form": "Num-perre",
+          "woccon": "ną́pari",
+          "catawba": "ną́pari"
+        },
+        {
+          "value": 3,
+          "form": "Nam-mee",
+          "woccon": "ná·mi",
+          "catawba": "ná·mina"
+        },
+        {
+          "value": 4,
+          "form": "Punnum-punne",
+          "woccon": "párąpari",
+          "catawba": "párapari",
+          "note": "the r's became n's near the nasal vowel"
+        },
+        {
+          "value": 5,
+          "form": "Webtau"
+        },
+        {
+          "value": 6,
+          "form": "Is-sto"
+        },
+        {
+          "value": 7,
+          "form": "Nommis-sau",
+          "woccon": "ná·misa·",
+          "note": "built on 'three'"
+        },
+        {
+          "value": 8,
+          "form": "Nupsau",
+          "woccon": "nápusa·",
+          "catawba": "dábusa·",
+          "note": "built on 'two': ten lacking two"
+        },
+        {
+          "value": 9,
+          "form": "Weihere",
+          "woccon": "waʔčá·re·",
+          "catawba": "wą́ʔča·",
+          "note": "literally 'there are nine'"
+        },
+        {
+          "value": 10,
+          "form": "Soone",
+          "woccon": "są",
+          "note": "the 'ten' piece in 'Soone noponne' and 'Soone nomme'"
+        },
+        {
+          "value": 11,
+          "form": "Tonne hauk sea",
+          "woccon": "tų há·ksa·ʔ",
+          "catawba": "dapiné há·ksa·ʔ",
+          "note": "Lawson's list prints 'pea', a copying mistake for 'sea'"
+        },
+        {
+          "value": 11,
+          "form": "Soone noponne",
+          "woccon": "są napiné",
+          "structure": "ten + one",
+          "note": "Lawson's list gives ten; Carter and Rudes read eleven"
+        },
+        {
+          "value": 13,
+          "form": "Soone nomme",
+          "woccon": "są ná·mi",
+          "structure": "ten + three",
+          "note": "Lawson's list gives twelve; Carter and Rudes read thirteen"
+        }
+      ],
+      "note": "Seven and eight are counted back from ten, 'ten lacking three' and 'ten lacking two' (Rudes 1985). Lawson did not mix them up"
+    },
+    "affixes": {
+      "prefixes": [],
+      "suffixes": [
+        {
+          "form": "-re",
+          "function": "independent/indicative mode marker",
+          "examples": [
+            "kuwá·re· (he kills it)",
+            "waʔčá·re· (there are nine)"
+          ],
+          "type": "modal"
+        }
+      ]
+    },
+    "inflectional_morphology": {
+      "modes": [
+        {
+          "name": "independent",
+          "marker": "-re",
+          "description": "Indicates statements or facts",
+          "examples": [
+            {
+              "form": "kuwá·re·",
+              "gloss": "he kills it"
+            },
+            {
+              "form": "waʔčá·re·",
+              "gloss": "there are nine"
+            }
+          ]
+        },
+        {
+          "name": "participial",
+          "marker": "-(a)ʔ",
+          "description": "Used as ending on verbs in compound verbal construction or as nominalizer",
+          "examples": [
+            {
+              "form": "iktá·ʔ",
+              "gloss": "bread (from the verb 'bake')"
+            },
+            {
+              "form": "waráphaʔ",
+              "gloss": "one's fever"
+            }
+          ]
+        },
+        {
+          "name": "imperative",
+          "marker": "-te·",
+          "description": "Used to form commands. The matching Catawba ending is -de·",
+          "examples": [
+            {
+              "form": "ni ku·ʔrá·te·",
+              "gloss": "give me something to eat"
+            },
+            {
+              "form": "kú·wate·",
+              "gloss": "come along!"
+            }
+          ]
+        },
+        {
+          "name": "interrogative",
+          "marker": "-ne",
+          "description": "Used to form questions",
+          "examples": [
+            {
+              "form": "katé·ne",
+              "gloss": "is that all?"
+            }
+          ]
+        }
+      ],
+      "possession": {
+        "description": "Inalienably possessed nouns mark possessor with prefix; alienably possessed nouns mark possessor with suffix",
+        "examples": [
+          {
+            "word": "ruísap píswaʔ",
+            "gloss": "stockings",
+            "possession": "alienable",
+            "possessive_form": "píswaʔ",
+            "possessive_gloss": "skin with the third person possessive suffix -waʔ",
+            "lawson": "Rooesoo possoo",
+            "catawba": "ísap 'leggings, trousers' + pis 'skin' + -waʔ",
+            "source": "Rudes 2000:232, 234"
+          }
+        ]
+      },
+      "pronominal_marking": {
+        "description": "Pronominal objects marked by proclitics, with third person singular objects unmarked",
+        "examples": [
+          {
+            "form": "ni ku·ʔrá·te·",
+            "gloss": "give me something to eat",
+            "analysis": "first singular object + give-participial-eat-imperative"
+          }
+        ]
+      }
+    },
+    "noun_composition": {
+      "patterns": [
+        {
+          "structure": "Noun + Noun",
+          "example": "Yau-hauk",
+          "meaning": "snake"
+        },
+        {
+          "structure": "Root + Descriptive",
+          "example": "Wattapi untakeer",
+          "meaning": "star"
+        }
+      ]
+    },
+    "compounding": {
+      "patterns": [
+        {
+          "example": "roo-iune",
+          "meaning": "blankets",
+          "components": [
+            "roo- (opening piece on made things)",
+            "-iune (blanket; Catawba nú·ne·ʔ)"
+          ]
+        },
+        {
+          "example": "yauh-he",
+          "meaning": "Indians",
+          "components": "means 'person-genuine', like Catawba yį́ye"
+        },
+        {
+          "example": "Yopoonitsa",
+          "meaning": "box",
+          "components": "ʔyap (tree) + a piece nobody has identified"
+        },
+        {
+          "example": "Tooseawau",
+          "meaning": "kettle",
+          "components": "itús (pot) + yehíya· (water)"
+        }
+      ]
+    }
+  },
+  "numeral_patterns": [
+    {
+      "name": "teens",
+      "description": "Soone (ten) comes first, then the smaller number, in 'Soone noponne' and 'Soone nomme' (Rudes 2000:239, 241)"
+    }
+  ],
+  "lexical_semantics": {
+    "semantic_domains": {
+      "water_terms": {
+        "root": "ya-",
+        "derivatives": [
+          {
+            "form": "yawowa",
+            "meaning": "rain"
+          },
+          {
+            "form": "yéhiya·",
+            "meaning": "water"
+          },
+          {
+            "form": "Yacunne",
+            "meaning": "fish",
+            "note": "first part probably 'fish', Catawba yi· (Rudes 2000:241); Carter 1980 thought it might be 'water'"
+          }
+        ]
+      },
+      "wood_terms": {
+        "root": "yap/yop",
+        "derivatives": [
+          {
+            "form": "Yonne",
+            "meaning": "wood"
+          },
+          {
+            "form": "Yopoonitsa",
+            "meaning": "box"
+          }
+        ]
+      },
+      "made_item_terms": {
+        "root": "roo-",
+        "derivatives": [
+          {
+            "form": "roo-iune",
+            "meaning": "blankets"
+          },
+          {
+            "form": "rooe-pu",
+            "meaning": "hoe"
+          }
+        ]
+      }
+    },
+    "relic_forms": [
+      {
+        "form": "Yau",
+        "meaning": "fire",
+        "note": "This appears to be a relic form in Catawba, where the usual root for fire is [ipi?]"
+      },
+      {
+        "form": "Yonne",
+        "meaning": "wood",
+        "note": "This appears to be a relic form in Catawba, a compound of [yana] tree and [pis] skin"
+      }
+    ]
+  },
+  "syntax": {
+    "word_order": {
+      "head_modifier": "Head noun followed by modifier (Object-Verb syntax)",
+      "examples": [
+        {
+          "phrase": "į́ti tirú·",
+          "gloss": "boulder",
+          "analysis": "stone + big",
+          "lawson": "Itte teraugh 'Hard or heavy'",
+          "catawba": "į́ti tirú· 'big stone, boulder'",
+          "source": "Rudes 2000:232"
+        }
+      ],
+      "note": "Limited syntactic information available due to nature of word list documentation"
+    }
+  },
+  "lexicon": {
+    "core_vocabulary": [
+      {
+        "Woccon": "tauh-he",
+        "meaning": "dog",
+        "Catawba": "tasi",
+        "Proto-Siouan": "*šųke"
+      },
+      {
+        "Woccon": "yauh",
+        "meaning": "path",
+        "Catawba": "yq"
+      },
+      {
+        "Woccon": "yau",
+        "meaning": "fire",
+        "Catawba": "yamu"
+      },
+      {
+        "Woccon": "kus",
+        "meaning": "corn",
+        "Catawba": "kus/kusi"
+      },
+      {
+        "Woccon": "yicau",
+        "meaning": "old woman",
+        "Catawba": "ya (woman), yamusi (old woman)"
+      },
+      {
+        "Woccon": "wawawa",
+        "meaning": "snow",
+        "Catawba": "wa?/wa?wo"
+      }
+    ],
+    "cross_family_cognates": [
+      {
+        "Woccon": "wattapi untakeer",
+        "meaning": "star",
+        "Proto-North-Caddoan": "*hu-piri"
+      },
+      {
+        "Woccon": "wawawa",
+        "meaning": "snow",
+        "Proto-Siouan": "*wa"
+      }
+    ]
+  },
+  "dialects": {
+    "relation_to_catawba": {
+      "classification": "Part of Coastal Catawban language family",
+      "dialectal_features": "Woccon maintained certain archaic features not preserved in Catawba",
+      "note": "Woccon was spoken on the eastern edge of the territory while Catawba was spoken at the southwestern edge"
+    },
+    "relation_to_catawba_simple": "Distant relative in Eastern Siouan subfamily",
+    "note": "Woccon and Catawba show considerable divergence despite genetic relationship"
+  },
+  "training_considerations": {
+    "data_limitations": "Only 143 items in Lawson's word list",
+    "orthographic_variation": "Original transcription from 1709 with potential spelling inconsistencies",
+    "potential_errors": "Some numerals may have been confused or transposed in original documentation",
+    "reconstruction_approaches": [
+      "Leverage Catawba cognates where available",
+      "Use Proto-Siouan reconstructions for missing items",
+      "Consider sound correspondences with other Siouan languages"
+    ]
+  },
+  "community_grammar_notes": [
+    {
+      "text": "The Catawban languages have a relationship with the Siouan languages.",
+      "provenance_status": "missing",
+      "citation_short": "Resurrecting Coastal Catawban - The Reconstitudes Phonology and Morpology of ... n.d.",
+      "citation_full": "n.d.. *Resurrecting Coastal Catawban - The Reconstitudes Phonology and Morpology of the Woccon Language*.",
+      "grammar_domain": "historical",
+      "pos_tag": "multi",
+      "construction_type": "na"
+    },
+    {
+      "text": "Woccon phoneme inventory is similar to that of Catawba, but a number of Catawba phonemes are entirely lacking in Woccon.",
+      "source_page": 1,
+      "provenance_status": "verified",
+      "citation_short": "Resurrecting Coastal Catawban - The Reconstitudes Phonology and Morpology of ... n.d., p. 1",
+      "citation_full": "n.d.. *Resurrecting Coastal Catawban - The Reconstitudes Phonology and Morpology of the Woccon Language*.",
+      "grammar_domain": "phonology",
+      "pos_tag": "multi",
+      "construction_type": "na"
+    },
+    {
+      "text": "Woccon lacks some Catawba sounds. Rudes (2000:229, 235-236) says this suggests that Catawba made the new sounds after the two languages separated, not that Woccon lost them. One exception: some cases of Catawba š appear to be old (2000:231).",
+      "source_page": 1,
+      "provenance_status": "verified",
+      "citation_short": "Resurrecting Coastal Catawban - The Reconstitudes Phonology and Morpology of ... n.d., p. 1",
+      "citation_full": "n.d.. *Resurrecting Coastal Catawban - The Reconstitudes Phonology and Morpology of the Woccon Language*.",
+      "grammar_domain": "historical",
+      "pos_tag": "multi",
+      "construction_type": "coordination"
+    },
+    {
+      "text": "Woccon shared the same inventory of vowels as the Catawba language, specifically twelve vowel phonemes divided into three series.",
+      "source_page": 1,
+      "provenance_status": "verified",
+      "citation_short": "Resurrecting Coastal Catawban - The Reconstitudes Phonology and Morpology of ... n.d., p. 1",
+      "citation_full": "n.d.. *Resurrecting Coastal Catawban - The Reconstitudes Phonology and Morpology of the Woccon Language*.",
+      "grammar_domain": "phonology",
+      "pos_tag": "multi",
+      "construction_type": "na"
+    },
+    {
+      "text": "In some matching words one language has a nasal vowel where the other has a long plain vowel. In most of those, 13 by Rudes's count, Woccon has the long plain vowel and Catawba the nasal one (Rudes 2000:230). Rudes warns that some may have been nasal in Woccon too, since English spelling had no good way to show it.",
+      "source_page": 1,
+      "provenance_status": "verified",
+      "citation_short": "Resurrecting Coastal Catawban - The Reconstitudes Phonology and Morpology of ... n.d., p. 1",
+      "citation_full": "n.d.. *Resurrecting Coastal Catawban - The Reconstitudes Phonology and Morpology of the Woccon Language*.",
+      "grammar_domain": "phonology",
+      "pos_tag": "multi",
+      "construction_type": "coordination"
+    },
+    {
+      "text": "Woccon occasionally has a long a· where Catawba has a nasal į: 'Yauh-he' (Indians, *yá·ye) beside Catawba yį́ye, and 'Wauk' (potatoes, *wá·ti, an error for 'Wauti') beside Catawba wį́ti 'root' (Rudes 2000:239, items 26 and 38). Two words show it, so a Catawba į can point to Woccon a·, but it usually does not.",
+      "source_page": 1,
+      "provenance_status": "verified",
+      "citation_short": "Resurrecting Coastal Catawban - The Reconstitudes Phonology and Morpology of ... n.d., p. 1",
+      "citation_full": "n.d.. *Resurrecting Coastal Catawban - The Reconstitudes Phonology and Morpology of the Woccon Language*.",
+      "grammar_domain": "phonology",
+      "pos_tag": "multi",
+      "construction_type": "coordination"
+    },
+    {
+      "text": "Woccon appears to have had essentially the same inventory of consonantal phonemes as Catawba.",
+      "source_page": 1,
+      "provenance_status": "verified",
+      "citation_short": "Resurrecting Coastal Catawban - The Reconstitudes Phonology and Morpology of ... n.d., p. 1",
+      "citation_full": "n.d.. *Resurrecting Coastal Catawban - The Reconstitudes Phonology and Morpology of the Woccon Language*.",
+      "grammar_domain": "historical",
+      "pos_tag": "multi",
+      "construction_type": "na"
+    },
+    {
+      "text": "The consonants of Catawba are p, t, k, ʔ, b, d, č, s, š, h, m, n, r, w, y (Rudes 2000:231).",
+      "source_page": 1,
+      "provenance_status": "verified",
+      "citation_short": "Resurrecting Coastal Catawban - The Reconstitudes Phonology and Morpology of ... n.d., p. 1",
+      "citation_full": "n.d.. *Resurrecting Coastal Catawban - The Reconstitudes Phonology and Morpology of the Woccon Language*.",
+      "grammar_domain": "historical",
+      "pos_tag": "multi",
+      "construction_type": "na"
+    },
+    {
+      "text": "The consonants of Woccon were p, t, k, (ʔ), č, s, h, m, n, r, w, y (Rudes 2000:231). The ʔ is in brackets because it is assumed from Catawba: English spelling gave Lawson no good way to write it.",
+      "source_page": 1,
+      "provenance_status": "verified",
+      "citation_short": "Resurrecting Coastal Catawban - The Reconstitudes Phonology and Morpology of ... n.d., p. 1",
+      "citation_full": "n.d.. *Resurrecting Coastal Catawban - The Reconstitudes Phonology and Morpology of the Woccon Language*.",
+      "grammar_domain": "other",
+      "pos_tag": "multi",
+      "construction_type": "na"
+    },
+    {
+      "text": "There is no evidence in Lawson's vocabulary for b, d or š in Woccon. Catawba made b and d out of older m, n, p and t. Its š comes from sy in some words and appears to be kept from Proto-Siouan-Catawban in others. These changes and retentions apparently did not happen in Woccon (Rudes 2000:231).",
+      "source_page": 1,
+      "provenance_status": "verified",
+      "citation_short": "Resurrecting Coastal Catawban - The Reconstitudes Phonology and Morpology of ... n.d., p. 1",
+      "citation_full": "n.d.. *Resurrecting Coastal Catawban - The Reconstitudes Phonology and Morpology of the Woccon Language*.",
+      "grammar_domain": "lexicon",
+      "pos_tag": "multi",
+      "construction_type": "na"
+    },
+    {
+      "text": "Many instances of m and n became b and d in Catawba before oral vowels, a change that did not occur in Woccon",
+      "source_page": 1,
+      "provenance_status": "verified",
+      "citation_short": "Resurrecting Coastal Catawban - The Reconstitudes Phonology and Morpology of ... n.d., p. 1",
+      "citation_full": "n.d.. *Resurrecting Coastal Catawban - The Reconstitudes Phonology and Morpology of the Woccon Language*.",
+      "grammar_domain": "historical",
+      "pos_tag": "multi",
+      "construction_type": "coordination"
+    },
+    {
+      "text": "It seems that dápa may have meant (wild) animal in Proto-Catawban, a meaning retained in Woccon but only in compounds in Catawba",
+      "source_page": 11,
+      "provenance_status": "manual",
+      "citation_short": "Resurrecting Coastal Catawban - The Reconstitudes Phonology and Morpology of ... n.d., p. 11",
+      "citation_full": "n.d.. *Resurrecting Coastal Catawban - The Reconstitudes Phonology and Morpology of the Woccon Language*.",
+      "grammar_domain": "other",
+      "pos_tag": "multi",
+      "construction_type": "na"
+    },
+    {
+      "text": "There is little phonological fusion of adjacent morphemes in Woccon, making morphemic composition nearly always transparent.",
+      "source_page": 1,
+      "provenance_status": "verified",
+      "citation_short": "Resurrecting Coastal Catawban - The Reconstitudes Phonology and Morpology of ... n.d., p. 1",
+      "citation_full": "n.d.. *Resurrecting Coastal Catawban - The Reconstitudes Phonology and Morpology of the Woccon Language*.",
+      "grammar_domain": "other",
+      "pos_tag": "multi",
+      "construction_type": "na"
+    },
+    {
+      "text": "Woccon sentences go subject, object, verb (the community guide by Rebecca Fecher, who consults with the Siouan linguist Corey Roberts). Catawba goes the same way (Siebert's notes), and Rudes (2000:232) says Woccon may have put the object before the verb too.",
+      "source_page": 1,
+      "provenance_status": "verified",
+      "citation_short": "Resurrecting Coastal Catawban - The Reconstitudes Phonology and Morpology of ... n.d., p. 1",
+      "citation_full": "n.d.. *Resurrecting Coastal Catawban - The Reconstitudes Phonology and Morpology of the Woccon Language*.",
+      "grammar_domain": "morphosyntax",
+      "pos_tag": "verb",
+      "construction_type": "na"
+    },
+    {
+      "text": "Many Woccon words for manufactured items begin with an element spelled (Roo) or (Ru).",
+      "source_page": 1,
+      "provenance_status": "verified",
+      "citation_short": "Resurrecting Coastal Catawban - The Reconstitudes Phonology and Morpology of ... n.d., p. 1",
+      "citation_full": "n.d.. *Resurrecting Coastal Catawban - The Reconstitudes Phonology and Morpology of the Woccon Language*.",
+      "grammar_domain": "other",
+      "pos_tag": "multi",
+      "construction_type": "coordination"
+    },
+    {
+      "text": "The initial (Roo)/(Ru) element in Woccon may be cognate with Catawba pronominal stem ru-.",
+      "source_page": 1,
+      "provenance_status": "verified",
+      "citation_short": "Resurrecting Coastal Catawban - The Reconstitudes Phonology and Morpology of ... n.d., p. 1",
+      "citation_full": "n.d.. *Resurrecting Coastal Catawban - The Reconstitudes Phonology and Morpology of the Woccon Language*.",
+      "grammar_domain": "lexicon",
+      "pos_tag": "pronoun",
+      "construction_type": "na"
+    },
+    {
+      "text": "Four of Catawba's verb modes seem to be in Woccon too, by Rudes's reading: the independent (or indicative), the participial, the imperative and the interrogative (Rudes 2000:233-234). The interrogative rests on one word.",
+      "source_page": 1,
+      "provenance_status": "verified",
+      "citation_short": "Resurrecting Coastal Catawban - The Reconstitudes Phonology and Morpology of ... n.d., p. 1",
+      "citation_full": "n.d.. *Resurrecting Coastal Catawban - The Reconstitudes Phonology and Morpology of the Woccon Language*.",
+      "grammar_domain": "other",
+      "pos_tag": "multi",
+      "construction_type": "question"
+    },
+    {
+      "text": "In Catawba the ending -re· can go on verbs, nouns, adverbs, adjectives and particles to make a statement. It is the most frequent Catawba mode, and a few Woccon words appear to have it (Rudes 2000:233-234).",
+      "source_page": 5,
+      "provenance_status": "manual",
+      "citation_short": "Resurrecting Coastal Catawban - The Reconstitudes Phonology and Morpology of ... n.d., p. 5",
+      "citation_full": "n.d.. *Resurrecting Coastal Catawban - The Reconstitudes Phonology and Morpology of the Woccon Language*.",
+      "grammar_domain": "morphology",
+      "pos_tag": "affix",
+      "construction_type": "coordination"
+    },
+    {
+      "text": "The participial ending is -(a)ʔ in Catawba. It is used on verbs in compound constructions and to turn verbs into nouns. Rudes (2000:234, 238) finds it in Woccon words such as *iktá·ʔ 'bread' (Lawson 'Ikettau'; also written *íktąʔ on p. 234) and *rúhiya·ʔ kíthaʔ 'breeches' (Lawson 'Rooeyaukitte').",
+      "source_page": 1,
+      "provenance_status": "verified",
+      "citation_short": "Resurrecting Coastal Catawban - The Reconstitudes Phonology and Morpology of ... n.d., p. 1",
+      "citation_full": "n.d.. *Resurrecting Coastal Catawban - The Reconstitudes Phonology and Morpology of the Woccon Language*.",
+      "grammar_domain": "morphology",
+      "pos_tag": "multi",
+      "construction_type": "coordination"
+    },
+    {
+      "text": "Our own reading, not a linguist's: the owner comes first and what is owned comes second, with the ending -waʔ 'his, her, its, their'. It rests on Rudes's own parts for Lawson's 'Intome-posswa' (hat), *temą́ píswaʔ, 'hair' + 'its skin' (Rudes 2000:241), and 'Rooesoo possoo' (stockings), *ruʔísap píswaʔ, 'leggings' + 'their skin' (Rudes 2000:234, 240). Both are things, not relatives, and both use the same word, 'skin', where Rudes (2000:234) reads the ending as 'their'. Rudes also uses 'Rooesoo possoo' to show the other order, main word first and the word that describes it second (2000:232), so this reading is open to doubt. Catawba uses the same order and ending on family words: ya (kure) nanéwa 'her father' (Gatschet 1900:538). The community's new word for Halloween, waukhaway caurewa, puts the owner second, so the committee may choose differently. A describing word still follows its noun.",
+      "source_page": 14,
+      "provenance_status": "inferred",
+      "citation_short": "Our own reading of Rudes 2000, pp. 234, 240-241",
+      "citation_full": "Our own reading, from the parts given in Rudes, B. A. 2000. *Resurrecting Coastal Catawban*, pp. 234, 240-241.",
+      "grammar_domain": "morphology",
+      "pos_tag": "noun",
+      "construction_type": "possession"
+    },
+    {
+      "text": "The question ending is -ne in Catawba. In Woccon it may be in one word, 'Cuttaune', which Lawson gives as 'That's all'; if so, it means 'Is that all?' (Rudes 2000:234, 240).",
+      "source_page": 1,
+      "provenance_status": "verified",
+      "citation_short": "Resurrecting Coastal Catawban - The Reconstitudes Phonology and Morpology of ... n.d., p. 1",
+      "citation_full": "n.d.. *Resurrecting Coastal Catawban - The Reconstitudes Phonology and Morpology of the Woccon Language*.",
+      "grammar_domain": "other",
+      "pos_tag": "multi",
+      "construction_type": "question"
+    },
+    {
+      "text": "A couple of Woccon words suggest that 'he, she, it' as the subject had no marker on the verb, as in Catawba (Rudes 2000:235).",
+      "source_page": 1,
+      "provenance_status": "verified",
+      "citation_short": "Resurrecting Coastal Catawban - The Reconstitudes Phonology and Morpology of ... n.d., p. 1",
+      "citation_full": "n.d.. *Resurrecting Coastal Catawban - The Reconstitudes Phonology and Morpology of the Woccon Language*.",
+      "grammar_domain": "other",
+      "pos_tag": "pronoun",
+      "construction_type": "na"
+    },
+    {
+      "text": "In Catawba a command to one person has no marker for 'you'. Two Woccon phrases follow the same pattern, 'Quauke' (come along) and 'Noccoo Eraute' (give me something to eat), as Rudes (2000:235) reads them. The first depends on a corrected spelling.",
+      "source_page": 1,
+      "provenance_status": "verified",
+      "citation_short": "Resurrecting Coastal Catawban - The Reconstitudes Phonology and Morpology of ... n.d., p. 1",
+      "citation_full": "n.d.. *Resurrecting Coastal Catawban - The Reconstitudes Phonology and Morpology of the Woccon Language*.",
+      "grammar_domain": "morphosyntax",
+      "pos_tag": "pronoun",
+      "construction_type": "imperative"
+    },
+    {
+      "text": "One Woccon word appears to show i- 'they' in front of a verb: 'Ikettau' (bread), which Rudes (2000:235) reads as 'their baking', like Catawba iktą́re· 'they bake it'.",
+      "source_page": 1,
+      "provenance_status": "verified",
+      "citation_short": "Resurrecting Coastal Catawban - The Reconstitudes Phonology and Morpology of ... n.d., p. 1",
+      "citation_full": "n.d.. *Resurrecting Coastal Catawban - The Reconstitudes Phonology and Morpology of the Woccon Language*.",
+      "grammar_domain": "morphology",
+      "pos_tag": "pronoun",
+      "construction_type": "na"
+    },
+    {
+      "text": "In Catawba, 'me', 'you' and other objects stand as small words in front of the verb, and 'him, her, it' has no marker. Rudes (2000:235) finds at least one Woccon example that works the same way: ni 'me' in 'Noccoo Eraute', read as *ni ku·ʔrá·te· 'give me something to eat'.",
+      "source_page": 1,
+      "provenance_status": "verified",
+      "citation_short": "Resurrecting Coastal Catawban - The Reconstitudes Phonology and Morpology of ... n.d., p. 1",
+      "citation_full": "n.d.. *Resurrecting Coastal Catawban - The Reconstitudes Phonology and Morpology of the Woccon Language*.",
+      "grammar_domain": "other",
+      "pos_tag": "pronoun",
+      "construction_type": "na"
+    },
+    {
+      "text": "Catawba's b and d are newer sounds. Many come from older m and n before plain vowels; others come from p and t that became voiced, and from sound-imitating words (Rudes 2000:231, 235). So a Catawba b or d does not always point to an older m or n.",
+      "source_page": 1,
+      "provenance_status": "verified",
+      "citation_short": "Resurrecting Coastal Catawban - The Reconstitudes Phonology and Morpology of ... n.d., p. 1",
+      "citation_full": "n.d.. *Resurrecting Coastal Catawban - The Reconstitudes Phonology and Morpology of the Woccon Language*.",
+      "grammar_domain": "historical",
+      "pos_tag": "multi",
+      "construction_type": "coordination"
+    },
+    {
+      "text": "Catawba eliminated r from word-initial position through nasalization to n before nasal vowels and obstruentization to d before oral vowels.",
+      "source_page": 1,
+      "provenance_status": "verified",
+      "citation_short": "Resurrecting Coastal Catawban - The Reconstitudes Phonology and Morpology of ... n.d., p. 1",
+      "citation_full": "n.d.. *Resurrecting Coastal Catawban - The Reconstitudes Phonology and Morpology of the Woccon Language*.",
+      "grammar_domain": "phonology",
+      "pos_tag": "multi",
+      "construction_type": "coordination"
+    },
+    {
+      "text": "Catawba underwent weakening of vowels in unstressed syllables, leading to syncope of unstressed short vowels.",
+      "source_page": 1,
+      "provenance_status": "verified",
+      "citation_short": "Resurrecting Coastal Catawban - The Reconstitudes Phonology and Morpology of ... n.d., p. 1",
+      "citation_full": "n.d.. *Resurrecting Coastal Catawban - The Reconstitudes Phonology and Morpology of the Woccon Language*.",
+      "grammar_domain": "historical",
+      "pos_tag": "multi",
+      "construction_type": "na"
+    },
+    {
+      "text": "The Catawban language family does not appear to have had much internal diversity.",
+      "source_page": 1,
+      "provenance_status": "verified",
+      "citation_short": "Resurrecting Coastal Catawban - The Reconstitudes Phonology and Morpology of ... n.d., p. 1",
+      "citation_full": "n.d.. *Resurrecting Coastal Catawban - The Reconstitudes Phonology and Morpology of the Woccon Language*.",
+      "grammar_domain": "other",
+      "pos_tag": "multi",
+      "construction_type": "na"
+    },
+    {
+      "text": "In the word for 'sun, moon', *witá·pire· (Lawson 'Wittapare'), beside Catawba wá·pit 'sky', either Woccon or Catawba has swapped the first two syllables (Rudes 2000:240). Which one did is not known.",
+      "source_page": 1,
+      "provenance_status": "verified",
+      "citation_short": "Resurrecting Coastal Catawban - The Reconstitudes Phonology and Morpology of ... n.d., p. 1",
+      "citation_full": "n.d.. *Resurrecting Coastal Catawban - The Reconstitudes Phonology and Morpology of the Woccon Language*.",
+      "grammar_domain": "historical",
+      "pos_tag": "multi",
+      "construction_type": "coordination"
+    },
+    {
+      "text": "The Woccon form 'Ikettau' for bread is apparently a participle.",
+      "provenance_status": "missing",
+      "citation_short": "Resurrecting Coastal Catawban - The Reconstitudes Phonology and Morpology of ... n.d.",
+      "citation_full": "n.d.. *Resurrecting Coastal Catawban - The Reconstitudes Phonology and Morpology of the Woccon Language*.",
+      "grammar_domain": "other",
+      "pos_tag": "multi",
+      "construction_type": "na"
+    },
+    {
+      "text": "Woccon 'Rooeyaukitte' for breeches is composed of 'dress' plus 'break in two'.",
+      "source_page": 9,
+      "provenance_status": "manual",
+      "citation_short": "Resurrecting Coastal Catawban - The Reconstitudes Phonology and Morpology of ... n.d., p. 9",
+      "citation_full": "n.d.. *Resurrecting Coastal Catawban - The Reconstitudes Phonology and Morpology of the Woccon Language*.",
+      "grammar_domain": "other",
+      "pos_tag": "multi",
+      "construction_type": "na"
+    },
+    {
+      "text": "Catawba kusá·k 'wheat', and so presumably Woccon 'Coosauk' (pease), is a shortened form of the phrase kus sirá·k 'corn-weed' (Rudes 2000:239).",
+      "source_page": 1,
+      "provenance_status": "verified",
+      "citation_short": "Resurrecting Coastal Catawban - The Reconstitudes Phonology and Morpology of ... n.d., p. 1",
+      "citation_full": "n.d.. *Resurrecting Coastal Catawban - The Reconstitudes Phonology and Morpology of the Woccon Language*.",
+      "grammar_domain": "historical",
+      "pos_tag": "multi",
+      "construction_type": "coordination"
+    },
+    {
+      "text": "The Woccon construction shows intensive reduplication of the word for tree indicating that a rundlet is a river heavily grown over with trees.",
+      "source_page": 1,
+      "provenance_status": "verified",
+      "citation_short": "Resurrecting Coastal Catawban - The Reconstitudes Phonology and Morpology of ... n.d., p. 1",
+      "citation_full": "n.d.. *Resurrecting Coastal Catawban - The Reconstitudes Phonology and Morpology of the Woccon Language*.",
+      "grammar_domain": "other",
+      "pos_tag": "multi",
+      "construction_type": "na"
+    },
+    {
+      "text": "The first syllable of Catawba sirá·k 'grass, weed' is usually dropped in compounds. Rudes (2000:240) uses this to explain the end of 'Yau-hauk' (snake) as 'snake' plus 'grass'.",
+      "source_page": 1,
+      "provenance_status": "verified",
+      "citation_short": "Resurrecting Coastal Catawban - The Reconstitudes Phonology and Morpology of ... n.d., p. 1",
+      "citation_full": "n.d.. *Resurrecting Coastal Catawban - The Reconstitudes Phonology and Morpology of the Woccon Language*.",
+      "grammar_domain": "phonology",
+      "pos_tag": "multi",
+      "construction_type": "na"
+    },
+    {
+      "text": "Proto-Siouan initial *wi- is a pronominal element that marks non-human animates",
+      "source_page": 1,
+      "provenance_status": "verified",
+      "citation_short": "Resurrecting Coastal Catawban - The Reconstitudes Phonology and Morpology of ... n.d., p. 1",
+      "citation_full": "n.d.. *Resurrecting Coastal Catawban - The Reconstitudes Phonology and Morpology of the Woccon Language*.",
+      "grammar_domain": "historical",
+      "pos_tag": "pronoun",
+      "construction_type": "na"
+    },
+    {
+      "text": "'Wintsohore' (Englishman) may be the English name Windsor with two Woccon endings, -h- 'he, she, it' and -re·, the ending of a plain statement: 'he is (a) Windsor, he is English' (Rudes 2000:242, from a suggestion by Ralf Thiede). Rudes says 'perhaps'.",
+      "source_page": 1,
+      "provenance_status": "verified",
+      "citation_short": "Resurrecting Coastal Catawban - The Reconstitudes Phonology and Morpology of ... n.d., p. 1",
+      "citation_full": "n.d.. *Resurrecting Coastal Catawban - The Reconstitudes Phonology and Morpology of the Woccon Language*.",
+      "grammar_domain": "morphology",
+      "pos_tag": "pronoun",
+      "construction_type": "coordination"
+    },
+    {
+      "text": "'Yicau' (old woman) is probably 'your old woman': yi- 'your' plus an old word for 'grandmother' (Rudes 2000:242; Proto-Siouan *ihkų́). 'Yicauau' (wife) looks alike and could also begin with 'your', but no scholar says that, so it is only a lead and is not used to build family words. For comparison, Catawba builds its words for spouses on words for people: yaa 'woman' in yaa kiča 'wife', and yį 'man, person' in yį kiča 'husband' (Dutta and Kaufman 2020). Those are Catawba words, not Woccon.",
+      "source_page": 4,
+      "provenance_status": "inferred",
+      "citation_short": "Woccon by Carter.pdf n.d., p. 4",
+      "citation_full": "n.d.. *Woccon by Carter.pdf*.",
+      "grammar_domain": "morphology",
+      "pos_tag": "multi",
+      "construction_type": "coordination"
+    },
+    {
+      "text": "Working rule for now: 'his, hers, its, their' is -waʔ at the end of the word, as on Lawson's 'Intome-posswa' (hat) and 'Rooesoo possoo' (stockings; Rudes 2000:234, 240-241). Both use the same word, 'skin', and Rudes (2000:234) reads the ending there as 'their'. The community guide by Rebecca Fecher gives the same piece, wa, and the community's phrase for Halloween, waukhaway caurewa, has it at the end too. Catawba uses the same ending on belongings and most family words (Siebert 1945:217). On body parts Catawba puts hi- in front instead (Siebert 1945:215); no Woccon word shows that.",
+      "source_page": null,
+      "provenance_status": "verified",
+      "citation_short": "Rebecca Fecher, Woccon Pronunciation/Grammar Guide (community guide)",
+      "citation_full": "Fecher, Rebecca. *Woccon Pronunciation/Grammar Guide*. Work in progress, community document.",
+      "grammar_domain": "morphology",
+      "pos_tag": null,
+      "construction_type": "possession"
+    },
+    {
+      "text": "'Your' goes in front of the word, as ya- or yi- (the community guide by Rebecca Fecher). Catawba does the same: on body parts, a few articles of clothing and a few family words such as 'husband', it puts yi- on some words and ya- on others (Siebert 1945:215). Woccon has one likely example, yi- in 'Yicau' (old woman; Rudes 2000:242), and no recorded word with ya-. On belongings and most family words Catawba puts -yaʔ at the end instead (Siebert 1945:217); no Woccon word shows that.",
+      "source_page": null,
+      "provenance_status": "verified",
+      "citation_short": "Rebecca Fecher, Woccon Pronunciation/Grammar Guide (community guide)",
+      "citation_full": "Fecher, Rebecca. *Woccon Pronunciation/Grammar Guide*. Work in progress, community document.",
+      "grammar_domain": "morphology",
+      "pos_tag": null,
+      "construction_type": "possession"
+    },
+    {
+      "text": "Carter (1980:173) sets 'Yopoonitsa' (box) beside Catawba yap 'wood, tree', so it may begin with yup- 'wood', the piece Carter finds in 'Yupyupseunne' (rundlet) and perhaps in the village name 'Yupwauremau'. Rudes (2000:241) also lists the match with 'tree' as only possible. The rest of 'Yopoonitsa' is not explained.",
+      "source_page": 4,
+      "provenance_status": "inferred",
+      "citation_short": "Woccon by Carter.pdf n.d., p. 4",
+      "citation_full": "n.d.. *Woccon by Carter.pdf*.",
+      "grammar_domain": "morphology",
+      "pos_tag": "multi",
+      "construction_type": "coordination"
+    },
+    {
+      "text": "'Intom' (pipe) beside Catawba įtuʔ 'clay' seems to have a narrower meaning than its Catawba relative (Carter 1980:174; Rudes 2000:239 agrees on the match). Carter says the same of 'Wee-kau' (belt) beside Catawba wiya 'string, rope', but Rudes (2000:243) gives 'Wee-kau' no known origin. That leaves one word, so it is not a pattern.",
+      "source_page": 5,
+      "provenance_status": "inferred",
+      "citation_short": "Woccon by Carter.pdf n.d., p. 5",
+      "citation_full": "n.d.. *Woccon by Carter.pdf*.",
+      "grammar_domain": "lexicon",
+      "pos_tag": "multi",
+      "construction_type": "coordination"
+    },
+    {
+      "text": "Many Woccon words for made things open with a piece spelled Roo- or Ru-. In most of them the rest of the word matches a Catawba word that lacks the piece: 'Roo-iune' (blankets, *ruyú·ne·ʔ) beside Catawba nú·ne·ʔ, and 'Rooe-pu' (hoe, *ruí·pa) beside Catawba -įpa 'foot' (Rudes 2000:233). We follow Rudes, who takes Roo- as a piece that marks made things in general. It does not mean 'cloth' or 'hide', which was Carter's 1980 reading. Not every word with this opening is a made thing: in 'Roosomme' (soft) Rudes reads it as 'by hand' (2000:240), and 'Roocheha' (angry) is unexplained.",
+      "source_page": 1,
+      "provenance_status": "inferred",
+      "citation_short": "Woccon by Carter.pdf n.d., p. 5",
+      "citation_full": "n.d.. *Woccon by Carter.pdf*.",
+      "grammar_domain": "morphology",
+      "pos_tag": "affix",
+      "construction_type": "coordination"
+    },
+    {
+      "text": "Woccon 'seven' and 'eight' were most likely made by taking away from ten: 'Nupsau' (eight) is related to 'Num-perre' (two) and meant something like 'ten lacking two', and 'Nommis-sau' (seven) is related to 'Nam-mee' (three). Rudes says this outright only of 'eight'; 'seven' has the same ending (Rudes 2000:241), so the same reading is likely for it. Rudes (1985:568) sees no reason to think Lawson reversed them. Carter's 1980 base-five reading is not used.",
+      "provenance_status": "missing",
+      "citation_short": "Woccon by Carter.pdf n.d.",
+      "citation_full": "n.d.. *Woccon by Carter.pdf*.",
+      "grammar_domain": "historical",
+      "pos_tag": "multi",
+      "construction_type": "coordination",
+      "source_page": 4
+    },
+    {
+      "text": "'Tonne hauk pea' (eleven): 'pea' is a copying mistake for 'sea'. The word is *tų há·ksa·ʔ, and its second part matches Catawba há·ksa·ʔ in dapiné há·ksa·ʔ 'eleven' (Rudes 2000). Gatschet (1900:535) translates that Catawba piece, háksa, as 'adding'. This supports 'plus' for hauk, which Carter (1980:178) also compares with 'plus' in Tutelo, Lakhota and Crow. 'Sea' is the end of the same word, not a separate number, and there is no 'ten' in it. Carter's reading of 'pea' as 'ten' came from the copying mistake. No other recorded Woccon number uses 'hauk sea', so do not build other numbers from it without review.",
+      "source_page": 1,
+      "provenance_status": "inferred",
+      "citation_short": "Woccon by Carter.pdf n.d., p. 9",
+      "citation_full": "n.d.. *Woccon by Carter.pdf*.",
+      "grammar_domain": "morphology",
+      "pos_tag": "affix",
+      "construction_type": "coordination"
+    },
+    {
+      "text": "Woccon has two words for 'one'. 'Tonne' (*tų) matches Catawba tų 'little'; Rudes suggests counting began on the little finger. 'noponne' (*napiné) matches Catawba dapiné 'one' and is found in 'Soone noponne' (Rudes 2000:239).",
+      "source_page": 1,
+      "provenance_status": "inferred",
+      "citation_short": "Woccon by Carter.pdf n.d., p. 9",
+      "citation_full": "n.d.. *Woccon by Carter.pdf*.",
+      "grammar_domain": "semantics",
+      "pos_tag": "numeral",
+      "construction_type": "coordination"
+    },
+    {
+      "text": "'Winnop' (twenty) may join a piece meaning 'ten' to one related to 'two' (Carter 1980). Carter's other evidence for that 'ten' piece was 'pea' in 'eleven', which is a copying mistake for 'sea', so the idea rests on Winnop alone. Do not build other numbers from it.",
+      "source_page": 9,
+      "provenance_status": "inferred",
+      "citation_short": "Woccon by Carter.pdf n.d., p. 9",
+      "citation_full": "n.d.. *Woccon by Carter.pdf*.",
+      "grammar_domain": "morphology",
+      "pos_tag": "multi",
+      "construction_type": "coordination"
+    },
+    {
+      "text": "In 'Nam-mee' (three) Woccon has m where Catawba has m and n. Carter (1980:179) compares it with Hidatsa and Crow, which also kept the first sound of an older *mn, while Tutelo, Ofo, Biloxi and the Chiwere languages kept the second. Carter uses this one word to show that Woccon and Tutelo have different histories. It does not show that Woccon is close to Hidatsa or Crow, or that it is close to Catawba, which kept both sounds.",
+      "source_page": 10,
+      "provenance_status": "inferred",
+      "citation_short": "Woccon by Carter.pdf n.d., p. 10",
+      "citation_full": "n.d.. *Woccon by Carter.pdf*.",
+      "grammar_domain": "phonology",
+      "pos_tag": "multi",
+      "construction_type": "coordination"
+    },
+    {
+      "text": "Woccon y stands beside Catawba y in many words, for example 'Yonne' (wood, tree; Catawba yana-), 'Yau' (fire; ya-), 'Yah-testea' (black or blue; yači 'ashes'), 'Yau-hauk' (snake; ya) and 'Yauh' (path; yą) (Carter 1980:173-174). It is the most frequent match between the two languages. 'Yacunne' (fish) is less certain: Carter thinks its ya- may mean 'water', and Rudes (2000:241) lists it only as possible. A first y in Woccon can have another source too: 'Yauta' (red) stands beside Proto-Siouan *rúti (Rudes 2000:242). Tracing y back to Proto-Macro-Siouan is Carter's proposal. Macro-Siouan, the idea that the Siouan, Caddoan and Iroquoian families and Yuchi are related, is not proven.",
+      "source_page": 12,
+      "provenance_status": "inferred",
+      "citation_short": "Woccon by Carter.pdf n.d., p. 12",
+      "citation_full": "n.d.. *Woccon by Carter.pdf*.",
+      "grammar_domain": "lexicon",
+      "pos_tag": "multi",
+      "construction_type": "coordination"
+    },
+    {
+      "text": "Two Woccon words that begin with wa- have a Catawba match that also begins with wa-: 'Wawawa' (snow; Catawba waʔ, waʔwə) and 'Wattapi untakeer' (star; Catawba wapitnu). Carter (1980:181) sets both beside rebuilt Proto-North-Caddoan words that begin with hu-, and says the number of such sets is small. Macro-Siouan, the idea that the Siouan, Caddoan and Iroquoian families and Yuchi are related, is not proven. Carter (1980:182) says wider comparisons like these can now and then turn up a new relative. The one example given is 'Ourka' (bear-skin), which Rudes (2000:242) reads differently, so we don't use them that way.",
+      "source_page": 12,
+      "provenance_status": "inferred",
+      "citation_short": "Woccon by Carter.pdf n.d., p. 12",
+      "citation_full": "n.d.. *Woccon by Carter.pdf*.",
+      "grammar_domain": "historical",
+      "pos_tag": "multi",
+      "construction_type": "coordination"
+    },
+    {
+      "text": "Carter (1980:181-182) traces eight Woccon words to Macro-Siouan roots, among them 'Wonsh-shee' (awl or needle; Catawba wą 'arrow') and 'Wee-kau' (belt; Catawba wiya 'string, rope'). It is a list of single words and says nothing about how Woccon built words. Rudes (2000:243) gives 'Wee-kau' no known origin. Macro-Siouan, the idea that the Siouan, Caddoan and Iroquoian families and Yuchi are related, is not proven.",
+      "source_page": 12,
+      "provenance_status": "inferred",
+      "citation_short": "Woccon by Carter.pdf n.d., p. 12",
+      "citation_full": "n.d.. *Woccon by Carter.pdf*.",
+      "grammar_domain": "morphology",
+      "pos_tag": "multi",
+      "construction_type": "coordination"
+    },
+    {
+      "text": "Woccon r stands beside Catawba n in some words. The known examples are all at the start of a word, and Rudes (2000:231) explains why: Catawba changed an old r to n before a nasal vowel, so Woccon has the older sound. His one example with n is the word for shell beads, and it depends on a corrected spelling (2000:231, 240). Carter (1980:174) gives two examples, but Rudes reads both differently. In 'Roo-iune' (blankets), Roo- is a separate piece, so its r does not match the n of Catawba nú·ne·ʔ (2000:233). In 'Reheshiwau' (afraid), the n of Catawba nąsyá·re· is not part of the root -saya·-, and how the Woccon word is built is unclear (2000:241). 'Ourka' (bear-skin) beside Catawba nəmęʔ 'bear' is not a safe example either, because the two may not be related. Carter also lists five words where both languages have r.",
+      "source_page": 13,
+      "provenance_status": "inferred",
+      "citation_short": "Woccon by Carter.pdf n.d., p. 13",
+      "citation_full": "n.d.. *Woccon by Carter.pdf*.",
+      "grammar_domain": "lexicon",
+      "pos_tag": "multi",
+      "construction_type": "coordination"
+    },
+    {
+      "text": "Woccon 'Nupsau' (eight) and Catawba dáwəsa 'eight' both appear to come from the word for 'two' (Rudes 1985:567).",
+      "provenance_status": "missing",
+      "citation_short": "Rudes-UniversalversusParticular-1985.pdf 1985",
+      "citation_full": "1985. *Rudes-UniversalversusParticular-1985.pdf*.",
+      "grammar_domain": "morphology",
+      "pos_tag": "numeral",
+      "construction_type": "coordination"
+    },
+    {
+      "text": "Woccon's words for 'seven' and 'eight' were probably made by taking away from ten. Rudes gives 'eight' as '(ten) lacking two'; 'seven', which is built on 'three', would be ten lacking three by the same reasoning, though Rudes does not spell that out. Catawba, Crow, Dakota, Hidatsa, Mandan and Winnebago do this for one or more of seven, eight and nine (Rudes 1985:568). It covers those two Woccon numbers only. The recorded 'eleven' and 'thirteen', as Rudes reads them, are made by adding.",
+      "source_page": 4,
+      "provenance_status": "inferred",
+      "citation_short": "Rudes-UniversalversusParticular-1985.pdf 1985, p. 4",
+      "citation_full": "1985. *Rudes-UniversalversusParticular-1985.pdf*.",
+      "grammar_domain": "semantics",
+      "pos_tag": "numeral",
+      "construction_type": "coordination"
+    },
+    {
+      "text": "Lawson's word for 'old woman' is 'Yicau', with y. Later copies misprint it as 'Zicau' or 'Ticau'. Carter (1980) matched its y to the y of a Catawba word for 'woman'. We follow Rudes (2000:242) instead, who takes the first part as yi- 'your'. Rudes finds no Catawba relative for the word as a whole. That Catawba also has yi- 'your' is from Siebert (1945:215), and setting the two side by side is our own step.",
+      "provenance_status": "missing",
+      "citation_short": "Carter-WocconLanguageNorth-1980.pdf 1980",
+      "citation_full": "1980. *Carter-WocconLanguageNorth-1980.pdf*.",
+      "grammar_domain": "phonology",
+      "pos_tag": "multi",
+      "construction_type": "coordination"
+    },
+    {
+      "text": "'Wawawa' (snow) seems to mean \"it's going to snow\": the word for snow plus an ending related to Catawba -we, which marks something that may happen (compare Catawba waʔwowe 'it may snow'). Carter (1980:173) says the word apparently has this ending; the meaning \"it's going to snow\" is from the editors of the Comparative Siouan Dictionary (2015, 'snow (1)'), who call the match probable. Carter reads 'Yawowa' (rain) the same way, as 'water' plus that ending; Rudes (2000:243) gives 'Yawowa' no known origin. Our own reading, not a scholar's: the Woccon ending looks like -wa or -wowa. Against it: Saraw Catawba wá·ʔwa 'snow' already ends in -wa without the ending (Rudes 2000:240), so the last -wa of 'Wawawa' may not be the ending. The community guide by Rebecca Fecher reads the word another way, as repeating for emphasis: 'snow heavily'. Catawba does repeat a word part for intensity (Siebert's notes), but no scholar says so of this word, and 'Yawowa' (rain) seems to have the same ending without a repeated first part. Both readings are kept and neither is settled. Not used to build words.",
+      "source_page": 5,
+      "provenance_status": "inferred",
+      "citation_short": "Carter-WocconLanguageNorth-1980.pdf 1980, p. 5",
+      "citation_full": "1980. *Carter-WocconLanguageNorth-1980.pdf*.",
+      "grammar_domain": "phonology",
+      "pos_tag": "affix",
+      "construction_type": "coordination"
+    },
+    {
+      "text": "'Yupyupseunne' (rundlet) is yup 'tree' said twice plus seunne 'river': a river lined with trees (Rudes 2000:233; the community guide by Rebecca Fecher reads it the same way). Carter (1980:173) earlier read it as 'wood' plus 'rum', from 'Yup-se' (rum). We follow Rudes.",
+      "source_page": 5,
+      "provenance_status": "inferred",
+      "citation_short": "Carter-WocconLanguageNorth-1980.pdf 1980, p. 5",
+      "citation_full": "1980. *Carter-WocconLanguageNorth-1980.pdf*.",
+      "grammar_domain": "morphology",
+      "pos_tag": "noun",
+      "construction_type": "coordination"
+    },
+    {
+      "text": "Catawba has an ending -mu 'in', as in yamu 'in the fire', and it appears with other Catawba roots (Carter 1980). That passage shows it for Catawba only. A possible Woccon relative is the end of the town name 'Yupwauremau', which Rudes (2000:239) reads as *ʔyap wári· ma 'loblolly pine place', beside Catawba ma 'there'. No scholar links the two; that is our own idea. It is a lead, not an ending to build words with.",
+      "source_page": 5,
+      "provenance_status": "inferred",
+      "citation_short": "Carter-WocconLanguageNorth-1980.pdf 1980, p. 5",
+      "citation_full": "1980. *Carter-WocconLanguageNorth-1980.pdf*.",
+      "grammar_domain": "morphology",
+      "pos_tag": "noun",
+      "construction_type": "na"
+    },
+    {
+      "text": "Woccon and Catawba share many consonants in related words: p with p, t with t, k with k, s with s, and h with h (Carter 1980, Table 2). Carter also matched Woccon h with Catawba s, but only from Lawson's 'Tauh-he' (dog), which Rudes reads as a slip for 'Taus-se'. That match is not used as a pattern.",
+      "source_page": 6,
+      "provenance_status": "inferred",
+      "citation_short": "Carter-WocconLanguageNorth-1980.pdf 1980, p. 6",
+      "citation_full": "1980. *Carter-WocconLanguageNorth-1980.pdf*.",
+      "grammar_domain": "phonology",
+      "pos_tag": "multi",
+      "construction_type": "coordination"
+    },
+    {
+      "text": "Woccon has m where Catawba has m and n in one known word: 'Nam-mee' (three, *ná·mi) beside Catawba ná·mina. Carter (1980) traces this to an older *mn. It is worth keeping as evidence of how the two languages split, but one word is a hint, not a rule to apply to other words.",
+      "provenance_status": "missing",
+      "citation_short": "Carter-WocconLanguageNorth-1980.pdf 1980",
+      "citation_full": "1980. *Carter-WocconLanguageNorth-1980.pdf*.",
+      "grammar_domain": "phonology",
+      "pos_tag": "multi",
+      "construction_type": "coordination"
+    },
+    {
+      "text": "Woccon kept r at the start of words, and Catawba changed it. In Catawba an initial r became d before an oral vowel and n before a nasal vowel, and some initial y also appears to come from r (Rudes 2000:231-232). In the words Rudes gives, Woccon r is the older sound.",
+      "provenance_status": "missing",
+      "citation_short": "Carter-WocconLanguageNorth-1980.pdf 1980",
+      "citation_full": "1980. *Carter-WocconLanguageNorth-1980.pdf*.",
+      "grammar_domain": "lexicon",
+      "pos_tag": "multi",
+      "construction_type": "coordination",
+      "source_page": 1
+    },
+    {
+      "text": "In the Esaw dialect of Catawba a first y- became n-: Esaw nų́če, Saraw yų́če 'beans' (Rudes 2003:220). So a Catawba word recorded with a first n- can stand beside Woccon y-. One recorded word fits, once its opening Roo- is taken off: 'Roo-iune' (blankets, *ruyú·ne·ʔ) beside Catawba nú·ne·ʔ (Rudes 2000:238). Rudes describes the Catawba dialects only; the link to Woccon is our own reading.",
+      "provenance_status": "missing",
+      "citation_short": "Carter-WocconLanguageNorth-1980.pdf 1980",
+      "citation_full": "1980. *Carter-WocconLanguageNorth-1980.pdf*.",
+      "grammar_domain": "lexicon",
+      "pos_tag": "multi",
+      "construction_type": "coordination",
+      "source_page": 1
+    },
+    {
+      "text": "Carter (1980:177) lists 'Yauta' (red) as a probable relative of Ofo 'ačhuti', Biloxi and Tutelo 'ačuti' and Lakhota 'luta'. Rudes (2000:242) compares Proto-Siouan *rúti 'red' and finds no Catawba relative. Carter says the first consonant of this root matches across these languages in a way that is apparently unique. Neither says that Woccon changed the sound in a way of its own.",
+      "source_page": 9,
+      "provenance_status": "inferred",
+      "citation_short": "Carter-WocconLanguageNorth-1980.pdf 1980, p. 9",
+      "citation_full": "1980. *Carter-WocconLanguageNorth-1980.pdf*.",
+      "grammar_domain": "phonology",
+      "pos_tag": "multi",
+      "construction_type": "coordination"
+    },
+    {
+      "text": "'Watt' (canoe) begins with w, as Proto-Siouan *wati 'boat' does; Ofo 'iyati' and Biloxi 'nahati' lost it (Carter 1980:177; Rudes 2000:242). This is one word. Proto-Siouan is a sister of the parent of Woccon and Catawba, not Woccon's ancestor. The Comparative Siouan Dictionary (2015, 'boat') marks the older form with a question mark and thinks the word may have been borrowed from an Algonquian language, so we treat it with care. Rudes (2000:229) counts it among the Woccon words that are clearly old.",
+      "source_page": 9,
+      "provenance_status": "inferred",
+      "citation_short": "Carter-WocconLanguageNorth-1980.pdf 1980, p. 9",
+      "citation_full": "1980. *Carter-WocconLanguageNorth-1980.pdf*.",
+      "grammar_domain": "phonology",
+      "pos_tag": "multi",
+      "construction_type": "coordination"
+    },
+    {
+      "text": "Lawson wrote 'Soone noponne' beside ten and 'Soone nomme' beside twelve. Carter (1980:178) and Rudes (2000:239, 241) both read them as eleven and thirteen: 'noponne' (*napiné) is one, and 'nomme' (*ná·mi) is three. They differ on 'Soone': Rudes reads it as ten (*są), while Carter reads it as 'more than', a match Carter calls weak, and takes the word for ten to be another piece, in 'Winnop' (twenty). Carter's clue was Lakhota, which can make eleven and twelve by putting sąm, short for sąpa 'more than', before 'one' and 'two'. That shortening is known from Lakhota, not from Woccon. On either reading Lawson recorded no word for twelve.",
+      "provenance_status": "missing",
+      "citation_short": "Carter-WocconLanguageNorth-1980.pdf 1980",
+      "citation_full": "1980. *Carter-WocconLanguageNorth-1980.pdf*.",
+      "grammar_domain": "morphology",
+      "pos_tag": "numeral",
+      "construction_type": "coordination"
+    },
+    {
+      "text": "The word for 'three' had an older *mn in the middle, seen in Catawba [naməne], Lakhota [yamni] and Omaha [đabđį]. Woccon 'Nam-mee' has only the m, like Hidatsa and Crow; Tutelo [nani] has only the n, like Ofo, Biloxi and the Chiwere languages (Carter 1980:179). This is one word, so it is a hint, not a change to apply to other words. The older form is shared with Proto-Siouan, a sister branch, and goes back to Proto-Siouan-Catawban (*ra·wrį in the Comparative Siouan Dictionary, 2015). Here Catawba, not Woccon, keeps more of the older word.",
+      "source_page": 11,
+      "provenance_status": "inferred",
+      "citation_short": "Carter-WocconLanguageNorth-1980.pdf 1980, p. 11",
+      "citation_full": "1980. *Carter-WocconLanguageNorth-1980.pdf*.",
+      "grammar_domain": "phonology",
+      "pos_tag": "multi",
+      "construction_type": "coordination"
+    },
+    {
+      "text": "The word for 'two' has the ending -re built in, in both Woccon ('Num-perre') and Catawba. Some Woccon compounds use the root without it (Carter 1980). This is shown for 'two' only, not for numbers in general.",
+      "provenance_status": "missing",
+      "citation_short": "Carter-WocconLanguageNorth-1980.pdf 1980",
+      "citation_full": "1980. *Carter-WocconLanguageNorth-1980.pdf*.",
+      "grammar_domain": "morphology",
+      "pos_tag": "affix",
+      "construction_type": "coordination"
+    },
+    {
+      "text": "Carter (1980:180-181) proposes that Woccon and Catawba y go back to a Proto-Macro-Siouan *y, with čh in Lakhota, as in 'Yonne' (tree) beside Lakhota čhą and 'Yauh' (road) beside čhąku. The match with Lakhota is well supported in Carter's list; the older form is not proven, because Macro-Siouan is not proven.",
+      "source_page": 13,
+      "provenance_status": "inferred",
+      "citation_short": "Carter-WocconLanguageNorth-1980.pdf 1980, p. 13",
+      "citation_full": "1980. *Carter-WocconLanguageNorth-1980.pdf*.",
+      "grammar_domain": "historical",
+      "pos_tag": "multi",
+      "construction_type": "coordination"
+    },
+    {
+      "text": "Carter (1980:181) sees wa- in Woccon and Catawba beside hu- in Proto-North-Caddoan in two Woccon words, 'Wawawa' (snow) and 'Wattapi untakeer' (star). A third set, 'earth', has no Woccon word. Carter says the number of sets is small. Macro-Siouan, the idea that the Siouan, Caddoan and Iroquoian families and Yuchi are related, is not proven.",
+      "source_page": 13,
+      "provenance_status": "inferred",
+      "citation_short": "Carter-WocconLanguageNorth-1980.pdf 1980, p. 13",
+      "citation_full": "1980. *Carter-WocconLanguageNorth-1980.pdf*.",
+      "grammar_domain": "historical",
+      "pos_tag": "multi",
+      "construction_type": "coordination"
+    },
+    {
+      "text": "'Wonsh-shee' (awl or needle) begins with a word for 'arrow', like Catawba wą and Proto-Siouan *mą (Carter 1980:181; Rudes 2000:238). Carter (1980:174) also links 'Wee-kau' (belt) to Catawba wiya 'string, rope', but Rudes (2000:243) gives it no known origin. The rest of 'Wee-kau' is not explained.",
+      "source_page": 13,
+      "provenance_status": "inferred",
+      "citation_short": "Carter-WocconLanguageNorth-1980.pdf 1980, p. 13",
+      "citation_full": "1980. *Carter-WocconLanguageNorth-1980.pdf*.",
+      "grammar_domain": "morphology",
+      "pos_tag": "noun",
+      "construction_type": "coordination"
+    },
+    {
+      "text": "Lawson's 'Num-perre' (two) and 'Nam-mee' (three) are two separate words, each with its own Catawba match: ną́pari 'two' and ná·mina 'three' (Carter 1980:172; Rudes 2000:240). Num- and Nam- are not a shared piece for numbers.",
+      "source_page": 14,
+      "provenance_status": "inferred",
+      "citation_short": "Carter-WocconLanguageNorth-1980.pdf 1980, p. 14",
+      "citation_full": "1980. *Carter-WocconLanguageNorth-1980.pdf*.",
+      "grammar_domain": "morphology",
+      "pos_tag": "affix",
+      "construction_type": "coordination"
+    },
+    {
+      "text": "Woccon k might match Catawba m, but only if 'Ourka' (bear-skin) and Catawba nəmęʔ 'bear' are related. Carter (1980) offers this as a possibility, with both sounds from an older kw-like sound. Rudes (2000) instead reads the word as 'Ounka' (*hų́ka·). It is not used as a pattern.",
+      "source_page": 14,
+      "provenance_status": "inferred",
+      "citation_short": "Carter-WocconLanguageNorth-1980.pdf 1980, p. 14",
+      "citation_full": "1980. *Carter-WocconLanguageNorth-1980.pdf*.",
+      "grammar_domain": "phonology",
+      "pos_tag": "multi",
+      "construction_type": "na"
+    }
+  ],
+  "community_pronunciation_notes": [
+    {
+      "text": "In some cases a Woccon word has a nasal vowel where the corresponding Catawba word has a long oral vowel.",
+      "source_page": 1,
+      "provenance_status": "verified",
+      "citation_short": "Resurrecting Coastal Catawban - The Reconstitudes Phonology and Morpology of ... n.d., p. 1",
+      "citation_full": "n.d.. *Resurrecting Coastal Catawban - The Reconstitudes Phonology and Morpology of the Woccon Language*."
+    },
+    {
+      "text": "Woccon phoneme inventory can be reconstituted by examining words that have certain Catawba cognates.",
+      "source_page": 1,
+      "provenance_status": "verified",
+      "citation_short": "Resurrecting Coastal Catawban - The Reconstitudes Phonology and Morpology of ... n.d., p. 1",
+      "citation_full": "n.d.. *Resurrecting Coastal Catawban - The Reconstitudes Phonology and Morpology of the Woccon Language*."
+    },
+    {
+      "text": "Woccon had twelve vowel phonemes: four short oral vowels (i, e, a, u), four long oral vowels (i·, e·, a·, u·), and four nasal vowels (į, ę, ą, ų).",
+      "source_page": 1,
+      "provenance_status": "verified",
+      "citation_short": "Resurrecting Coastal Catawban - The Reconstitudes Phonology and Morpology of ... n.d., p. 1",
+      "citation_full": "n.d.. *Resurrecting Coastal Catawban - The Reconstitudes Phonology and Morpology of the Woccon Language*."
+    },
+    {
+      "text": "English orthography does not provide a distinctive means for writing nasal vowels, particularly before fricatives.",
+      "source_page": 2,
+      "provenance_status": "manual",
+      "citation_short": "Resurrecting Coastal Catawban - The Reconstitudes Phonology and Morpology of ... n.d., p. 2",
+      "citation_full": "n.d.. *Resurrecting Coastal Catawban - The Reconstitudes Phonology and Morpology of the Woccon Language*."
+    },
+    {
+      "text": "In Catawba, š is extremely rare and b is not very frequent (Rudes 2000:231).",
+      "source_page": 1,
+      "provenance_status": "verified",
+      "citation_short": "Resurrecting Coastal Catawban - The Reconstitudes Phonology and Morpology of ... n.d., p. 1",
+      "citation_full": "n.d.. *Resurrecting Coastal Catawban - The Reconstitudes Phonology and Morpology of the Woccon Language*."
+    },
+    {
+      "text": "The phoneme ʔ is assumed for Woccon although not attested in the data",
+      "source_page": 1,
+      "provenance_status": "verified",
+      "citation_short": "Resurrecting Coastal Catawban - The Reconstitudes Phonology and Morpology of ... n.d., p. 1",
+      "citation_full": "n.d.. *Resurrecting Coastal Catawban - The Reconstitudes Phonology and Morpology of the Woccon Language*."
+    },
+    {
+      "text": "The Woccon command ending appears to be -te·, as in *ni ku·ʔrá·te· 'give me something to eat' and *kú·wate· 'come along!'. Catawba has -de·. Rudes (2000:234) takes this to mean that an older t became d between vowels in Catawba, and that Woccon kept the t. It rests on two phrases, and the t in the second comes from correcting Lawson's 'Quauke' to 'Quaute'.",
+      "source_page": 1,
+      "provenance_status": "verified",
+      "citation_short": "Resurrecting Coastal Catawban - The Reconstitudes Phonology and Morpology of ... n.d., p. 1",
+      "citation_full": "n.d.. *Resurrecting Coastal Catawban - The Reconstitudes Phonology and Morpology of the Woccon Language*."
+    },
+    {
+      "text": "There was a longstanding vacillation in the pronunciation of long oral vowels and nasal vowels in Catawban languages.",
+      "source_page": 1,
+      "provenance_status": "verified",
+      "citation_short": "Resurrecting Coastal Catawban - The Reconstitudes Phonology and Morpology of ... n.d., p. 1",
+      "citation_full": "n.d.. *Resurrecting Coastal Catawban - The Reconstitudes Phonology and Morpology of the Woccon Language*."
+    },
+    {
+      "text": "In citing Woccon words, the elongated 's' is replaced with non-elongated 's' in the documentation by Rudes and Carter.",
+      "source_page": 7,
+      "provenance_status": "manual",
+      "citation_short": "Resurrecting Coastal Catawban - The Reconstitudes Phonology and Morpology of ... n.d., p. 7",
+      "citation_full": "n.d.. *Resurrecting Coastal Catawban - The Reconstitudes Phonology and Morpology of the Woccon Language*."
+    },
+    {
+      "text": "The Catawba word for river is typically pronounced [íswą] with syncope of the second vowel.",
+      "source_page": 1,
+      "provenance_status": "verified",
+      "citation_short": "Resurrecting Coastal Catawban - The Reconstitudes Phonology and Morpology of ... n.d., p. 1",
+      "citation_full": "n.d.. *Resurrecting Coastal Catawban - The Reconstitudes Phonology and Morpology of the Woccon Language*."
+    },
+    {
+      "text": "Lawson used a wide variety of different grapheme combinations to render medial č for both Woccon and Tuscarora.",
+      "source_page": 1,
+      "provenance_status": "verified",
+      "citation_short": "Resurrecting Coastal Catawban - The Reconstitudes Phonology and Morpology of ... n.d., p. 1",
+      "citation_full": "n.d.. *Resurrecting Coastal Catawban - The Reconstitudes Phonology and Morpology of the Woccon Language*."
+    },
+    {
+      "text": "In one Woccon word, dy in the middle was apparently said [dz], a pronunciation also recorded for Catawba (Rudes 2000:238). It rests on a corrected spelling of Lawson's, and Rudes finds no separate d sound in Woccon (2000:231).",
+      "source_page": 1,
+      "provenance_status": "verified",
+      "citation_short": "Resurrecting Coastal Catawban - The Reconstitudes Phonology and Morpology of ... n.d., p. 1",
+      "citation_full": "n.d.. *Resurrecting Coastal Catawban - The Reconstitudes Phonology and Morpology of the Woccon Language*."
+    },
+    {
+      "text": "In 'Punnum-punne' (four), the r's turned into n's because of the nasal vowel in the middle of the word: the older form is *párąpari, beside Catawba párapari (Rudes 2000, item 18). This happened in Woccon, not Catawba. It is shown by one word, and 'Num-perre' (two, *ną́pari) has a nasal vowel but keeps its r, so it is a possible change, not an automatic one. When a rebuilt word has an r near a nasal vowel, show both r and n as possible.",
+      "source_page": 1,
+      "provenance_status": "verified",
+      "citation_short": "Resurrecting Coastal Catawban - The Reconstitudes Phonology and Morpology of ... n.d., p. 1",
+      "citation_full": "n.d.. *Resurrecting Coastal Catawban - The Reconstitudes Phonology and Morpology of the Woccon Language*."
+    },
+    {
+      "text": "In 'Mothei' (give it to me), which Rudes reads as *wį́tite·, Rudes assumes that the unstressed second vowel weakened and dropped out, as happens in Catawba (2000:238).",
+      "source_page": 1,
+      "provenance_status": "verified",
+      "citation_short": "Resurrecting Coastal Catawban - The Reconstitudes Phonology and Morpology of ... n.d., p. 1",
+      "citation_full": "n.d.. *Resurrecting Coastal Catawban - The Reconstitudes Phonology and Morpology of the Woccon Language*."
+    },
+    {
+      "text": "The Catawba word for river, í·suwąʔ, is typically pronounced [í·swąʔ], with syncope of the second vowel (Rudes 2000:240). The short form has the hook under its last vowel where Rudes prints it on p. 236, [íswą]; on p. 240 the hook can't be made out in the scan.",
+      "source_page": 1,
+      "provenance_status": "verified",
+      "citation_short": "Resurrecting Coastal Catawban - The Reconstitudes Phonology and Morpology of ... n.d., p. 1",
+      "citation_full": "n.d.. *Resurrecting Coastal Catawban - The Reconstitudes Phonology and Morpology of the Woccon Language*."
+    },
+    {
+      "text": "Either Woccon or Catawba has metathesized the first two syllables of the sun/moon word",
+      "source_page": 1,
+      "provenance_status": "verified",
+      "citation_short": "Resurrecting Coastal Catawban - The Reconstitudes Phonology and Morpology of ... n.d., p. 1",
+      "citation_full": "n.d.. *Resurrecting Coastal Catawban - The Reconstitudes Phonology and Morpology of the Woccon Language*."
+    },
+    {
+      "text": "Lawson spelled the name of the Woccon three ways: Woccon, Waccon and Wacon (Carter 1980:170).",
+      "source_page": 170,
+      "provenance_status": "inferred",
+      "citation_short": "Carter-WocconLanguageNorth-1980.pdf 1980, p. 170",
+      "citation_full": "1980. *Carter-WocconLanguageNorth-1980.pdf*."
+    },
+    {
+      "text": "Historical transcription errors are documented in Woccon materials. Schoolcraft's 1855 reproduction of Lawson's Woccon vocabulary contains \"a number of significant errors in transcription.\" In Schoolcraft's comparative word list, \"of the sixteen Woccon forms cited, seven contain significant transcriptional errors, even when compared with the Woccon vocabulary presented by Schoolcraft a few pages earlier.\" This indicates inconsistent orthographic representation across sources and highlights the need for careful evaluation of attested forms when working with historical Woccon data.",
+      "source_page": 3,
+      "provenance_status": "inferred",
+      "citation_short": "Carter-WocconLanguageNorth-1980.pdf 1980, p. 3",
+      "citation_full": "1980. *Carter-WocconLanguageNorth-1980.pdf*."
+    },
+    {
+      "text": "Lawson wrote 'Yicau' (old woman) with y; 'Zicau' and 'Ticau' are later copying mistakes. Its first part is probably yi- 'your' (Rudes 2000:242). Catawba has yi- 'your' too (Siebert 1945:215), so Woccon y stands beside Catawba y in that piece. That comparison is our own; Rudes finds no Catawba relative for the whole word.",
+      "provenance_status": "missing",
+      "citation_short": "Carter-WocconLanguageNorth-1980.pdf 1980",
+      "citation_full": "1980. *Carter-WocconLanguageNorth-1980.pdf*."
+    },
+    {
+      "text": "Orthographic uncertainty exists in Lawson's 1709 transcription where final letters are almost completely 'filled,' making it unclear whether 'e' or 'o' was intended. This affects the forms Punnum-punne (four) and Rooesoo possoo (stockings), where the final vowel quality cannot be definitively determined from the 1709 printing.",
+      "source_page": 5,
+      "provenance_status": "inferred",
+      "citation_short": "Carter-WocconLanguageNorth-1980.pdf 1980, p. 5",
+      "citation_full": "1980. *Carter-WocconLanguageNorth-1980.pdf*."
+    },
+    {
+      "text": "The 1709 print has 'Ynpyupseunne' (rundlet). The first n is almost certainly an upside-down u, so we read the word as 'Yupyupseunne' (Carter 1980:173; Rudes 2000:233).",
+      "source_page": 5,
+      "provenance_status": "inferred",
+      "citation_short": "Carter-WocconLanguageNorth-1980.pdf 1980, p. 5",
+      "citation_full": "1980. *Carter-WocconLanguageNorth-1980.pdf*."
+    },
+    {
+      "text": "Lawson's j is said 'y' (Rebecca Fecher's sound key of Dec 30, 2026; the language committee's notes of June 23, 2025, with the Siouan linguist Corey Roberts, also have it as 'yuh'). This replaces 'ch' in the earlier community guide. He used it in only two words, 'Ejau' (water) and 'Noppinjure'. For the record, Carter (1980:173-174) left its sound open and Rudes (2000:242) writes y in 'Noppinjure'.",
+      "provenance_status": "missing",
+      "citation_short": "Carter-WocconLanguageNorth-1980.pdf 1980",
+      "citation_full": "1980. *Carter-WocconLanguageNorth-1980.pdf*."
+    },
+    {
+      "text": "Carter (1980:174, Table 2) lists consonants that recur across 34 pairs of similar Woccon and Catawba words. As Woccon : Catawba they are p:p, t:t, k:k, s:s, h:h, h:s (set 8, 'dog'), m:m, n:n, n:r, r:n, r:r, w:w, y:y, m:mn, š:š (set 31, 'afraid') and š:s (set 25). Several rest on one word. Rudes (2000) reads the words behind h:s, š:š, š:s and r:n differently, and finds no š in Woccon (2000:231); where the two differ we follow Rudes. Carter says these matches are probably not enough by themselves to show that the languages share an ancestor. His case for that rests on everyday words, little sign of borrowing, and old Siouan words kept in Woccon (1980:174-175).",
+      "source_page": 6,
+      "provenance_status": "inferred",
+      "citation_short": "Carter-WocconLanguageNorth-1980.pdf 1980, p. 6",
+      "citation_full": "1980. *Carter-WocconLanguageNorth-1980.pdf*."
+    },
+    {
+      "text": "Carter's table of sound matches (1980:174) covers consonants only, because Lawson was apparently less consistent in writing down vowels. Rudes (2000:230-231) does compare the vowels.",
+      "provenance_status": "missing",
+      "citation_short": "Carter-WocconLanguageNorth-1980.pdf 1980",
+      "citation_full": "1980. *Carter-WocconLanguageNorth-1980.pdf*."
+    },
+    {
+      "text": "Speaking advice: r is rolled lightly, as in Spanish, as the Siouan linguist Corey Roberts taught the community. The community list also says 'trilled slightly, as in Spanish'. Siebert's notes describe Catawba r as a quick tap of the tongue, sometimes trilled, and Gatschet (1900:529) calls it a trill. n is a plain n.",
+      "provenance_status": "verified",
+      "citation_short": "Corey Roberts, Siouan linguist, as taught to the community; Rebecca Fecher, Woccon Pronunciation/Grammar Guide (community guide)",
+      "citation_full": "Fecher, Rebecca. *Woccon Pronunciation/Grammar Guide*. Work in progress, community document.",
+      "construction_type": null,
+      "grammar_domain": "phonology",
+      "pos_tag": null,
+      "source_page": null
+    },
+    {
+      "text": "č is said 'ch'. The mark ʔ is the catch between 'uh' and 'oh' in 'uh-oh' (the community guide by Rebecca Fecher).",
+      "provenance_status": "verified",
+      "citation_short": "Rebecca Fecher, Woccon Pronunciation/Grammar Guide (community guide)",
+      "citation_full": "Fecher, Rebecca. *Woccon Pronunciation/Grammar Guide*. Work in progress, community document.",
+      "construction_type": null,
+      "grammar_domain": "phonology",
+      "pos_tag": null,
+      "source_page": null
+    },
+    {
+      "text": "The community guide by Rebecca Fecher has two keys for vowels. First: a 'ah' as in father, e 'ay' as in way, i 'ee' as in weep, o 'oh' as in row, oo a long 'oh', u 'oo' as in choose. Second: oo is u, o is 'ah', che is 'chi', ou is 'oo', au is 'aw', e is 'eh'. Our own reading: the first is for the modern spelling and the second for Lawson's English spelling, where one letter can stand for more than one sound.",
+      "provenance_status": "verified",
+      "citation_short": "Rebecca Fecher, Woccon Pronunciation/Grammar Guide (community guide)",
+      "citation_full": "Fecher, Rebecca. *Woccon Pronunciation/Grammar Guide*. Work in progress, community document.",
+      "construction_type": null,
+      "grammar_domain": "phonology",
+      "pos_tag": null,
+      "source_page": null
+    },
+    {
+      "text": "Carter (1980:175-176) lists sound differences that set Woccon apart from Catawba: m where Catawba has m and n, known from one word ('three'), and r where Catawba has n in some words. Rudes (2000) reads both of Carter's words with r and n differently, but explains the same match in another word.",
+      "provenance_status": "missing",
+      "citation_short": "Carter-WocconLanguageNorth-1980.pdf 1980",
+      "citation_full": "1980. *Carter-WocconLanguageNorth-1980.pdf*."
+    },
+    {
+      "text": "All forms have been normalized to a common orthography, except for Woccon. This indicates that Woccon forms in the study retain their original orthographic representation rather than being converted to a standardized writing system used for other Siouan languages in the comparative analysis.",
+      "provenance_status": "missing",
+      "citation_short": "Carter-WocconLanguageNorth-1980.pdf 1980",
+      "citation_full": "1980. *Carter-WocconLanguageNorth-1980.pdf*."
+    },
+    {
+      "text": "Ofo and Biloxi lost an early w at the start of 'boat, canoe' and later put in another consonant: y in Ofo 'iyati', h in Biloxi 'nahati' (Carter 1980:177). Woccon 'Watt', Lakhota 'wata' and Crow 'wa·ce' keep w. This is about Ofo and Biloxi, not a Woccon change.",
+      "source_page": 9,
+      "provenance_status": "inferred",
+      "citation_short": "Carter-WocconLanguageNorth-1980.pdf 1980, p. 9",
+      "citation_full": "1980. *Carter-WocconLanguageNorth-1980.pdf*."
+    },
+    {
+      "text": "In the word for 'red', the first sound differs from language to language: Woccon 'Yauta', Ofo 'ačhuti', Biloxi 'ačuti', Tutelo 'ačuti', Lakhota 'luta'. Carter (1980:177) calls the match 'apparently unique', meaning it is known from this one set. It does not show a Woccon sound change.",
+      "source_page": 9,
+      "provenance_status": "inferred",
+      "citation_short": "Carter-WocconLanguageNorth-1980.pdf 1980, p. 9",
+      "citation_full": "1980. *Carter-WocconLanguageNorth-1980.pdf*."
+    },
+    {
+      "text": "Woccon and Tutelo had quite distinct sound histories, as a number of Carter's word comparisons show (1980:177).",
+      "source_page": 9,
+      "provenance_status": "inferred",
+      "citation_short": "Carter-WocconLanguageNorth-1980.pdf 1980, p. 9",
+      "citation_full": "1980. *Carter-WocconLanguageNorth-1980.pdf*."
+    },
+    {
+      "text": "Carter (1980) compares the first part of Woccon 'Winnop' (twenty) with words for 'ten' in related languages: Catawba pičanə, Tutelo pucka, Lakhota wikčemna and Crow pireka. The Lakhota wi- is an unusual match. This is comparison only: 'pea' in 'eleven' is a copying mistake for 'sea' and is not a word for 'ten'.",
+      "source_page": 10,
+      "provenance_status": "inferred",
+      "citation_short": "Carter-WocconLanguageNorth-1980.pdf 1980, p. 10",
+      "citation_full": "1980. *Carter-WocconLanguageNorth-1980.pdf*."
+    },
+    {
+      "text": "In one known word, 'Nam-mee' (three), Woccon has m where related languages show an older *mn: Catawba [naməne], Lakhota [yamni], Omaha [đabđį]. Tutelo has [nani] (Carter 1980:179). No other Woccon word shows this.",
+      "source_page": 11,
+      "provenance_status": "inferred",
+      "citation_short": "Carter-WocconLanguageNorth-1980.pdf 1980, p. 11",
+      "citation_full": "1980. *Carter-WocconLanguageNorth-1980.pdf*."
+    },
+    {
+      "text": "Woccon and Tutelo had quite distinct phonological histories, as revealed by cognate sets. This phonological divergence distinguishes Woccon from Tutelo and indicates separate historical development paths within the Siouan language family.",
+      "provenance_status": "missing",
+      "citation_short": "Carter-WocconLanguageNorth-1980.pdf 1980",
+      "citation_full": "1980. *Carter-WocconLanguageNorth-1980.pdf*."
+    },
+    {
+      "text": "The most frequent Woccon-Catawba sound correspondence is the reflex of an older [*y], shared with Proto-Siouan. This correspondence has been extended to other Macro-Siouan languages in comparative analysis. Woccon and Catawba form their own branch, a sister of Siouan proper. Both keep y where some Siouan languages, such as Lakhota, changed it.",
+      "source_page": 12,
+      "provenance_status": "inferred",
+      "citation_short": "Carter-WocconLanguageNorth-1980.pdf 1980, p. 12",
+      "citation_full": "1980. *Carter-WocconLanguageNorth-1980.pdf*."
+    },
+    {
+      "text": "Carter's Table 4 (1980:181) lists what an older *y became: y in Woccon, Catawba, Biloxi, Kitsai and Wichita, čh in Lakhota, y or j in Seneca, *l in Proto-North-Caddoan, and y or š in Yuchi. Kitsai, Wichita and Proto-North-Caddoan have one example each. Macro-Siouan, the idea that the Siouan, Caddoan and Iroquoian families and Yuchi are related, is not proven.",
+      "source_page": 13,
+      "provenance_status": "inferred",
+      "citation_short": "Carter-WocconLanguageNorth-1980.pdf 1980, p. 13",
+      "citation_full": "1980. *Carter-WocconLanguageNorth-1980.pdf*."
+    },
+    {
+      "text": "In three word sets Carter (1980:181) sees wa- or ma- in Woccon and Catawba beside hu- in Proto-North-Caddoan: snow (Woccon 'Wawawa'; Catawba waʔ; *huna·uʔ), star ('Wattapi untakeer'; wapitnu; *hu·piri) and earth (no Woccon word; Catawba manu·; *huna·nuʔ; Caddo wa·dat). Caddo keeps wa- in 'earth', so Carter takes hu- as the newer sound. Macro-Siouan, the idea that the Siouan, Caddoan and Iroquoian families and Yuchi are related, is not proven.",
+      "source_page": 13,
+      "provenance_status": "inferred",
+      "citation_short": "Carter-WocconLanguageNorth-1980.pdf 1980, p. 13",
+      "citation_full": "1980. *Carter-WocconLanguageNorth-1980.pdf*."
+    },
+    {
+      "text": "Carter (1980:180-181) compares Woccon and Catawba y with sounds in Seneca and Yuchi, and finds those examples 'especially convincing', while saying the number of likely matches is quite low. Macro-Siouan, the idea that the Siouan, Caddoan and Iroquoian families and Yuchi are related, is not proven. Seneca and Yuchi are not known relatives of Woccon.",
+      "provenance_status": "missing",
+      "citation_short": "Carter-WocconLanguageNorth-1980.pdf 1980",
+      "citation_full": "1980. *Carter-WocconLanguageNorth-1980.pdf*."
+    },
+    {
+      "text": "Catawba 'eight' is recorded as dáwəsa, dáwussa and dáwĕsa. It is related to Woccon 'Nupsau' (eight) (Rudes 1985). The word begins with one plain d; there is no special 'double d' sound.",
+      "source_page": 3,
+      "provenance_status": "inferred",
+      "citation_short": "Rudes-UniversalversusParticular-1985.pdf 1985, p. 3",
+      "citation_full": "1985. *Rudes-UniversalversusParticular-1985.pdf*."
+    },
+    {
+      "text": "Older-form evidence: Rudes (1985:567) traces Catawba wasignúre 'seven' to Proto-Siouan *sakuwĩ, by way of a stage Catawba and Woccon shared, *wa-sakuwĩ́-re. Woccon has a different word for seven, 'Nommis-sau', built on 'three', so this word gives no Woccon form.",
+      "source_page": 3,
+      "provenance_status": "inferred",
+      "citation_short": "Rudes-UniversalversusParticular-1985.pdf 1985, p. 3",
+      "citation_full": "1985. *Rudes-UniversalversusParticular-1985.pdf*."
+    },
+    {
+      "text": "Catawba only, as Rudes proposes it: *wasakuwĩ́re > *wasəkumĩ́re > *wasəgmṹre > wasignúre 'seven' (Rudes 1985:567). Unstressed vowels weakened and dropped, k became g, and w became m. If so, it shows how Catawba moved away from the shared older stage. It is not evidence that Woccon made these changes.",
+      "provenance_status": "missing",
+      "citation_short": "Rudes-UniversalversusParticular-1985.pdf 1985",
+      "citation_full": "1985. *Rudes-UniversalversusParticular-1985.pdf*."
+    },
+    {
+      "text": "Within Catawba, the older recording lubbosa 'eight' (Gallatin 1836) has b where later ones have w: dowĕsaré, dáwussa, dáwĕsa (Rudes 1985). Rudes takes the b as the unweakened sound, so this is a change inside Catawba. Woccon 'Nupsau' has p.",
+      "provenance_status": "missing",
+      "citation_short": "Rudes-UniversalversusParticular-1985.pdf 1985",
+      "citation_full": "1985. *Rudes-UniversalversusParticular-1985.pdf*."
+    },
+    {
+      "text": "Historical transcription errors are documented in Woccon materials. Schoolcraft's 1855 reproduction of Lawson's Woccon vocabulary contains \"a number of significant errors in transcription.\" Additionally, in Schoolcraft's comparative word list between Woccon and Catawba, \"of the sixteen Woccon forms cited, seven contain significant transcriptional errors, even when compared with the Woccon vocabulary presented by Schoolcraft a few pages earlier.\" This indicates that multiple versions of Woccon word transcriptions exist with varying accuracy, requiring careful source verification for pronunciation and phonological analysis.",
+      "source_page": 3,
+      "provenance_status": "inferred",
+      "citation_short": "Carter-WocconLanguageNorth-1980.pdf 1980, p. 3",
+      "citation_full": "1980. *Carter-WocconLanguageNorth-1980.pdf*."
+    },
+    {
+      "text": "Orthographic uncertainty in Woccon transcription: The final letters of some forms (Punnum-punne and Rooesoo possoo) are almost completely \"filled\" in the 1709 printing, making it unclear whether 'e' or 'o' was intended. This indicates potential ambiguity in vowel representation in historical Woccon documentation.",
+      "source_page": 5,
+      "provenance_status": "inferred",
+      "citation_short": "Carter-WocconLanguageNorth-1980.pdf 1980, p. 5",
+      "citation_full": "1980. *Carter-WocconLanguageNorth-1980.pdf*."
+    },
+    {
+      "text": "In the 1709 print of 'Ynpyupseunne' (rundlet) the first n is almost certainly an upside-down u, so the word begins yup- (Carter 1980:173). It is one letter in one word. It is no reason to change n to u elsewhere.",
+      "source_page": 5,
+      "provenance_status": "inferred",
+      "citation_short": "Carter-WocconLanguageNorth-1980.pdf 1980, p. 5",
+      "citation_full": "1980. *Carter-WocconLanguageNorth-1980.pdf*."
+    },
+    {
+      "text": "Carter (1980:173-174) left open what sound Lawson's letter j stands for. Lawson used y a great deal and j only twice, and both letters are very rare in the Tuscarora and Pamlico lists. Rebecca Fecher's sound key has since settled it as y for the community, and Rudes (2000:240, 242) writes y in both words.",
+      "source_page": 6,
+      "provenance_status": "inferred",
+      "citation_short": "Carter-WocconLanguageNorth-1980.pdf 1980, p. 6",
+      "citation_full": "1980. *Carter-WocconLanguageNorth-1980.pdf*."
+    },
+    {
+      "text": "Both Ofo and Biloxi lost initial [w] at a relatively early stage in their development from Proto-Siouan; the Ofo [y] and Biloxi [h] are epenthetic. Carter's example (1980:177) is the word for 'boat, canoe': Woccon 'Watt', Ofo 'iyati', Biloxi 'nahati', Lakhota 'wata', Crow 'wa·ce', reconstructed Proto-Siouan '*wati'. The Woccon form has the initial [w] that Proto-Siouan, the sister of the branch Woccon belongs to, also has, while Ofo developed epenthetic [y] and Biloxi developed epenthetic [h] after losing the original initial [w].",
+      "source_page": 9,
+      "provenance_status": "inferred",
+      "citation_short": "Carter-WocconLanguageNorth-1980.pdf 1980, p. 9",
+      "citation_full": "1980. *Carter-WocconLanguageNorth-1980.pdf*."
+    },
+    {
+      "text": "Carter (1980:177) compares Woccon 'Yauta' (red) with Ofo 'ačhuti', Biloxi 'ačuti', Tutelo 'ačuti' and Lakhota 'luta', and notes that the first consonant of this root matches across the languages in a way that is apparently seen in no other set. One word is not a pattern to apply elsewhere.",
+      "source_page": 9,
+      "provenance_status": "inferred",
+      "citation_short": "Carter-WocconLanguageNorth-1980.pdf 1980, p. 9",
+      "citation_full": "1980. *Carter-WocconLanguageNorth-1980.pdf*."
+    },
+    {
+      "text": "Carter (1980:177-179) finds no special tie between Woccon and Tutelo, though the two were spoken fairly near each other. The word for 'three' is Carter's example: Woccon 'Nam-mee' kept m, Tutelo [nani] kept n.",
+      "source_page": 9,
+      "provenance_status": "inferred",
+      "citation_short": "Carter-WocconLanguageNorth-1980.pdf 1980, p. 9",
+      "citation_full": "1980. *Carter-WocconLanguageNorth-1980.pdf*."
+    },
+    {
+      "text": "The most frequent sound match between Woccon and Catawba is y with y, which Carter (1980:180) traces to an older *y that Proto-Siouan had too. Not every y is that old: some Catawba y at the start of a word appears to come from r (Rudes 2000:231-232). Carter also compares this y with other Macro-Siouan languages, but Macro-Siouan is not proven.",
+      "source_page": 12,
+      "provenance_status": "inferred",
+      "citation_short": "Carter-WocconLanguageNorth-1980.pdf 1980, p. 12",
+      "citation_full": "1980. *Carter-WocconLanguageNorth-1980.pdf*."
+    },
+    {
+      "text": "The word sets behind Carter's comparison of y across languages (1980:181) include tree (Woccon 'Yonne'; Catawba yana-; Lakhota čhą; Biloxi ayą; Yuchi ya), fire ('Yau'; ya-; čhąka; Yuchi yaxti), snake ('Yau-hauk'; ya; Yuchi ša) and road ('Yauh'; yą; čhąku). 'Fish' ('Yacunne'; yiʔ; Yuchi šu) is less certain, since Carter and Rudes both doubt how it is built. Macro-Siouan, the idea that the Siouan, Caddoan and Iroquoian families and Yuchi are related, is not proven.",
+      "source_page": 13,
+      "provenance_status": "inferred",
+      "citation_short": "Carter-WocconLanguageNorth-1980.pdf 1980, p. 13",
+      "citation_full": "1980. *Carter-WocconLanguageNorth-1980.pdf*."
+    },
+    {
+      "text": "Carter (1980:181) thinks wa- is older than the hu- of Proto-North-Caddoan, because Caddo has wa·dat 'earth'. The number of word sets is small, and this compares whole language families. It gives no rule for building Woccon words.",
+      "source_page": 13,
+      "provenance_status": "inferred",
+      "citation_short": "Carter-WocconLanguageNorth-1980.pdf 1980, p. 13",
+      "citation_full": "1980. *Carter-WocconLanguageNorth-1980.pdf*."
+    },
+    {
+      "text": "Carter's Table 4 (1980:181) follows one sound only, y, from Woccon and Catawba to other languages including Seneca and Yuchi. The other word sets there, such as 'clay', 'head', 'house' and 'sun', are separate comparisons and are not in the table. Two of them change on Rudes's reading: 'Ouke' (house) is a copying mistake for 'Suke', like Catawba suk, and 'Wittapare' (sun, moon) means 'it is sky' (2000:234, 239). Macro-Siouan, the idea that the Siouan, Caddoan and Iroquoian families and Yuchi are related, is not proven.",
+      "provenance_status": "missing",
+      "citation_short": "Carter-WocconLanguageNorth-1980.pdf 1980",
+      "citation_full": "1980. *Carter-WocconLanguageNorth-1980.pdf*."
+    }
+  ],
+  "community_cultural_notes": [
+    {
+      "text": "The Woccon had two towns, Yupwauremau and Tooptatmeer (Lawson 1709:234; Rudes 2000:228).",
+      "source_page": 1,
+      "provenance_status": "verified",
+      "citation_short": "Resurrecting Coastal Catawban - The Reconstitudes Phonology and Morpology of ... n.d., p. 1",
+      "citation_full": "n.d.. *Resurrecting Coastal Catawban - The Reconstitudes Phonology and Morpology of the Woccon Language*."
+    },
+    {
+      "text": "The Woccon villages were located about two leagues east of the southern Tuscarora villages between the Neuse River and Contentnea Creek.",
+      "source_page": 1,
+      "provenance_status": "verified",
+      "citation_short": "Resurrecting Coastal Catawban - The Reconstitudes Phonology and Morpology of ... n.d., p. 1",
+      "citation_full": "n.d.. *Resurrecting Coastal Catawban - The Reconstitudes Phonology and Morpology of the Woccon Language*."
+    },
+    {
+      "text": "Rudes (2000:228) says the Woccon joined the neighboring Tuscarora towns in the Tuscarora wars of 1711-1713, and were most likely absorbed by the larger Tuscarora tribe after the defeat.",
+      "source_page": 1,
+      "provenance_status": "manual",
+      "citation_short": "Resurrecting Coastal Catawban - The Reconstitudes Phonology and Morpology of ... n.d., p. 1",
+      "citation_full": "n.d.. *Resurrecting Coastal Catawban - The Reconstitudes Phonology and Morpology of the Woccon Language*."
+    },
+    {
+      "text": "John Lawson included a vocabulary of 143 Woccon words in his journal. His route passed by the Woccon villages, and there is no record that he ever met a member of the tribe. Rudes (2000:228) suggests he may have got the words from a Tuscarora guide.",
+      "source_page": 1,
+      "provenance_status": "verified",
+      "citation_short": "Resurrecting Coastal Catawban - The Reconstitudes Phonology and Morpology of ... n.d., p. 1",
+      "citation_full": "n.d.. *Resurrecting Coastal Catawban - The Reconstitudes Phonology and Morpology of the Woccon Language*."
+    },
+    {
+      "text": "The relationship between Catawban and Siouan languages was first suggested by Lewis Henry Morgan in 1870.",
+      "source_page": 1,
+      "provenance_status": "verified",
+      "citation_short": "Resurrecting Coastal Catawban - The Reconstitudes Phonology and Morpology of ... n.d., p. 1",
+      "citation_full": "n.d.. *Resurrecting Coastal Catawban - The Reconstitudes Phonology and Morpology of the Woccon Language*."
+    },
+    {
+      "text": "Woccon contains loan words from neighboring languages.",
+      "source_page": 1,
+      "provenance_status": "verified",
+      "citation_short": "Resurrecting Coastal Catawban - The Reconstitudes Phonology and Morpology of ... n.d., p. 1",
+      "citation_full": "n.d.. *Resurrecting Coastal Catawban - The Reconstitudes Phonology and Morpology of the Woccon Language*."
+    },
+    {
+      "text": "Lawson was an explorer, not a linguist, and English spelling has no clear way to write nasal vowels. So some Woccon vowels that look long and plain in his list may really have been nasal (Rudes 2000:230).",
+      "source_page": 1,
+      "provenance_status": "manual",
+      "citation_short": "Resurrecting Coastal Catawban - The Reconstitudes Phonology and Morpology of ... n.d., p. 1",
+      "citation_full": "n.d.. *Resurrecting Coastal Catawban - The Reconstitudes Phonology and Morpology of the Woccon Language*."
+    },
+    {
+      "text": "The Woccon data consists of only 143 words from Lawson's vocabulary",
+      "source_page": 1,
+      "provenance_status": "verified",
+      "citation_short": "Resurrecting Coastal Catawban - The Reconstitudes Phonology and Morpology of ... n.d., p. 1",
+      "citation_full": "n.d.. *Resurrecting Coastal Catawban - The Reconstitudes Phonology and Morpology of the Woccon Language*."
+    },
+    {
+      "text": "Woccon language was closely related to the Catawba language",
+      "source_page": 1,
+      "provenance_status": "verified",
+      "citation_short": "Resurrecting Coastal Catawban - The Reconstitudes Phonology and Morpology of ... n.d., p. 1",
+      "citation_full": "n.d.. *Resurrecting Coastal Catawban - The Reconstitudes Phonology and Morpology of the Woccon Language*."
+    },
+    {
+      "text": "Woccon was spoken at the extreme eastern edge of Catawban territory, near the Atlantic coast of North Carolina.",
+      "source_page": 1,
+      "provenance_status": "verified",
+      "citation_short": "Resurrecting Coastal Catawban - The Reconstitudes Phonology and Morpology of ... n.d., p. 1",
+      "citation_full": "n.d.. *Resurrecting Coastal Catawban - The Reconstitudes Phonology and Morpology of the Woccon Language*."
+    },
+    {
+      "text": "Some Woccon words have relatives in Proto-Siouan but none in Catawba. Rudes (2000:236) says this may mean that Woccon, cut off from the other Catawban languages on the piedmont, kept more of its old vocabulary.",
+      "source_page": 1,
+      "provenance_status": "verified",
+      "citation_short": "Resurrecting Coastal Catawban - The Reconstitudes Phonology and Morpology of ... n.d., p. 1",
+      "citation_full": "n.d.. *Resurrecting Coastal Catawban - The Reconstitudes Phonology and Morpology of the Woccon Language*."
+    },
+    {
+      "text": "Woccon has a number of words that have Proto-Siouan cognates but no cognates in Catawba.",
+      "source_page": 1,
+      "provenance_status": "verified",
+      "citation_short": "Resurrecting Coastal Catawban - The Reconstitudes Phonology and Morpology of ... n.d., p. 1",
+      "citation_full": "n.d.. *Resurrecting Coastal Catawban - The Reconstitudes Phonology and Morpology of the Woccon Language*."
+    },
+    {
+      "text": "Yupwauremau was one of the two Woccon towns listed in Lawson",
+      "source_page": 1,
+      "provenance_status": "verified",
+      "citation_short": "Resurrecting Coastal Catawban - The Reconstitudes Phonology and Morpology of ... n.d., p. 1",
+      "citation_full": "n.d.. *Resurrecting Coastal Catawban - The Reconstitudes Phonology and Morpology of the Woccon Language*."
+    },
+    {
+      "text": "The Woccon word for white is apparently a metaphoric extension from 'white hot'",
+      "source_page": 1,
+      "provenance_status": "verified",
+      "citation_short": "Resurrecting Coastal Catawban - The Reconstitudes Phonology and Morpology of ... n.d., p. 1",
+      "citation_full": "n.d.. *Resurrecting Coastal Catawban - The Reconstitudes Phonology and Morpology of the Woccon Language*."
+    },
+    {
+      "text": "The Woccon word for white is probably the source of the Tuscarora word for white",
+      "source_page": 1,
+      "provenance_status": "verified",
+      "citation_short": "Resurrecting Coastal Catawban - The Reconstitudes Phonology and Morpology of ... n.d., p. 1",
+      "citation_full": "n.d.. *Resurrecting Coastal Catawban - The Reconstitudes Phonology and Morpology of the Woccon Language*."
+    },
+    {
+      "text": "The Woccon word for shoes was blended with Algonquian (Powhatan) mahkesen 'moccasin', with the model coming from Carolina Algonquian dialects.",
+      "source_page": 1,
+      "provenance_status": "verified",
+      "citation_short": "Resurrecting Coastal Catawban - The Reconstitudes Phonology and Morpology of ... n.d., p. 1",
+      "citation_full": "n.d.. *Resurrecting Coastal Catawban - The Reconstitudes Phonology and Morpology of the Woccon Language*."
+    },
+    {
+      "text": "Frank Siebert estimated 500 to 600 Woccon people, from a count of 150 fighting men (Rudes 2000:228). Lawson's own book gives 120 fighting men in two towns (Lawson 1709:234).",
+      "source_page": 1,
+      "provenance_status": "verified",
+      "citation_short": "Resurrecting Coastal Catawban - The Reconstitudes Phonology and Morpology of ... n.d., p. 1",
+      "citation_full": "n.d.. *Resurrecting Coastal Catawban - The Reconstitudes Phonology and Morpology of the Woccon Language*."
+    },
+    {
+      "text": "The relationship between Woccon and Catawba languages was first claimed by Adelung and Vater in 1816.",
+      "source_page": 1,
+      "provenance_status": "verified",
+      "citation_short": "Resurrecting Coastal Catawban - The Reconstitudes Phonology and Morpology of ... n.d., p. 1",
+      "citation_full": "n.d.. *Resurrecting Coastal Catawban - The Reconstitudes Phonology and Morpology of the Woccon Language*."
+    },
+    {
+      "text": "Names for the Woccon and Waccamaw in old records and maps, as listed in the community's Woccon/Waccamaw documentation: Guacaya (Gordillo, 1521; also printed as Xuacaya, Quacaya and Guacaia), Wococon (map, 1606), Wokakon (map, 1607), Wacawn (Traunter, 1699), Wattomas (Barnwell), Wackamaws, Wacawns, Waccamaus and Waccamawe (1715), Wachamau (Barnwell, 1715), Waggoman (map, 1715), Wigomaw (map, 1720), Vocamas (1720), Waggamaw and Wicomaw (maps, 1760), Waggomau (map, 1764), Wagganaw (map, 1779) and Wicomau (1795). Lawson (1709) prints Woccon and Waccon. The documentation says it is not known whether the people Gordillo met in 1521 were Waccamaw.",
+      "source_page": 1,
+      "provenance_status": "inferred",
+      "citation_short": "Woccon_Waccamaw Documentation n.d., p. 1",
+      "citation_full": "n.d.. *Woccon_Waccamaw Documentation*."
+    },
+    {
+      "text": "An account on carolana.com, quoted in the community's Woccon/Waccamaw documentation, says the Woccon took part against the whites in the Tuscarora Wars (1711-1715) and were \"probably\" ended as a tribe then. It suggests that those who were left fled north with the Tuscarora, joined the Catawba, or joined other Siouan people later known as Croatan. This is that account's guess. The documentation itself follows the Waccamaw through later records to the present.",
+      "source_page": 1,
+      "provenance_status": "verified",
+      "citation_short": "Woccon_Waccamaw Documentation n.d., p. 1",
+      "citation_full": "n.d.. *Woccon_Waccamaw Documentation*."
+    },
+    {
+      "text": "The Woccon territory was located between the Neuse River and one of its affluents, near present-day Goldsboro, Wayne County, North Carolina. They had established villages including Tooptatmeer and Yupwauremau, both supposed to have been in Greene County. The Waccamaw territory extended from Winyah Bay up the Waccamaw River to the Cape Fear, and somewhat to the Neuse River.",
+      "provenance_status": "missing",
+      "citation_short": "Woccon_Waccamaw Documentation n.d.",
+      "citation_full": "n.d.. *Woccon_Waccamaw Documentation*."
+    },
+    {
+      "text": "In 1521 Francisco Gordillo's expedition took 150 captives from the area and carried many to the Caribbean as slaves. He may have called the Waccamaw the \"Guacaya\", but it is not known whether the captives were Waccamaw. The arrival of the Spanish is believed to have pushed the Waccamaw north (Speck, cited in the community's Woccon/Waccamaw documentation).",
+      "provenance_status": "missing",
+      "citation_short": "Woccon_Waccamaw Documentation n.d.",
+      "citation_full": "n.d.. *Woccon_Waccamaw Documentation*."
+    },
+    {
+      "text": "Mooney (1928) estimated 600 Woccon people in 1600. Lawson (1709:234) gives 120 fighting men, without counting women, children or old men, so the two numbers can't be compared directly. Lawson's list is the only vocabulary kept from the southern group of eastern Siouan tribes other than the Catawba.",
+      "provenance_status": "missing",
+      "citation_short": "Woccon_Waccamaw Documentation n.d.",
+      "citation_full": "n.d.. *Woccon_Waccamaw Documentation*."
+    },
+    {
+      "text": "The Spanish arrival in the 16th and 17th centuries affected almost all the nations of the eastern seaboard. Disease, enslavement and fear drove people from their homes, and many South Carolina tribes moved inland or up the coast into North Carolina. The Waccamaw appear to have moved between North and South Carolina often, and still share ties with the Cheraw/Saraw, the Waccamaw of North Carolina, the Lumbee, the Cape Fear and the Catawba, among others.",
+      "provenance_status": "missing",
+      "citation_short": "Woccon_Waccamaw Documentation n.d.",
+      "citation_full": "n.d.. *Woccon_Waccamaw Documentation*."
+    },
+    {
+      "text": "Francisco Gordillo is said to have met the Waccamaw along the Waccamaw and Pee Dee Rivers in 1521 (Denton 2019:33), though it is not certain that they were the people he met. In 1670 English records use the name Waccamaw and place them along the same two rivers (Swanton 1946:20).",
+      "provenance_status": "missing",
+      "citation_short": "Woccon_Waccamaw Documentation n.d.",
+      "citation_full": "n.d.. *Woccon_Waccamaw Documentation*."
+    },
+    {
+      "text": "By 1695 the Cape Fear Indians were under constant attack by native groups allied with Charleston, and became \"Tribute Indians\". They then helped shipwreck victims, and saved 52 passengers from a New England ship (Milling 1969:20).",
+      "provenance_status": "missing",
+      "citation_short": "Woccon_Waccamaw Documentation n.d.",
+      "citation_full": "n.d.. *Woccon_Waccamaw Documentation*."
+    },
+    {
+      "text": "In 1683 the proprietors heard that settlers were making war on the Indians around Winyah Bay to get slaves. A 1703 law placed a duty of 20 shillings on each Indian slave exported.",
+      "source_page": 1,
+      "provenance_status": "verified",
+      "citation_short": "Woccon_Waccamaw Documentation n.d., p. 1",
+      "citation_full": "n.d.. *Woccon_Waccamaw Documentation*."
+    },
+    {
+      "text": "Lawson (1709:234) lists the Woccon (\"Waccon\") with two towns, Yupwauremau and Tooptatmeer, and 120 fighting men. The community's Woccon/Waccamaw documentation puts that at about 500 people.",
+      "provenance_status": "missing",
+      "citation_short": "Woccon_Waccamaw Documentation n.d.",
+      "citation_full": "n.d.. *Woccon_Waccamaw Documentation*."
+    },
+    {
+      "text": "In the Tuscarora War (1711-1713), according to the community's Woccon/Waccamaw documentation, Barnwell asked the Waccamaw to fight against the Tuscarora, and some served in Captain Bull's Company. Two Woccon were arrested in Virginia and charged with leaving North Carolina without permission. The name Woccon drops out of the records at about the time the name Waccamaw appears. Other accounts say the Woccon fought on the Tuscarora side (Rudes 2000:228).",
+      "provenance_status": "missing",
+      "citation_short": "Woccon_Waccamaw Documentation n.d.",
+      "citation_full": "n.d.. *Woccon_Waccamaw Documentation*."
+    },
+    {
+      "text": "During the Tuscarora War, a South Carolina committee advising with Colonel Barnwell called for carrying on the war with the help of as many Indian allies as possible, \"more especially the Wachamau and Cape Fear Indians\". It proposed that a few traders lead them, that they meet at Barnwell's fort to join the North Carolina forces, and that they be given ammunition and paid for each scalp, as before.",
+      "source_page": 1,
+      "provenance_status": "verified",
+      "citation_short": "Woccon_Waccamaw Documentation n.d., p. 1",
+      "citation_full": "n.d.. *Woccon_Waccamaw Documentation*."
+    },
+    {
+      "text": "In 1712 James Moore Jr. asked the Waccamaw and the Cape Fear, who were \"known to be with the Woccon often\", to join him against the Tuscarora.",
+      "source_page": 1,
+      "provenance_status": "verified",
+      "citation_short": "Woccon_Waccamaw Documentation n.d., p. 1",
+      "citation_full": "n.d.. *Woccon_Waccamaw Documentation*."
+    },
+    {
+      "text": "In 1715 the Waccamaw were counted as 610 people in 4 towns between the Waccamaw and Pee Dee Rivers. About 200 Cape Fear people lived to the north.",
+      "provenance_status": "missing",
+      "citation_short": "Woccon_Waccamaw Documentation n.d.",
+      "citation_full": "n.d.. *Woccon_Waccamaw Documentation*."
+    },
+    {
+      "text": "In the Yamasee War of 1715 the Waccamaw joined the Yamasee, the Cheraw and many other native nations in the attack on South Carolina of April 15, 1715. Maurice Moore attacked and defeated the Waccamaw that year, and many were taken captive or enslaved.",
+      "provenance_status": "missing",
+      "citation_short": "Woccon_Waccamaw Documentation n.d.",
+      "citation_full": "n.d.. *Woccon_Waccamaw Documentation*."
+    },
+    {
+      "text": "In the fall of 1717 \"Waccamaw Chiefs\" visited Charleston. The same year William Waties named his plantation Witecaw (or Wittecaw), which was probably an old village site.",
+      "provenance_status": "missing",
+      "citation_short": "Woccon_Waccamaw Documentation n.d.",
+      "citation_full": "n.d.. *Woccon_Waccamaw Documentation*."
+    },
+    {
+      "text": "In 1718 the trader Meredith Hughes reported that the Waccamaw had moved to the Black River. In the Waccamaw War of that year 60 were killed or taken prisoner. They were then living between the Black and Sampit Rivers at Winyah Bay, with 100 fighting men.",
+      "provenance_status": "missing",
+      "citation_short": "Woccon_Waccamaw Documentation n.d.",
+      "citation_full": "n.d.. *Woccon_Waccamaw Documentation*."
+    },
+    {
+      "text": "Around 1721, the time of the Catawba deerskin map, a Waccamaw town of several hundred people ran its own affairs, with its own headman and fields, and cooperated with the Catawba nation.",
+      "provenance_status": "missing",
+      "citation_short": "Woccon_Waccamaw Documentation n.d.",
+      "citation_full": "n.d.. *Woccon_Waccamaw Documentation*."
+    },
+    {
+      "text": "Some Waccamaw had joined with the Catawba because of raids and enslavement by the Seneca, the Cherokee and other groups (Lee 1965:82-83).",
+      "source_page": 1,
+      "provenance_status": "verified",
+      "citation_short": "Woccon_Waccamaw Documentation n.d., p. 1",
+      "citation_full": "n.d.. *Woccon_Waccamaw Documentation*."
+    },
+    {
+      "text": "In 1723 Waccamaw people \"petitioned to live on public land that used to belong to their ancestors\" (records of the South Carolina Council and Commons House of Assembly).",
+      "provenance_status": "missing",
+      "citation_short": "Woccon_Waccamaw Documentation n.d.",
+      "citation_full": "n.d.. *Woccon_Waccamaw Documentation*."
+    },
+    {
+      "text": "In September 1727 a Catawba leader visited Charleston to explain crimes laid to Waccamaws and Cheraws living among his people. Asked whether the Waccamaws were of his people, he replied, \"I have talked to their leader but he regards me not.\" The Waccamaw village was half a mile from the Catawba leaders' village.",
+      "provenance_status": "missing",
+      "citation_short": "Woccon_Waccamaw Documentation n.d.",
+      "citation_full": "n.d.. *Woccon_Waccamaw Documentation*."
+    },
+    {
+      "text": "Historical accounts suggest two possible outcomes for the Waccamaw people: either eventual incorporation with the Catawba nation or absorption into English settlements. Mooney (1894), Hodge (1910), and Swanton (1952) supported the Catawba incorporation theory, while vague references from 1730 and 1755 suggest possible assimilation into colonial settlements.",
+      "source_page": 1,
+      "provenance_status": "verified",
+      "citation_short": "Woccon_Waccamaw Documentation n.d., p. 1",
+      "citation_full": "n.d.. *Woccon_Waccamaw Documentation*."
+    },
+    {
+      "text": "A 1734 description of Lake Waccamaw mentions \"an old Indian field\" where the Waccamaw had once lived, but \"not within these fifty years\", so not since about 1684. In 1734 Cape Fear and Waccamaw people were still living in parts of South Carolina and North Carolina.",
+      "provenance_status": "missing",
+      "citation_short": "Woccon_Waccamaw Documentation n.d.",
+      "citation_full": "n.d.. *Woccon_Waccamaw Documentation*."
+    },
+    {
+      "text": "In 1741 the Waccamaw are listed at Weaipee Town, in the Catawba area, in a list of headmen receiving commissions from the English. In 1749 war broke out between the \"Waccommassus\" (Waccamaw) and South Carolina.",
+      "provenance_status": "missing",
+      "citation_short": "Woccon_Waccamaw Documentation n.d.",
+      "citation_full": "n.d.. *Woccon_Waccamaw Documentation*."
+    },
+    {
+      "text": "In May 1778 the Council of South Carolina provided for the protection of the Waccamaw. Many fled to the swamps of North Carolina.",
+      "source_page": 1,
+      "provenance_status": "verified",
+      "citation_short": "Woccon_Waccamaw Documentation n.d., p. 1",
+      "citation_full": "n.d.. *Woccon_Waccamaw Documentation*."
+    },
+    {
+      "text": "The Dimery family in the records: from 1780 to 1795 in the Drowning Creek community (now Robeson County, North Carolina); in 1810 John Dimery bought 300 acres at Dog Bluff, South Carolina. Dimery Church was formed in 1878 and built in 1886 (later Bethel Missionary Baptist), and Dimery School, also called Pine Level School, was founded in 1908.",
+      "provenance_status": "missing",
+      "citation_short": "Woccon_Waccamaw Documentation n.d.",
+      "citation_full": "n.d.. *Woccon_Waccamaw Documentation*."
+    },
+    {
+      "text": "Julius Hatcher, named in a record of 1905, was remembered as an \"Indian Doctor\".",
+      "provenance_status": "missing",
+      "citation_short": "Woccon_Waccamaw Documentation n.d.",
+      "citation_full": "n.d.. *Woccon_Waccamaw Documentation*."
+    },
+    {
+      "text": "In 1922 there was an uproar when Pine Level School was funded and classed as a \"Negro School\". The county agreed to class it as an Indian, or \"Special\", school. In October 1923 the Horry Herald reported that Dimery pupils were seeking a school.",
+      "provenance_status": "missing",
+      "citation_short": "Woccon_Waccamaw Documentation n.d.",
+      "citation_full": "n.d.. *Woccon_Waccamaw Documentation*."
+    },
+    {
+      "text": "The modern tribe, the Waccamaw Indian People of South Carolina, was formed in 1992. Its first organizing meeting was on October 17, 1992.",
+      "provenance_status": "missing",
+      "citation_short": "Woccon_Waccamaw Documentation n.d.",
+      "citation_full": "n.d.. *Woccon_Waccamaw Documentation*."
+    },
+    {
+      "text": "The Waccamaw Indian People of South Carolina bought their present tribal grounds in 2004. On February 17, 2005 they became the first tribe recognized by the State of South Carolina. A bill for federal recognition, H.R. 1942, was introduced in Congress in March 2021 and died without a vote.",
+      "provenance_status": "missing",
+      "citation_short": "Woccon_Waccamaw Documentation n.d.",
+      "citation_full": "n.d.. *Woccon_Waccamaw Documentation*."
+    },
+    {
+      "text": "According to Waccamaw Legacy by Patricia Barker Lerch, Waccamaw territory ran from Winyah Bay up the Waccamaw River to the Cape Fear, and somewhat to the Neuse River.",
+      "source_page": 1,
+      "provenance_status": "verified",
+      "citation_short": "Woccon_Waccamaw Documentation n.d., p. 1",
+      "citation_full": "n.d.. *Woccon_Waccamaw Documentation*."
+    },
+    {
+      "text": "The Woccon page of the Living Dictionaries website says the Woccon (\"Waccon\") were a subdivision of the Waccamaw.",
+      "source_page": 1,
+      "provenance_status": "verified",
+      "citation_short": "Woccon_Waccamaw Documentation n.d., p. 1",
+      "citation_full": "n.d.. *Woccon_Waccamaw Documentation*."
+    }
+  ],
+  "source_note": "Legacy rules plus community notes from control panel."
+}

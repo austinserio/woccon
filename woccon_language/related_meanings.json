@@ -1,0 +1,19 @@
+{
+ "about": "Meanings the evidence lookup also searches when asked about one of them, because words for them are often related or built from each other. Add to a group freely; nothing here is a claim about Woccon.",
+ "groups": {
+  "family": ["mother", "father", "brother", "sister", "uncle", "aunt", "son", "daughter", "child", "grandmother", "grandfather", "husband", "wife", "cousin", "nephew", "niece", "relative"],
+  "people": ["man", "woman", "person", "people", "Indian", "boy", "girl", "old", "chief", "king"],
+  "body": ["head", "hair", "skin", "eye", "nose", "mouth", "tooth", "hand", "foot", "leg", "bone", "blood", "heart", "belly", "ear"],
+  "land": ["hill", "mountain", "stone", "rock", "earth", "ground", "land", "path", "road", "bluff"],
+  "water": ["water", "river", "rain", "snow", "ice", "sea", "creek", "swamp"],
+  "sky": ["sun", "moon", "star", "day", "night", "wind", "cloud", "sky", "thunder"],
+  "fire": ["fire", "smoke", "ashes", "coal"],
+  "food plants": ["bean", "pea", "corn", "potato", "seed", "bread", "squash", "pumpkin", "root", "acorn", "nut"],
+  "trees": ["tree", "wood", "pine", "bark", "leaf", "oak", "cypress"],
+  "vessels": ["pot", "kettle", "bowl", "gourd", "bottle", "basket", "drum", "box", "cask"],
+  "clothes": ["coat", "shirt", "shoe", "moccasin", "stocking", "hat", "blanket", "belt", "legging"],
+  "animals": ["dog", "wolf", "fox", "bear", "deer", "snake", "turtle", "squirrel", "horse", "cow"],
+  "birds": ["bird", "duck", "goose", "turkey", "feather", "egg", "eagle", "owl"],
+  "size": ["big", "great", "large", "small", "little", "long", "short"]
+ }
+}

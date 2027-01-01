@@ -1,0 +1,145 @@
+{
+ "about": "Readable names for the Catawba sources, by file name. Used for the panel's source lists and citations; a name someone has typed in the Library is kept.",
+ "sources": {
+  "Aubin-ReviewEssaysInAlgonquianCatawbanSiouanLinguistics-2004": {
+   "authors": [
+    "Aubin"
+   ],
+   "year": "2004",
+   "title": "Review of Essays in Algonquian, Catawban, and Siouan Linguistics"
+  },
+  "Barton-NewViewsOfTheOriginOfTheTribesAndNationsOfAmerica-1798": {
+   "authors": [
+    "Barton, Benjamin Smith"
+   ],
+   "year": "1798",
+   "title": "New Views of the Origin of the Tribes and Nations of America"
+  },
+  "Gallatin-SynopsisOfTheIndianTribes-1836": {
+   "authors": [
+    "Gallatin, Albert"
+   ],
+   "year": "1836",
+   "title": "A Synopsis of the Indian Tribes (separate copy)"
+  },
+  "Gallatin-ArchaeologiaAmericana-Vol2-1836": {
+   "authors": [
+    "Gallatin, Albert"
+   ],
+   "year": "1836",
+   "title": "A Synopsis of the Indian Tribes",
+   "in": "Archaeologia Americana 2"
+  },
+  "Mills-StatisticsOfSouthCarolina-1826": {
+   "authors": [
+    "Mills, Robert"
+   ],
+   "year": "1826",
+   "title": "Statistics of South Carolina"
+  },
+  "Dutta-Kaufman-AnotherCatawbaLexicon-2020": {
+   "authors": [
+    "Dutta, Samiron",
+    "Kaufman, David"
+   ],
+   "year": "2020",
+   "title": "Another Catawba Lexicon"
+  },
+  "Gatschet-GrammaticSketchOfTheCatawbaLanguage-1900": {
+   "authors": [
+    "Gatschet, Albert S."
+   ],
+   "year": "1900",
+   "title": "Grammatic Sketch of the Catawba Language",
+   "in": "American Anthropologist n.s. 2:527-549"
+  },
+  "Grimm-ComparisonCatawbaBiloxi-1987": {
+   "authors": [
+    "Grimm, Thaddeus C."
+   ],
+   "year": "1987",
+   "title": "A Comparison of Catawba with Biloxi, Mandan, and Dakota",
+   "in": "International Journal of American Linguistics 53(2):175-182"
+  },
+  "Lieber-VocabularyOfTheCatawbaLanguage-1858": {
+   "authors": [
+    "Lieber, Oscar M."
+   ],
+   "year": "1858",
+   "title": "Vocabulary of the Catawba Language"
+  },
+  "Matthews-CatawbaTexts-1967": {
+   "authors": [
+    "Matthews, G. Hubert",
+    "Red Thunder Cloud"
+   ],
+   "year": "1967",
+   "title": "Catawba Texts",
+   "in": "International Journal of American Linguistics 33:7-24"
+  },
+  "Rudes-Blumer-May-CatawbaAndNeighboringGroups-2004": {
+   "authors": [
+    "Rudes, Blair A.",
+    "Blumer, Thomas J.",
+    "May, J. Alan"
+   ],
+   "year": "2004",
+   "title": "Catawba and Neighboring Groups",
+   "in": "Handbook of North American Indians 14:301-318"
+  },
+  "Rudes-PlaceNamesOfCofitachequi-2004": {
+   "authors": [
+    "Rudes, Blair A."
+   ],
+   "year": "2004",
+   "title": "Place Names of Cofitachequi",
+   "in": "Anthropological Linguistics 46(4):359-426"
+  },
+  "Rudes-PreColumbianLinksToTheCaribbean-2004": {
+   "authors": [
+    "Rudes, Blair A."
+   ],
+   "year": "2004",
+   "title": "Pre-Columbian Links to the Caribbean"
+  },
+  "Siebert-LinguisticClassificationCatawba-1945-PartI": {
+   "authors": [
+    "Siebert, Frank T., Jr."
+   ],
+   "year": "1945",
+   "title": "Linguistic Classification of Catawba: Part I",
+   "in": "International Journal of American Linguistics 11(2):100-104"
+  },
+  "Siebert-LinguisticClassificationCatawba-1945-PartII": {
+   "authors": [
+    "Siebert, Frank T., Jr."
+   ],
+   "year": "1945",
+   "title": "Linguistic Classification of Catawba: Part II",
+   "in": "International Journal of American Linguistics 11(4):211-218"
+  },
+  "Speck-CatawbaReligiousBeliefs-1939": {
+   "authors": [
+    "Speck, Frank G."
+   ],
+   "year": "1939",
+   "title": "Catawba Religious Beliefs, Mortuary Customs, and Dances",
+   "in": "Primitive Man 12(2):21-57"
+  },
+  "Speck-CatawbaTexts-1934": {
+   "authors": [
+    "Speck, Frank G."
+   ],
+   "year": "1934",
+   "title": "Catawba Texts"
+  },
+  "Shea-ACatawbaLexicon-1984": {
+   "authors": [
+    "Shea, Kathleen D."
+   ],
+   "year": "1984",
+   "title": "A Catawba Lexicon",
+   "in": "MA thesis, University of Kansas"
+  }
+ }
+}

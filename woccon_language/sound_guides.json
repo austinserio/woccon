@@ -1,0 +1,984 @@
+{
+ "date": "2026-12-30",
+ "about": "Community sound guides brought into line with Rebecca Fecher's sound key of Dec 30, 2026: c = tch, j = y, au = aw. The key's other vowels are the same as in the earlier guide, so guides that differ only there are left as the community wrote them. Old text is the match key; panel_api/services/pronunciation.py applies this to every copy, so a fresh read of the English-Woccon sheet doesn't bring the old sounds back.",
+ "left_alone": [
+  {
+   "words": [
+    "sacke",
+    "sacketoome posswa",
+    "toc-koor"
+   ],
+   "why": "c stands beside a k and the key doesn't say how the pair is said"
+  },
+  {
+   "words": [
+    "quauke / quake",
+    "nau hau hoore-ene / nau hou hoore-ene"
+   ],
+   "why": "one guide serves two spellings, and only one of them has au"
+  }
+ ],
+ "changes": [
+  {
+   "words": [
+    "coosauk"
+   ],
+   "old": "CHOO-sa-ook",
+   "new": "CHOO-sawk"
+  },
+  {
+   "words": [
+    "rhiieyau"
+   ],
+   "old": "RHE-ay-ja-oo",
+   "new": "RHE-ay-yaw"
+  },
+  {
+   "words": [
+    "rhiieyau"
+   ],
+   "old": "RHEE-ay-ja-oo",
+   "new": "RHEE-ay-yaw"
+  },
+  {
+   "words": [
+    "Rooeyaw",
+    "rooeyaw"
+   ],
+   "old": "RUE-ay-yahw",
+   "new": "RUE-ay-yaw"
+  },
+  {
+   "words": [
+    "roocauwa"
+   ],
+   "old": "RUE-chahw-wah",
+   "new": "RUE-chaw-wah"
+  },
+  {
+   "words": [
+    "rookau"
+   ],
+   "old": "RUE-ka-oo",
+   "new": "RUE-kaw"
+  },
+  {
+   "words": [
+    "rooyaukitte"
+   ],
+   "old": "RUE-ya-oo-key-tay",
+   "new": "RUE-yaw-key-tay"
+  },
+  {
+   "words": [
+    "tooseawau"
+   ],
+   "old": "TOO-say-ah-wa-oo",
+   "new": "TOO-say-ah-waw"
+  },
+  {
+   "words": [
+    "wee kau"
+   ],
+   "old": "WAY-ka-oo",
+   "new": "WAY-kaw"
+  },
+  {
+   "words": [
+    "aucummato"
+   ],
+   "old": "a-oo-coo-ma-toh",
+   "new": "aw-choo-ma-toh"
+  },
+  {
+   "words": [
+    "ettoco"
+   ],
+   "old": "a-to-co",
+   "new": "a-to-cho"
+  },
+  {
+   "words": [
+    "aucummato"
+   ],
+   "old": "ah-oo-coo-ma-toe",
+   "new": "aw-choo-ma-toe"
+  },
+  {
+   "words": [
+    "auhaun"
+   ],
+   "old": "ah-oo-ha-oon",
+   "new": "aw-hawn"
+  },
+  {
+   "words": [
+    "auher"
+   ],
+   "old": "ah-oo-hair",
+   "new": "aw-hair"
+  },
+  {
+   "words": [
+    "auk"
+   ],
+   "old": "ah-ook",
+   "new": "awk"
+  },
+  {
+   "words": [
+    "aucummate",
+    "aucummato"
+   ],
+   "old": "ahw-choo-mah-toh",
+   "new": "aw-choo-mah-toh"
+  },
+  {
+   "words": [
+    "auhaun"
+   ],
+   "old": "ahw-hahwn",
+   "new": "aw-hawn"
+  },
+  {
+   "words": [
+    "auher"
+   ],
+   "old": "ahw-hayr",
+   "new": "aw-hayr"
+  },
+  {
+   "words": [
+    "eraute"
+   ],
+   "old": "aira-oo-tay",
+   "new": "air-aw-tay"
+  },
+  {
+   "words": [
+    "eppesyau"
+   ],
+   "old": "ape-pays-ja-oo",
+   "new": "ape-pays-yaw"
+  },
+  {
+   "words": [
+    "ejau"
+   ],
+   "old": "ay-ja-oo",
+   "new": "ay-yaw"
+  },
+  {
+   "words": [
+    "ejau"
+   ],
+   "old": "ay-jah-oo",
+   "new": "ay-yaw"
+  },
+  {
+   "words": [
+    "eppesyau"
+   ],
+   "old": "ayp-pays-yahw",
+   "new": "ayp-pays-yaw"
+  },
+  {
+   "words": [
+    "caure"
+   ],
+   "old": "cha-oo-ray",
+   "new": "chaw-ray"
+  },
+  {
+   "words": [
+    "caure"
+   ],
+   "old": "chahw-ray",
+   "new": "chaw-ray"
+  },
+  {
+   "words": [
+    "cotsau"
+   ],
+   "old": "choht-sahw",
+   "new": "choht-saw"
+  },
+  {
+   "words": [
+    "Cuttau",
+    "cuttau"
+   ],
+   "old": "choo-ta-oo",
+   "new": "choo-taw"
+  },
+  {
+   "words": [
+    "cuttaune"
+   ],
+   "old": "choo-ta-oo-nay",
+   "new": "choo-taw-nay"
+  },
+  {
+   "words": [
+    "cotsau"
+   ],
+   "old": "co-tsa-oo",
+   "new": "cho-tsaw"
+  },
+  {
+   "words": [
+    "cuttau"
+   ],
+   "old": "coo-TA-oo",
+   "new": "choo-TAW"
+  },
+  {
+   "words": [
+    "Ikkettau",
+    "ikettau"
+   ],
+   "old": "e-KAY-ta-oo",
+   "new": "e-KAY-taw"
+  },
+  {
+   "words": [
+    "itte teraugh",
+    "itte-teraugh"
+   ],
+   "old": "ee-ttay-tay-rahwgh",
+   "new": "ee-ttay-tay-raw"
+  },
+  {
+   "words": [
+    "ishewounaup"
+   ],
+   "old": "eesh- hay-woun-ah-oop",
+   "new": "eesh- hay-woun-awp"
+  },
+  {
+   "words": [
+    "ishewounaup"
+   ],
+   "old": "eesh-ay-wo-oon-ah-oop",
+   "new": "eesh-ay-wo-oon-awp"
+  },
+  {
+   "words": [
+    "itte-teraugh"
+   ],
+   "old": "etay-tay-ra-oo",
+   "new": "etay-tay-raw"
+  },
+  {
+   "words": [
+    "hauk"
+   ],
+   "old": "ha-ook",
+   "new": "hawk"
+  },
+  {
+   "words": [
+    "hauk"
+   ],
+   "old": "hahwok",
+   "new": "hawk"
+  },
+  {
+   "words": [
+    "yauh-he"
+   ],
+   "old": "ja-oo-hay",
+   "new": "yaw-hay"
+  },
+  {
+   "words": [
+    "yau-huk"
+   ],
+   "old": "ja-oo-hook",
+   "new": "yaw-hook"
+  },
+  {
+   "words": [
+    "yenwetoa"
+   ],
+   "old": "jayn-way-toe-a",
+   "new": "yayn-way-toe-a"
+  },
+  {
+   "words": [
+    "yupwaure"
+   ],
+   "old": "joop-wa-oo-ray",
+   "new": "yoop-waw-ray"
+  },
+  {
+   "words": [
+    "yupwauremau"
+   ],
+   "old": "joop-wa-oo-ray-ma-oo",
+   "new": "yoop-waw-ray-maw"
+  },
+  {
+   "words": [
+    "caure"
+   ],
+   "old": "kahw-ray",
+   "new": "chaw-ray"
+  },
+  {
+   "words": [
+    "Quaute",
+    "quaute"
+   ],
+   "old": "kwa-OO-tay",
+   "new": "KWAW-tay"
+  },
+  {
+   "words": [
+    "mau"
+   ],
+   "old": "ma-oo",
+   "new": "maw"
+  },
+  {
+   "words": [
+    "Monwittetan",
+    "monwittetau"
+   ],
+   "old": "mahn-we-tay-ta-oo",
+   "new": "mahn-we-tay-taw"
+  },
+  {
+   "words": [
+    "Mau",
+    "mau"
+   ],
+   "old": "mahw",
+   "new": "maw"
+  },
+  {
+   "words": [
+    "miyau"
+   ],
+   "old": "mee-ya-oo",
+   "new": "mee-yaw"
+  },
+  {
+   "words": [
+    "Miyau",
+    "miyau"
+   ],
+   "old": "mee-yahw",
+   "new": "mee-yaw"
+  },
+  {
+   "words": [
+    "nappinjure"
+   ],
+   "old": "na-PEEN-choo-ray",
+   "new": "na-PEEN-yoo-ray"
+  },
+  {
+   "words": [
+    "nappinjure",
+    "noppinjure"
+   ],
+   "old": "nah-peen-joo-ray",
+   "new": "nah-peen-yoo-ray"
+  },
+  {
+   "words": [
+    "Noccoo eraute",
+    "noccoo eraute"
+   ],
+   "old": "no-CHOO-ay-rahw-tay",
+   "new": "no-CHOO-ay-raw-tay"
+  },
+  {
+   "words": [
+    "nommewarraupau"
+   ],
+   "old": "no-may-wa-ra-oo-pa-oo",
+   "new": "no-may-wa-raw-paw"
+  },
+  {
+   "words": [
+    "nomis sau"
+   ],
+   "old": "no-mees sa-oo",
+   "new": "no-mees saw"
+  },
+  {
+   "words": [
+    "nomis sau",
+    "nommis-sau"
+   ],
+   "old": "noh-mees-sahw",
+   "new": "noh-mees-saw"
+  },
+  {
+   "words": [
+    "nommewarraupau"
+   ],
+   "old": "nohm-may-wah-rahw-pahw",
+   "new": "nohm-may-wah-raw-paw"
+  },
+  {
+   "words": [
+    "nupsau"
+   ],
+   "old": "noop-sa-oo",
+   "new": "noop-saw"
+  },
+  {
+   "words": [
+    "nupsau"
+   ],
+   "old": "noop-sahw",
+   "new": "noop-saw"
+  },
+  {
+   "words": [
+    "pautyau"
+   ],
+   "old": "pa-oot-ja-oo",
+   "new": "pawt-yaw"
+  },
+  {
+   "words": [
+    "pautyau"
+   ],
+   "old": "pahwt-yahw",
+   "new": "pawt-yaw"
+  },
+  {
+   "words": [
+    "raute"
+   ],
+   "old": "ra-OO-tay",
+   "new": "RAW-tay"
+  },
+  {
+   "words": [
+    "rauhau"
+   ],
+   "old": "ra-oo-ha-oo",
+   "new": "raw-haw"
+  },
+  {
+   "words": [
+    "rauhau"
+   ],
+   "old": "rahw-hahw",
+   "new": "raw-haw"
+  },
+  {
+   "words": [
+    "reheshiwan",
+    "reheshiwau"
+   ],
+   "old": "ray-hay-she-wa-oo",
+   "new": "ray-hay-she-waw"
+  },
+  {
+   "words": [
+    "Rhiieyau",
+    "rhiieyau"
+   ],
+   "old": "rhee--ay-ahw",
+   "new": "rhee--ay-aw"
+  },
+  {
+   "words": [
+    "rhiieyau"
+   ],
+   "old": "rhee-ay-yahw",
+   "new": "rhee-ay-yaw"
+  },
+  {
+   "words": [
+    "rope-pau"
+   ],
+   "old": "ro-pay-pa-oo",
+   "new": "ro-pay-paw"
+  },
+  {
+   "words": [
+    "rockcumne"
+   ],
+   "old": "roach-coom-nay",
+   "new": "roach-choom-nay"
+  },
+  {
+   "words": [
+    "rooe-pu",
+    "rope-pau"
+   ],
+   "old": "roh-pay-pahw",
+   "new": "roh-pay-paw"
+  },
+  {
+   "words": [
+    "rummissau"
+   ],
+   "old": "roo-me-sa-oo",
+   "new": "roo-me-saw"
+  },
+  {
+   "words": [
+    "rooeyaukitte",
+    "rooyaukitte"
+   ],
+   "old": "roo-yahw-keet-tay",
+   "new": "roo-yaw-keet-tay"
+  },
+  {
+   "words": [
+    "rumminshau"
+   ],
+   "old": "room-meen-sha-oo",
+   "new": "room-meen-shaw"
+  },
+  {
+   "words": [
+    "rumminshau"
+   ],
+   "old": "room-meen-shahw",
+   "new": "room-meen-shaw"
+  },
+  {
+   "words": [
+    "raute"
+   ],
+   "old": "routay",
+   "new": "raw-tay"
+  },
+  {
+   "words": [
+    "rummissauwoune"
+   ],
+   "old": "rue-me-sa-oo-woe-oo-nay",
+   "new": "rue-me-saw-woe-oo-nay"
+  },
+  {
+   "words": [
+    "sauhau"
+   ],
+   "old": "sa-oo-ha-oo",
+   "new": "saw-haw"
+  },
+  {
+   "words": [
+    "tau unta winnik",
+    "tau-unta winnik"
+   ],
+   "old": "ta-oo oon-ta we-neek",
+   "new": "taw oon-ta we-neek"
+  },
+  {
+   "words": [
+    "tauh-he"
+   ],
+   "old": "ta-ooh-hay",
+   "new": "taw-hay"
+  },
+  {
+   "words": [
+    "Tauh-he",
+    "tauh-he"
+   ],
+   "old": "tah-oo-hay",
+   "new": "taw-hay"
+  },
+  {
+   "words": [
+    "Taus-se"
+   ],
+   "old": "tah-oo-say",
+   "new": "taw-say"
+  },
+  {
+   "words": [
+    "Tonne hauk sea",
+    "tonne hauk sea"
+   ],
+   "old": "toe-nay ha-ook say-ah",
+   "new": "toe-nay hawk say-ah"
+  },
+  {
+   "words": [
+    "Tonne hauk sea",
+    "tonne hauk sea"
+   ],
+   "old": "tohn-nay- hahwk-say-ah",
+   "new": "tohn-nay- hawk-say-ah"
+  },
+  {
+   "words": [
+    "tontaunete"
+   ],
+   "old": "tohn-tahwn-ay-tay",
+   "new": "tohn-tawn-ay-tay"
+  },
+  {
+   "words": [
+    "tontaunete"
+   ],
+   "old": "tone-ta-oon-ay-tay",
+   "new": "tone-tawn-ay-tay"
+  },
+  {
+   "words": [
+    "trauhe"
+   ],
+   "old": "tra-oo-hay",
+   "new": "traw-hay"
+  },
+  {
+   "words": [
+    "trauhe"
+   ],
+   "old": "trahw-hay",
+   "new": "traw-hay"
+  },
+  {
+   "words": [
+    "Tsaure",
+    "tsaure"
+   ],
+   "old": "tsa-OO-ray",
+   "new": "TSAW-ray"
+  },
+  {
+   "words": [
+    "waurraupa"
+   ],
+   "old": "wa-oo-ra-oo-pa",
+   "new": "waw-raw-pa"
+  },
+  {
+   "words": [
+    "waure"
+   ],
+   "old": "wa-oo-ray",
+   "new": "waw-ray"
+  },
+  {
+   "words": [
+    "waurepa"
+   ],
+   "old": "wa-oo-ray-pa",
+   "new": "waw-ray-pa"
+  },
+  {
+   "words": [
+    "Wauti"
+   ],
+   "old": "wa-oo-te",
+   "new": "waw-te"
+  },
+  {
+   "words": [
+    "wauti"
+   ],
+   "old": "wa-oo-ti",
+   "new": "waw-ti"
+  },
+  {
+   "words": [
+    "waukhaway"
+   ],
+   "old": "wa-ook-ha-way",
+   "new": "wawk-ha-way"
+  },
+  {
+   "words": [
+    "wattau"
+   ],
+   "old": "waht-tahw",
+   "new": "waht-taw"
+  },
+  {
+   "words": [
+    "waurraupa"
+   ],
+   "old": "wahw-rahw-pah",
+   "new": "waw-raw-pah"
+  },
+  {
+   "words": [
+    "waurepa"
+   ],
+   "old": "wahw-ray-pa",
+   "new": "waw-ray-pa"
+  },
+  {
+   "words": [
+    "waurepa"
+   ],
+   "old": "wahw-ray-pah",
+   "new": "waw-ray-pah"
+  },
+  {
+   "words": [
+    "waukhaway"
+   ],
+   "old": "wahwk-hah -wahy",
+   "new": "wawk-hah-wahy"
+  },
+  {
+   "words": [
+    "Wee-kau",
+    "wee-kau"
+   ],
+   "old": "way-KA-oo",
+   "new": "way-KAW"
+  },
+  {
+   "words": [
+    "webtau"
+   ],
+   "old": "wayb- tahw",
+   "new": "wayb- taw"
+  },
+  {
+   "words": [
+    "webtau"
+   ],
+   "old": "wayb-ta-oo",
+   "new": "wayb-taw"
+  },
+  {
+   "words": [
+    "wittau"
+   ],
+   "old": "we-ta-oo",
+   "new": "we-taw"
+  },
+  {
+   "words": [
+    "wittau"
+   ],
+   "old": "weet-tahw",
+   "new": "weet-taw"
+  },
+  {
+   "words": [
+    "wattau"
+   ],
+   "old": "what-ta-oo",
+   "new": "what-taw"
+  },
+  {
+   "words": [
+    "woccocon"
+   ],
+   "old": "wo-co-chone",
+   "new": "wo-cho-chone"
+  },
+  {
+   "words": [
+    "wottiyau"
+   ],
+   "old": "wo-tee-ja-oo",
+   "new": "wo-tee-yaw"
+  },
+  {
+   "words": [
+    "woccocock"
+   ],
+   "old": "woc-coh-cohk",
+   "new": "woch-choh-chohk"
+  },
+  {
+   "words": [
+    "Wottiyau",
+    "wottiyau"
+   ],
+   "old": "woht-tee-yahw",
+   "new": "woht-tee-yaw"
+  },
+  {
+   "words": [
+    "wunneau"
+   ],
+   "old": "woo-nay-ah-oo",
+   "new": "woo-nay-aw"
+  },
+  {
+   "words": [
+    "wunneau"
+   ],
+   "old": "woon-nay-ah",
+   "new": "woon-nay-aw"
+  },
+  {
+   "words": [
+    "Yupwaure",
+    "yupwaure"
+   ],
+   "old": "woop-wahw-ray",
+   "new": "woop-waw-ray"
+  },
+  {
+   "words": [
+    "yau",
+    "yauh"
+   ],
+   "old": "ya-oo",
+   "new": "yaw"
+  },
+  {
+   "words": [
+    "yau-huk"
+   ],
+   "old": "ya-oo hoo-k",
+   "new": "yaw hoo-k"
+  },
+  {
+   "words": [
+    "yau-hauk"
+   ],
+   "old": "ya-oo-ha-ook",
+   "new": "yaw-hawk"
+  },
+  {
+   "words": [
+    "yauh-he"
+   ],
+   "old": "ya-oo-hay",
+   "new": "yaw-hay"
+  },
+  {
+   "words": [
+    "yauka"
+   ],
+   "old": "ya-oo-ka",
+   "new": "yaw-ka"
+  },
+  {
+   "words": [
+    "yauta"
+   ],
+   "old": "ya-oo-ta",
+   "new": "yaw-ta"
+  },
+  {
+   "words": [
+    "yauh-he"
+   ],
+   "old": "yah-oo-hay",
+   "new": "yaw-hay"
+  },
+  {
+   "words": [
+    "yau",
+    "yauh"
+   ],
+   "old": "yahw",
+   "new": "yaw"
+  },
+  {
+   "words": [
+    "yau-hauk"
+   ],
+   "old": "yahw-hahwk",
+   "new": "yaw-hawk"
+  },
+  {
+   "words": [
+    "yauh-he"
+   ],
+   "old": "yahw-hay",
+   "new": "yaw-hay"
+  },
+  {
+   "words": [
+    "Yauta",
+    "yauta"
+   ],
+   "old": "yahw-tah",
+   "new": "yaw-tah"
+  },
+  {
+   "words": [
+    "yicauau roamore"
+   ],
+   "old": "yay-chahw-ahw-ahw roh-ah-moh-ray",
+   "new": "yay-chaw-aw roh-ah-moh-ray"
+  },
+  {
+   "words": [
+    "yehau"
+   ],
+   "old": "yay-ha-oo",
+   "new": "yay-haw"
+  },
+  {
+   "words": [
+    "yehau"
+   ],
+   "old": "yay-hahw",
+   "new": "yay-haw"
+  },
+  {
+   "words": [
+    "yicau"
+   ],
+   "old": "ye-ca-oo",
+   "new": "ye-chaw"
+  },
+  {
+   "words": [
+    "yicauau"
+   ],
+   "old": "ye-ca-oo-a-oo",
+   "new": "ye-chaw-aw"
+  },
+  {
+   "words": [
+    "yicau"
+   ],
+   "old": "ye-cha-oo",
+   "new": "ye-chaw"
+  },
+  {
+   "words": [
+    "Yecauau",
+    "yicauau"
+   ],
+   "old": "yee-cahww",
+   "new": "yee-chaw-aw"
+  },
+  {
+   "words": [
+    "yicau"
+   ],
+   "old": "yee-chahw",
+   "new": "yee-chaw"
+  },
+  {
+   "words": [
+    "yenrauhe",
+    "yentauhe"
+   ],
+   "old": "yen-RA-oo-hay",
+   "new": "yen-RAW-hay"
+  },
+  {
+   "words": [
+    "Yupwauremau",
+    "yupwauremau"
+   ],
+   "old": "yoop-wahw-ray-mahw",
+   "new": "yoop-waw-ray-maw"
+  },
+  {
+   "words": [
+    "yupwaure"
+   ],
+   "old": "youp-wa-oo-ray",
+   "new": "youp-waw-ray"
+  }
+ ]
+}

@@ -1,0 +1,180 @@
+{
+  "id": "shea1984",
+  "title": "Shea, A Catawba Lexicon (MA thesis, University of Kansas, 1984)",
+  "source_description": "pages of a 1984 typewritten thesis, an English-Catawba lexicon that quotes several earlier transcribers",
+  "layout_note": "Each entry starts at the left margin with an English word, usually a form between slant lines, a grammar label, then examples: Catawba, English translation, and a source tag in round brackets such as (Sw38), (Ss), (G544), (M89), (Sb102), (Sp), (L8). Indented lines continue the entry or start another example. Keep the line breaks as printed and copy the source tags exactly: the letter is G for Gatschet, not 6 or B. Square brackets are printed as [ ]. The typeface has two different letters a: an ordinary a, and a script alpha (like a fish or a loop open to the right); keep them apart. Some accents were added by hand in ink and are thicker; they count. Leave out the last line, 'Reproduced with permission of the copyright owner', but keep the page number.",
+  "marks": [
+    [
+      "glottal stop: a full-size question mark inside or at the end of a Catawba word or a form between slant lines",
+      "ʔ (U+0294)"
+    ],
+    [
+      "the same question mark printed small and raised in a Catawba word",
+      "ˀ (U+02C0)"
+    ],
+    [
+      "question mark that ends an English question, or shows doubt before a translation or a form",
+      "?"
+    ],
+    [
+      "script alpha",
+      "ɑ (U+0251), never a"
+    ],
+    [
+      "upside-down e: like an a, but its right side is a straight square edge with no foot (an ordinary a has a small slanted foot at the lower right). The two are easy to confuse, so look at the foot each time",
+      "ə (U+0259)"
+    ],
+    [
+      "Greek-looking epsilon",
+      "ɛ (U+025B)"
+    ],
+    [
+      "small letter like an i without a dot, bent at the top (like an iota)",
+      "ɪ (U+026A)"
+    ],
+    [
+      "small letter like a u or v with a curled top",
+      "ʊ (U+028A)"
+    ],
+    [
+      "open o",
+      "ɔ"
+    ],
+    [
+      "ae joined",
+      "æ"
+    ],
+    [
+      "raised dot after a letter (length)",
+      "·"
+    ],
+    [
+      "hook below a vowel (nasal vowel)",
+      "letter + U+0328, e.g. ą ę į ǫ ų ɛ̨ ɪ̨ ɑ̨"
+    ],
+    [
+      "acute accent over a vowel",
+      "á"
+    ],
+    [
+      "grave accent over a vowel",
+      "à"
+    ],
+    [
+      "breve (cup) over a vowel",
+      "ĕ"
+    ],
+    [
+      "macron (bar) over a vowel",
+      "ā"
+    ],
+    [
+      "two dots over a vowel",
+      "ü"
+    ],
+    [
+      "single dot over a letter that has none, such as a, e, o or c",
+      "letter + U+0307, e.g. ȧ ė ȯ ċ"
+    ],
+    [
+      "circumflex-like mark under a letter",
+      "letter + U+032D"
+    ],
+    [
+      "raised comma shaped like a small 9",
+      "’"
+    ],
+    [
+      "raised comma turned the other way, or a free-standing grave",
+      "‘"
+    ],
+    [
+      "circumflex or pointed cap over a vowel",
+      "â ê î ô û (letter + U+0302)"
+    ],
+    [
+      "small v over a letter, such as c",
+      "č (letter + U+030C)"
+    ],
+    [
+      "raised small letters",
+      "Unicode superscripts where they exist (ⁿ ʰ ʷ ʸ ᵃ ⁱ ᵘ ᵉ), ᵊ for a raised upside-down e, otherwise ^ + letter"
+    ],
+    [
+      "capital letter inside a Catawba word, such as M or R (a voiceless or syllabic sound)",
+      "the capital letter"
+    ],
+    [
+      "line typed under a single letter, as in Michelson's words (source tag M): it is part of the spelling",
+      "letter + U+0332 (a̲)"
+    ],
+    [
+      "line under a whole word or heading",
+      "the word, without the underline"
+    ],
+    [
+      "tail or hook under a consonant such as r or ž",
+      "letter + U+0328"
+    ]
+  ],
+  "folds": [
+    [
+      "ǝ",
+      "ə"
+    ],
+    [
+      "α",
+      "ɑ"
+    ],
+    [
+      "ε",
+      "ɛ"
+    ],
+    [
+      "ι",
+      "ɪ"
+    ],
+    [
+      "ı",
+      "ɪ"
+    ],
+    [
+      "ɩ",
+      "ɪ"
+    ],
+    [
+      "•",
+      "·"
+    ],
+    [
+      "'",
+      "’"
+    ],
+    [
+      "ʼ",
+      "’"
+    ],
+    [
+      "`",
+      "‘"
+    ],
+    [
+      "·́",
+      "́·"
+    ]
+  ],
+  "apostrophe_class": "'’′´",
+  "legacy_ocr_fixes": [],
+  "calibration": {
+    "min_key_exact": 0.95,
+    "min_double_read_agreement": 0.9,
+    "min_key_entries": 15
+  },
+  "calibration_result": {
+    "date": "2026-12-30",
+    "key_exact": "35/35",
+    "double_read_agreement": "311/313 (99%)",
+    "passed": true,
+    "note": "Pages 60-61, 110-111, 170-171, 240-241. Four words of the key were first written with a for ə or ə for e, from a small picture; enlarged letters showed the two readers were right."
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "id": "rudes2000",
+  "title": "Rudes, Resurrecting Coastal Catawban (2000)",
+  "source_description": "pages of a linguistics journal printed in Americanist phonetic notation, enlarged from the scan's own pixels",
+  "layout_note": "Running prose, footnotes, a bibliography, and appendices of numbered entries: gloss, *Woccon reconstruction, W ⟨Lawson spelling⟩, C Catawba form. In this typeface italic i often prints without its dot, so a slanted mark above an i is an accent. The scan is pure black and white, about 200 dpi, and thin strokes break: a nasal hook that broke off can survive only as a small speck just under the right side of the vowel. Write the hook when it is joined or when such a speck sits there; if you are not sure the speck is a hook, write [?] straight after the vowel. The same goes for a raised dot after a vowel.",
+  "marks": [
+    [
+      "glottal stop (printed like a question mark)",
+      "?"
+    ],
+    [
+      "raised dot (length)",
+      "·"
+    ],
+    [
+      "hook (ogonek) attached below a vowel (nasal vowel), often with an acute: ą́ į́",
+      "letter + U+0328"
+    ],
+    [
+      "acute accent over a vowel",
+      "á"
+    ],
+    [
+      "c with a háček",
+      "č"
+    ],
+    [
+      "angle brackets around Lawson spellings",
+      "⟨ ⟩"
+    ]
+  ],
+  "folds": [
+    [
+      "ǝ",
+      "ə"
+    ],
+    [
+      "ı",
+      "i"
+    ],
+    [
+      "ʔ",
+      "?"
+    ],
+    [
+      "ˀ",
+      "?"
+    ]
+  ],
+  "apostrophe_class": "'’",
+  "legacy_ocr_fixes": [],
+  "calibration": {
+    "min_key_exact": 0.95,
+    "min_double_read_agreement": 0.9,
+    "min_key_entries": 15
+  },
+  "calibration_result": {
+    "date": "2026-12-20",
+    "key_exact": "150/153 (blind Opus vs page reading)",
+    "passed": true
+  }
+}

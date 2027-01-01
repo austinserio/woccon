@@ -1,0 +1,2295 @@
+{
+ "about": "Entries of the Comparative Siouan Dictionary with a Catawba, Woccon or Proto-Siouan-Catawban form, plus a few others checked for Woccon words. Comparative evidence, not teaching vocabulary. Proto-Siouan is a sister of Proto-Catawban, not Woccon's ancestor.",
+ "citation": "Rankin, Robert L. & Carter, Richard T. & Jones, A. Wesley & Koontz, John E. & Rood, David S. & Hartmann, Iren (eds.) 2015. Comparative Siouan Dictionary. Leipzig: Max Planck Institute for Evolutionary Anthropology. https://csd.clld.org",
+ "license": "CC BY 4.0, https://creativecommons.org/licenses/by/4.0/. Changes: selected entries and languages, comments converted to plain text.",
+ "entries": [
+  {
+   "id": 2,
+   "gloss": "yesterday (1)",
+   "proto_siouan": [
+    "*sitó• (?)"
+   ],
+   "catawba": [
+    "sųdá• [ks;g]"
+   ],
+   "editors_comment": "This is quite evidently a morphemically complex form; a string of deictic particles that includes a temporal plus one or more locatives. If there was a Proto-Siouan *sitó it should have received aspiration by rule, but it did not. The Chiwere form might help explain the strange ʔ in Kanza/Kaw, but glottalization is irregular here in any event. All in all this is not a very satisfying analysis or reconstruction. Cf. ‘ time reference ’."
+  },
+  {
+   "id": 4,
+   "gloss": "yes (1), to be so",
+   "proto_siouan": [
+    "*ahą́•"
+   ],
+   "catawba": [
+    "hįbáʔ [ks;sw]"
+   ],
+   "editors_comment": "These terms are interestingly similar, but it is hard to be sure what part of them is cognate and what part involves phonosymbolism. There seems to have been a Proto-Siouan male/female speech distinction that needs to be clarified and considered both here and among the postverbal modal particles."
+  },
+  {
+   "id": 7,
+   "gloss": "yellow",
+   "proto_siouan_catawban": [
+    "*sí•ri (?)"
+   ],
+   "proto_siouan": [
+    "*sí•(-re)"
+   ],
+   "catawba": [
+    "siri [ks;sw]"
+   ],
+   "editors_comment": "Cf. ‘ yellow > brown ’. The aspiration in Ofo may be due to vowel syncope *sihi > *fihi > fhi. Several languages seem to have reflexes of *síhi. An analogous augment is found with some other color terms, są ~ sąhą ‘ white (1) ’, to ~ tóho ‘ blue, green ’. Normally the extension is formed with -hV where the V copies the preceding one. This sort of partial reduplication appears to be unique to color terms. It may be derived from an intensifier, -hi, found in some languages, e.g. Quapaw. The same augment may explain the Hidatsa doublet with and without glottalization."
+  },
+  {
+   "id": 23,
+   "gloss": "winter",
+   "proto_siouan": [
+    "*wá•rą•"
+   ],
+   "catawba": [
+    "wéra [sp[8]]",
+    "wáya [sp[105]]",
+    "wayα̨, we’ra, we’ru [ss]"
+   ],
+   "editors_comment": "Cf. ‘ snow (1) ’. Dakotan waníyetu has perhaps been influenced by ‘ snow (1) ’ and thus is not the expected mą-. The Chiwere form also incorporates ‘ snow (1) ’, as may Tutelo. The several attested Catawba forms only sometimes show the requisite nasalization. All may be related derivationally or they may be doublets from different dialects. Cognacy of the Catawba term(s) is uncertain."
+  },
+  {
+   "id": 37,
+   "gloss": "who",
+   "proto_siouan": [
+    "*pe•"
+   ],
+   "catawba": [
+    "-pé {in} düpä´ [ks[172]]",
+    "-pé {in} nepä´ [ks[171]]",
+    "-pé- {in} depéra [ks[173]]",
+    "-pé- {in} nəpéra [ks[172]]",
+    "-pé- [ks[173]]",
+    "-pé- {in} nəpérakí•ye [ks[173]]",
+    "-pé- {in} nepéra [ks[207]]",
+    "-pé",
+    "yén depé-agré"
+   ],
+   "editors_comment": "The Catawba forms may be spurious; they are muddled by “something” forms, see †Ropa. Crow and Hidatsa have reinforced *pe by suffixing it to the indefinite/interrogative stem †ta•, q.v.. Omaha-Ponca and Osage have done likewise, using the demonstrative stem e. Cf. ‘ interrogative (4) ’."
+  },
+  {
+   "id": 56,
+   "gloss": "water",
+   "proto_siouan_catawban": [
+    "*yą"
+   ],
+   "proto_siouan": [
+    "*yo"
+   ],
+   "catawba": [
+    "yą, yąhiye• [ks]"
+   ],
+   "woccon": [
+    "yup•se [lawson]"
+   ],
+   "editors_comment": "Tutelo †tą́-i ‘big’. Cf. ‘ ford, wade ’, ‘ enter (1) ’."
+  },
+  {
+   "id": 65,
+   "gloss": "walk (2)",
+   "proto_siouan_catawban": [
+    "*awą́•"
+   ],
+   "proto_siouan": [
+    "*wą́•"
+   ],
+   "catawba": [
+    "ʔawą• [ks;sw]",
+    "ʔαwɔ̨́•səʔərÉ [ds[1236a]]"
+   ],
+   "editors_comment": "cf. ‘ walk (1) ’. If the Catawba form cited meant ‘walk’ primarily, the term found in many Siouan languages is indeed an old compound, but the initial element is not the awą- ‘ground’ root that some Siouanists had thought. The Catawba form also clarifies vowel length and accent in some of the languages, e.g., Hoocąk and Chiwere, in that reconstruction of the initial syllable regularizes placement of the suprasegmentals. It is not clear why *r is not nasalized completely in DH."
+  },
+  {
+   "id": 89,
+   "gloss": "two",
+   "proto_siouan_catawban": [
+    "*rųp-, *rąp-"
+   ],
+   "proto_siouan": [
+    "*rų́•pa"
+   ],
+   "proto_catawban": [
+    "*nąp-"
+   ],
+   "catawba": [
+    "nąpre, nąpəre [sp]"
+   ],
+   "woccon": [
+    "Num-perre, Nupsau, Winnop"
+   ],
+   "editors_comment": "The Ofo aspirate is unexpected, since accent is on the initial syllable. Ofo -ha could well be a suffix, cf. Kanza/Kaw nǫbáha ‘in 2 places’ where -ha is a locative. The reason that n reverts to a reflex of oral r in certain DH forms is not understood either. Cf. Omaha-Ponca ppéðǫba ‘seven’. Proto-Siouan clearly has *ų• but Proto-Catawba is unclear. Catawba itself has ą, while Woccon -o- can be interpreted as either [u] or [ə ~ a]."
+  },
+  {
+   "id": 100,
+   "gloss": "turtle (1)",
+   "proto_siouan": [
+    "*wa-hké, *wi-hké"
+   ],
+   "catawba": [
+    "kayáʔ"
+   ],
+   "editors_comment": "Cf. ‘ turtle (2) ’. The two terms are doubtfully related. Vowel development, especially in Mandan where it should be uniform, is divergent. Proto-Siouan most likely had the long vowel by position, even though direct evidence is found only in Hoocąk, where length is neutralized in monosyllables. Although there are look-alikes in Algonquian, the Proto-Siouan aspiration can be accounted for by Carter’s Law. On Catawba kasəmíʔ ‘stink turtle’ (Sa-12) cf. Choctaw kosoma ‘stink’. Other animal terms show reflexes of the prefix *wi-. There is no direct evidence of the prefix vowel here, but *i seems likely although the prefix *wa- is possible."
+  },
+  {
+   "id": 108,
+   "gloss": "turn (1) > roll",
+   "proto_siouan_catawban": [
+    "*parąʔ"
+   ],
+   "proto_siouan": [
+    "*parą́(-he) (?)"
+   ],
+   "catawba": [
+    "diksitóparą́ʔsere [sp[6]]",
+    "*parą́ʔ; parą́ʔhure [sp[69]]"
+   ],
+   "editors_comment": "Reconstruction and even cognacy here are problematic. MVS forms all suggest *wr (from probably earlier *wa-r ) here. The following vowels are also poor matches. Such a cluster in the present nasal environment would yield n in both Biloxi and Ofo (cf. ‘ three ’). If the MVS clusters go back to Proto-Siouan *pa-r however, the Biloxi form may be conservative, thus matching the Catawba (cf. ‘ spread (1) ’). In order for the Ofo to be properly cognate in this latter scenario, the proto form would have to be analyzed as bimorphemic, with Ofo retaining only the second half."
+  },
+  {
+   "id": 109,
+   "gloss": "tree, wood",
+   "proto_siouan_catawban": [
+    "*yą"
+   ],
+   "proto_siouan": [
+    "*wiyą́•"
+   ],
+   "proto_catawban": [
+    "*yąne (?)"
+   ],
+   "catawba": [
+    "yanαpís [sp]"
+   ],
+   "woccon": [
+    "yonne"
+   ],
+   "editors_comment": "Doublets žą ~ ną occur in DH. žą is the general term; ną is found only in fossil compounds. ną is missing so far in Quapaw. Forms with reflexes or at least possible reflexes of *y are found in all subgroups, so this is probably the best reconstruction. Recall however, that in Dakota *r > *y if preceded by prefixal *i-, so the prefix vowel may have had a role in the development of this term even though it does not mark inalienable possession here. Both Crow / Hidatsa and Proto-Southeastern show reflexes of both *wi- and *wa-. The prefix may have been *wi- which marks Proto-Siouan animates."
+  },
+  {
+   "id": 114,
+   "gloss": "town (2)",
+   "proto_siouan": [
+    "wį́•t- (?)"
+   ],
+   "catawba": [
+    "we•, wi [ks]"
+   ],
+   "editors_comment": "The Mandan form looks as if it might simply be the old, inherently possessed word for ‘my house’ or ‘our house(s)’. The Ofo form could possibly be the same. (No separate inclusive or plural possessive prefix is reconstructible for the inalienable paradigm in Siouan.) With so few purported cognates, chance resemblance could be a problem here."
+  },
+  {
+   "id": 134,
+   "gloss": "three",
+   "proto_siouan_catawban": [
+    "*ra•wrį"
+   ],
+   "proto_siouan": [
+    "*rá•wrį"
+   ],
+   "proto_catawban": [
+    "*ná•mnV"
+   ],
+   "catawba": [
+    "ná•mnaʔ [fs]"
+   ],
+   "woccon": [
+    "Nam-mee [lawson]"
+   ],
+   "editors_comment": "This is one of the few really good Siouan-Catawban sets. The accentual pattern suggests that this word was originally a compound, since initial syllable accented long vowels should not be possible in polysyllabic words. It is strange that nasalization has not reached the initial resonant except in Catawban."
+  },
+  {
+   "id": 137,
+   "gloss": "this, here, now (1)",
+   "proto_siouan": [
+    "*hi"
+   ],
+   "catawba": [
+    "hi- {in} de hira [ks[224]]",
+    "hi- {in} yé hire [ks[224]]",
+    "hi- [ks[249]]",
+    "hi- {in} təwε̨´ hinɛ [ks[249]]",
+    "hi- [ks[224]]",
+    "-hi- {in} yóp ihisē [ks[256]]",
+    "hi- {in} hisare [ks[256]]",
+    "-hí {in} datkuhí [ks[150]]",
+    "-hi- [ks[153]]",
+    "-hi- {in} akę•hire",
+    "-hi-",
+    "-hi- {in} mähire"
+   ],
+   "editors_comment": "It is not unusual in Siouan languages for a single word or morpheme to be translated ‘this, here, now’. Thus the DH locative suffixes may be cognate with the more northerly demonstratives."
+  },
+  {
+   "id": 147,
+   "gloss": "the",
+   "proto_siouan_catawban": [
+    "*kį•"
+   ],
+   "proto_siouan": [
+    "*-kį"
+   ],
+   "catawba": [
+    "kį [voorhis[55f]]",
+    "-kį• [ks[223]]",
+    "-kį• {in} tų́kį• [ks[223]]",
+    "-kį•- [ks[223]]",
+    "-kį•- {in} -kį•ye ‘the’ {in} tusikį•ye ‘the dove’",
+    "kį•-",
+    "kį•- {in} kį•tʻ"
+   ],
+   "editors_comment": "The Mandan form may be a switch-reference marker. There is a Tutelo cognate for the article."
+  },
+  {
+   "id": 148,
+   "gloss": "that (3)",
+   "proto_siouan": [
+    "*še•"
+   ],
+   "catawba": [
+    "-ce- {in} det hacerɛ [ks[128]]",
+    "čę- {in} /čęba/ [ks[227]]",
+    "čę- {in} tcębárina [ks[53]]"
+   ],
+   "editors_comment": "Hoocąk and Stoney have voiced fricatives; all others are voiceless and the discrepancy is unexplained."
+  },
+  {
+   "id": 150,
+   "gloss": "that (1)",
+   "proto_siouan": [
+    "*ka•"
+   ],
+   "catawba": [
+    "[†kat] [ks[168]]",
+    "kát [ks[168]]",
+    "káte’ [ks[168]]",
+    "yę́•caʔ kərɛ´ [ks[225]]",
+    "kəre [ks[225]]"
+   ],
+   "editors_comment": "The Catawba entries appear to be quite flexible morphotactically and are listed with both the prefixed and suffixed Siouan forms which are best considered distinct morphemes."
+  },
+  {
+   "id": 154,
+   "gloss": "ten (2)",
+   "proto_siouan_catawban": [
+    "*pi-"
+   ],
+   "proto_siouan": [
+    "*piraka (?)"
+   ],
+   "catawba": [
+    "pičanə [sp[106]]",
+    "picə [voorhis[77]]"
+   ],
+   "woccon": [
+    "[†pi ~ †wi-; Tonne hauk pea; Wiinnop]"
+   ],
+   "editors_comment": "At the moment we can only be certain of the northern forms. Tutelo may not be related. This may be an ancient root however, as there are potentially Catawba and even Woccon cognates."
+  },
+  {
+   "id": 158,
+   "gloss": "teen formative",
+   "proto_siouan": [
+    "*ake"
+   ],
+   "woccon": [
+    "Tonne hauk pea [lawson]"
+   ],
+   "editors_comment": "This seems to be a specialization of ‘ across > over, beyond, above ’. In Lakota the inherited, unaspirated teen formative has merged with (been replaced by) the near homonym akhé ‘again’. Chiwere and DH use reflexes of *a-krį ‘sitting upon’ to form numerals between ten and twenty."
+  },
+  {
+   "id": 165,
+   "gloss": "swell (2)",
+   "proto_siouan": [
+    "*phó"
+   ],
+   "catawba": [
+    "boʔ [ks]",
+    "pu•su•ʔ [ks]"
+   ],
+   "editors_comment": "The Catawba forms are presumably not both cognate with the Siouan forms, but out understanding of Siouan/Catawban sound correspondences does not permit us to determine which properly fits. Sound symbolism is evident here also."
+  },
+  {
+   "id": 167,
+   "gloss": "sweet (2)",
+   "proto_siouan": [
+    "*šikú•-e"
+   ],
+   "catawba": [
+    "hičwa [v[40]]",
+    "hičəware [ks]",
+    "mą́čuware [v[40];sp[113.25]]",
+    "hičwahęʔ [sp[105.15]]",
+    "hičəwačú we [sp[115.2]]",
+    "híčwadoʔ [sp[112.1]]",
+    "ičwáhęʔ [v[63]]",
+    "mα̨čuwa [v[63]]",
+    "mαčowa [sp[22.7]]",
+    "mα̨hčuware [sp[101.8]]",
+    "imąčowáhęʔ"
+   ],
+   "editors_comment": "Cf. ‘ sweet (1) ’ for the corresponding s-grade, and for comments on the reconstructions."
+  },
+  {
+   "id": 174,
+   "gloss": "sun",
+   "proto_siouan": [
+    "*(wa-)wi•rą"
+   ],
+   "catawba": [
+    "mį́ʔ [voorhis]"
+   ],
+   "woccon": [
+    "Wittapare [lawson]"
+   ],
+   "editors_comment": "Cf. ‘moon’ (‘ moon, sun, orb ’), generally the same as ‘ sun ’; cf. also ‘ star (1) ’. The apparently sporadic nasalization of the initial syllable comes from the second syllable via the expected nasal spread. The original accentual pattern of this term is difficult to reconstruct, but this very difficulty, plus the clear reflex of *W or an initial cluster in Chiwere provides a hint of the solution to the problem. *W seems always to represent a conflation of a root-initial *w with a prefixed *wV, usually the syncopated reflex of absolutive *wa-. Thus there was an initial syllable. The long vowel in Chiwere, Mandan and Tutelo (expected on the second syllable) supports this analysis also, as does the intriguing cluster recorded by Voegelin. Crow / Hidatsa would be expected to have a long vowel, but they do not. Hidatsa at least shows variable accent. Cf. ‘ snow (1) ’ and ‘ spring (season) ’ for similar phonological sequences."
+  },
+  {
+   "id": 189,
+   "gloss": "strike (1)",
+   "catawba": [
+    "ti•ʔtí•ʔhαde [sp[109]]"
+   ]
+  },
+  {
+   "id": 200,
+   "gloss": "stink (2)",
+   "proto_siouan": [
+    "*(i)xu-"
+   ],
+   "catawba": [
+    "sų́wə [sp[105]]",
+    "sųwi•tcúwe"
+   ],
+   "editors_comment": "This root seems clearly a product of symbolism, although it may also be partially inherited in some cases. There are too many w ’s between nasal vowels for these to be cognates. The w ’s should have all become m ’s long ago in most of the languages represented here. We suspect that there is an inherited portion of the form that is related historically to the Catawba forms, but we would not propose a Proto-Siouan reconstruction because of the obvious intervention of sound symbolism."
+  },
+  {
+   "id": 211,
+   "gloss": "steal (1)",
+   "proto_siouan_catawban": [
+    "*-rų"
+   ],
+   "proto_siouan": [
+    "*wa-_rų́•"
+   ],
+   "catawba": [
+    "hiinų́-, inų́- [sp]"
+   ],
+   "editors_comment": "Comparing the most conservative Siouan conjugational patterns and Catawba, the oldest form of the root appears to have been -rų. It then seems likely that the initial morpheme, *mą(•)- is the object prefix, wa-, which has assimilated nasalization from the root and in some cases undergone a little irregular vowel harmony. In such cases its identity became opaque, and we see the same prefix reapplied in MVS. Frequent reapplication of wa- ‘something’ leaves the old initial syllable in second position, and vowel length has naturally shifted to it in MVS. The DH forms look as though they have been additionally restructured recently. They should have uniform reflexes of the final syllable *-nǫ. The oral consonant, falling between two nasal vowels, betrays the reanalysis that has occurred here. Evidently the initial syllable, mǫ (the older incorporated object), was interpreted as the root, and the final syllable was reinterpreted as an instance of Proto-Dhegiha *ʔǫ ‘ do, make ’, the original n was dropped and the common intervocalic glide, r inserted. The Crow and Hidatsa forms may be compounds of ‘ travel ’ ( Proto-Crow-Hidatsa *ašÉ ) and ‘steal’ (with reference, perhaps, to stealing by war parties). If so, ‘steal’ has lost its initial w intervocalically and the final vowel has been reshaped. The Crow and Hidatsa terms may not be cognate at all. Catawba appears only to have the second root."
+  },
+  {
+   "id": 273,
+   "gloss": "song",
+   "proto_siouan_catawban": [
+    "*wų-"
+   ],
+   "proto_siouan": [
+    "*wųhé"
+   ],
+   "catawba": [
+    "mǫʔ [sp[9a]]"
+   ],
+   "editors_comment": "Cf. ‘ sing ’. Catawba, Crow, and Hidatsa suggest *wų•, from which Mandan may have dissimilated to *wą. Cf. ‘ ask ’. Cf. several DH terms in -mą referring to ringing sounds. Biloxi appears to be derived from ‘ sing ’ via contraction. Had Biloxi dissimilated *wų, one would expect dǫ rather than yǫ."
+  },
+  {
+   "id": 280,
+   "gloss": "something (2)",
+   "catawba": [
+    "tα´pə [ks[208]]",
+    "tαpα [ks[208]]"
+   ],
+   "editors_comment": "Cf. ‘ indefinite/interrogative (3) ’, ‘ indefinite/interrogative (2) ’. The Catawba forms appear in a very muddled set of forms meaning “something”, some of which probably reflect *topa or *ropa ‘something’. Thus the existence of this form in Proto-Siouan-Catawba is uncertain."
+  },
+  {
+   "id": 282,
+   "gloss": "some, a little",
+   "catawba": [
+    "tųʔ [sp[2]]"
+   ],
+   "editors_comment": "The Hoocąk initial consonant does not match; it should be ǰ. It is also hard to reconcile the vowels. Mandan and OVS clearly support u while MVS has o or o•. The clitic status in OVS might possibly have affected the vowel, but the Mandan form has the same lexical status as the MVS cognates. Cf. the DH forms w. ‘ indefinite/interrogative (2) ’"
+  },
+  {
+   "id": 288,
+   "gloss": "so, thus",
+   "proto_siouan": [
+    "*kų"
+   ],
+   "catawba": [
+    "kún [ks[224]]",
+    "kų- [ks[225]]",
+    "kų- {in} kúnkĕ"
+   ],
+   "editors_comment": "Loss of nasalization in Kanza/Kaw is unexplained, but cognacy is precise. Cf. ‘ that (2) > demonstrative, reference marker, relative ’ and ‘ beyond > other, across (1) ’ and ‘ beyond > other, across (2) ’. Some of these entries are compounds of a particle ki with the verb ʔų ‘be, do’ as they are conjugated * m-ų, * ž-ų So this may not be a proper cognate set, or, it may represent more than one."
+  },
+  {
+   "id": 292,
+   "gloss": "snow (1)",
+   "proto_siouan": [
+    "*(wa-)wá•"
+   ],
+   "catawba": [
+    "wa; waʔwə, wa•ʔ [sp;ss;ks[206]]"
+   ],
+   "woccon": [
+    "wawawa [lawson]"
+   ],
+   "editors_comment": "Cf. ‘ snow (3) ’. Biloxi #w- indicates (as Ofo suggests) that there was an initial syllable in the word earlier, since actually initial *w is lost in Biloxi. *wa- ‘ absolutive ’ + wa- ‘snow’ with the usual vowel syncope in ‘ absolutive ’ is the most likely source of *W, i.e., **wa-wa > *w-wa > *Wa. We take Mandan -he to be a root extension peculiar, in this instance, to that language. Cf. ‘ spring (season) ’, ‘ sun ’, ‘ hail ’. As regards Proto-Siouan *(-hu): there seems to have been a distinction between ‘fallen snow’ and ‘snow which is in the air, or in a storm’. The form with *(-hu) refers to the latter. Cf. ‘ blizzard ’. The Woccon form probably corresponds with Catawba waʔwo we < waʔwə + we ‘future, potential’, and means ‘it’s going to snow’."
+  },
+  {
+   "id": 298,
+   "gloss": "smoke tobacco, pipe",
+   "proto_siouan_catawban": [
+    "*ųpa"
+   ],
+   "proto_siouan": [
+    "*ų•pa"
+   ],
+   "catawba": [
+    "ųpa• [ks;asg]",
+    "ʔę•pa• [ks;sw]",
+    "į́pa [voorhis[11]]"
+   ],
+   "editors_comment": "Cf. Iroquoian terms (under ‘ tobacco ’), where kw substitutes for p. This is another term with look-alikes found all the way to the Pacific coast, although it may have arrived in Siouan-Catawban early enough to be reconstructible. It generally no longer means ‘ tobacco ’ in most of Siouan. The DH initial vowel correspondences are explained by the fact that this term is only found compounded with *Ranį́-hü ‘ tobacco ’. Cf. also ‘ drink, inhale smoke ’. Mandan is not represented among the cognates here as the term would be homophonous with ‘ copulate (1) ’, q.v. Terms of roughly this shape are common loanwords in much of North America, so it is not at all certain that this is a native Siouan-Catawban etymon; it may well have been a very early loan."
+  },
+  {
+   "id": 308,
+   "gloss": "slide (4)",
+   "proto_siouan": [
+    "*siróhe"
+   ],
+   "catawba": [
+    "kus səráhę́ʔ [sp[110]]"
+   ],
+   "editors_comment": "Chiwere and Dakotan may have both lost Proto-Siouan *-he, then compounded the root with (different) -h -initial elements. Alternatively, Chiwere and Dakotan may have compounded the root with a nasal vowel (morpheme) which preserved the h. The quality of the Biloxi and Crow / Hidatsa vowels argues for a short accented vowel here, even though most of these phonesthemic S(V)r roots have long vowels. We reconstruct first syllable -i- based on Crow and Biloxi. Crow shows lowering to -a- under the influence of an adjacent velar. Hidatsa may have extended -a- to all spirant grades of the root."
+  },
+  {
+   "id": 310,
+   "gloss": "slide (2)",
+   "proto_siouan": [
+    "*-xro"
+   ],
+   "catawba": [
+    "stoʔ, štu, štų [ks]"
+   ]
+  },
+  {
+   "id": 312,
+   "gloss": "sleep",
+   "proto_siouan_catawban": [
+    "*hiwų́• (?)"
+   ],
+   "proto_siouan": [
+    "*hiyą́•(-re)"
+   ],
+   "catawba": [
+    "himų́re ~ imų [ss]",
+    "cf. hí•mbare"
+   ],
+   "editors_comment": "Cf. ‘ dream ’. Crow and Hidatsa have conflated the roots for ‘ sleep ’ and ‘ dream ’. Third person conjugated forms reflect ‘ sleep ’, while first and second person conjugated forms are based on ‘ dream ’. ‘ sleep ’ *hiyą has been extended with the *-wE < *-wre of ‘ dream ’ *ihą́wre. In Ofo ạ is very frequently the reflex of earlier *ą. Evidently vowel centralization occurred before denasalization. Chiwere once again has y where r is expected. Chiwere y is a reflex of earlier ž and should only come from Proto-Siouan *š. This suggests either that the merger of *y and *r in Chiwere was not as complete as we had thought or that these terms are borrowings from DH. We have a number of examples of this. Catawba may also be cognate as *-wų- dissimilates in Siouan. The correspondence is not regular however, as the dissimilation product is normally r, not y."
+  },
+  {
+   "id": 321,
+   "gloss": "sitting, be; sitting positional",
+   "proto_siouan_catawban": [
+    "*wų"
+   ],
+   "proto_siouan": [
+    "*rą́•-kE < **wų́•-ke"
+   ],
+   "catawba": [
+    "wą [ks]"
+   ],
+   "editors_comment": "DH has doublets from Proto-Siouan *rą-ke (1) the above definite articles and (2) positional auxiliaries based on *rį- with vowel mutation. Cf. ‘be lying’. We propose a single Proto-Siouan-Catawba root *wų•- ‘stay, be in a place’ that gave rise to doublets in Proto-Siouan, *wą•- ‘lie’ and rą•- ‘sit’ via the independently documented dissimilation of *wų to wą ~ rų ~ rą (cf. ‘ ask ’, ‘lie’, ‘ sing ’, ‘ song ’). This has the advantage of explaining three things via a known process: (1) the fact that Catawba wą(ʔ) means ‘sit’, not ‘lie’, (2) the fact that Dakotan ‘sit’ is conjugated in the first and second persons like a W-stem, and (3) the fact that Hidatsa ‘sit down’ and ‘lie’ differ only by a transitivizing prefix. In addition, while Crow and Hidatsa reflect earlier *wa in these forms, they reflect a co-existent *ru in the positional forms in -hku. These are from *ruk + ka > *ruhka > *rahku by the usual Crow / Hidatsa rightward vowel exchange. It is interesting to note that Mandan and Biloxi have ‘hanging’ as a possible gloss for this root. We doubt that such a shift is convergent, and suspect that this is an old positional meaning. On this point, we note that ‘be hanging’ is the fourth ‘positional’ in Muskogean languages, although it isn’t derivationally related to ‘sit’."
+  },
+  {
+   "id": 332,
+   "gloss": "sing",
+   "catawba": [
+    "mǫʔ- [sp[9a]]"
+   ],
+   "editors_comment": "A very difficult set. Chiwere and Hoocąk frequently, but not always, collapse the reflexes of Proto-Siouan *y and *r. Here they differ in their treatment, so Proto-Hoocąk-Chiwere is not directly reconstructible. We suggest an ancient derivational relationship between ‘ song ’ (q.v.) and ‘ sing ’, the original *wų having been reinterpreted as Proto-Siouan *ʔų ‘make, do’ in many languages in the verbal form. Preposing an onomatopoeic syllable ya ~ wa followed this reinterpretation in several languages as an opacity-reducing measure. Tutelo appears to preserve the ‘ song ’ root as -mą́į < *-mų́hį, while Ofo seems to have dissimilated the root to *-rų́hi. Cf. Mandan mąhe ‘ song ’. Such dissimilation of Proto-Siouan *wų is not uncommon. Clearcut reconstruction of either the verbal or nominal with this meaning is made more difficult due to constant interference from sound symbolism. Some languages make a distinction between ‘ sing ’ (as here) and ‘sing dancing songs’, which is *xóhka."
+  },
+  {
+   "id": 336,
+   "gloss": "side (2)",
+   "proto_siouan_catawban": [
+    "*su"
+   ],
+   "catawba": [
+    "sude%a [v[122]]",
+    "hisuyi [v[122]]"
+   ]
+  },
+  {
+   "id": 343,
+   "gloss": "shooting instrumental",
+   "catawba": [
+    "pu•- [fs;ks]",
+    "pu•su•ʔ [fs]"
+   ],
+   "editors_comment": "Cf. ‘ wound ’, ‘ blow (2) ’, ‘ press, instrumental ’. The OVS forms are only very doubtfully related. They are perhaps related only via the universal pu/o- ‘blow, puff’ symbolism. This prefix may be compounded of *pa- or *Wa- ‘by pushing or cutting’ plus verb stems that already had the *o- ‘into’ locative. Vowel length in Chiwere / Hoocąk supports this, as does the Tutelo form. The Ofo and Catawba forms here are only one pair out of numerous in which there is close similarity between OVS and Catawba languages."
+  },
+  {
+   "id": 350,
+   "gloss": "shin",
+   "proto_siouan": [
+    "*i-rą́-kpe"
+   ],
+   "catawba": [
+    "ipke• [fs]"
+   ],
+   "editors_comment": "Dakota -kp- and DH -xp- do not regularly correspond, and the DH forms cannot therefore be considered properly cognate. This term appears to be trimorphemic however. Prefixal *i- marks inherently possessed body parts and accounts for Dakota čh < *r, accent and vowel length. The prefix is generally lost throughout MVS, but can be reconstructed through comparison with other body part terms. *-rą́•- is not identified but is segmentable comparing the DH forms in which the last morpheme is non-cognate and the Biloxi form in which the middle morpheme is non-cognate. Catawba tends to confirm this analysis to the extent that Catawba can be said to confirm anything in Siouan."
+  },
+  {
+   "id": 354,
+   "gloss": "sharp (1)",
+   "proto_siouan": [
+    "*pusa"
+   ],
+   "catawba": [
+    "pαsé’ [sp]"
+   ],
+   "editors_comment": "Cf. ‘ axe ’. The modern Hidatsa form is from wiʔ ‘stone’ + pca ‘sharp’. The form recorded by Washington Matthews is wa- ‘ absolutive ’ -i- ‘instrumental’ -pca ‘sharp’. In uncompounded form, Hidatsa has apca."
+  },
+  {
+   "id": 375,
+   "gloss": "see (1)",
+   "proto_siouan": [
+    "*arą́wE(-he) (?)"
+   ],
+   "catawba": [
+    "wi•sərα̨´re [ks]"
+   ],
+   "editors_comment": "Biloxi dóⁿdạhá etc. suggest that the first syllable of these forms is separable from the variable elements which follow in the several languages. This set is problematic for several reasons. (a) The stressed vowels do not match. It is possible to reconstruct *ą́ (thus matching Catawba ) and derive the rounding from a following *w, or reconstruct *ų́ and explain the ą́ ’s, especially in Chiwere / Hoocąk, in terms of contamination from the second root (doublet?) ‘ see (2) ’, q.v. (b) OVS consistently shows reflexes of *r in this set whereas MVS seems to have reflexes of *t, but this verb is unique in DH (and possibly throughout MVS) in that it is the only T-stem (i.e. unaspirated) in any of the languages; the vast majority of Siouan verbs beginning with a dental stop would, and do, show an aspirated th initially. It seems possible therefore that the original consonant was indeed an *r with secondary, and irregular, development to t in MVS. Ofo and DH show parallel conjugated forms in the 2s that suggest ultimate cognacy, but at the moment the initial consonants are irreconcilable in this set. These interesting irregularities may derive from contamination between ‘ see (1) ’ and ‘ see (2) ’. We would tend to reconstruct *arą́we with secondary addition of the *-he root extension, w+h yielding p postaccentually in MVS. This last is speculative however. Riggs’ compound form shows that nasalization of the final syllable in Dakotan is secondary. Cf. ‘ town (1) ’ for a similar form which also argues for rounding assimilation in Dakotan."
+  },
+  {
+   "id": 396,
+   "gloss": "say",
+   "proto_siouan_catawban": [
+    "*heʔ (?)"
+   ],
+   "proto_siouan": [
+    "*e-_he•(-re)"
+   ],
+   "catawba": [
+    "-eʔ [ks]"
+   ],
+   "editors_comment": "Conservative conjugation. Cf. ‘ think (1) ’, ‘ speak, talk ’. Most MVS languages contract the citation form to e• but reintroduce *e-he in the 1st and 2nd person forms. Our reconstructions in MVS are internal, based on the inflected forms. The y in the Dakotan third person is an epenthetic glide, breaking up the vowel sequence that was created by loss of the h. The basic root compounds freely with demonstratives, and part of the confusion we see in the Southeastern languages has been produced by this; in particular, the initial l in Ofo comes from this. Similarly, the Crow and Hidatsa forms in š show demonstrative šʔe ~ šeʔe. Though Ofo now prefixes the agreement markers, Biloxi and Tutelo both retain the kind of infixing we see elsewhere. This argues in favor of Proto-Biloxi-Ofo having gone through the same type of contraction process that we see in MVS. Mandan and Biloxi have evidence for final r, although its appearance in Mandan is irregular. The reconstructible demonstrative preverb was e-, but Chiwere, Hoocąk, and Quapaw suggest i-, a possible contamination from íe ‘speak’."
+  },
+  {
+   "id": 411,
+   "gloss": "round (2)",
+   "proto_siouan": [
+    "*wró•"
+   ],
+   "catawba": [
+    "wαrup-"
+   ],
+   "editors_comment": "Cf. similar Muskogean terms: Choctaw bolokta ‘round’ (CB); Alabama bolotka ~ bonotka ‘round’ (KJL); Mikasuki woʻloʻkii ‘round’ (JDW) wolooki ‘round’ (RG). All of these terms in Siouan and Muskogean involve sound symbolism to a considerable degree. We take the ones with clear reflexes of *wro to be cognate but suspect all the others because of the near-universal tendency for ‘round’ to include labials, rounded vowels and liquids the world over. If Proto-Siouan *w- is a reflex of ‘ absolutive ’, the reconstruction would be *wa-ró•. Cf. Catawba. Hidatsa might fit, if from earlier *porohawi, with metathesis of r and h."
+  },
+  {
+   "id": 421,
+   "gloss": "rock (1)",
+   "proto_siouan_catawban": [
+    "*į́•-"
+   ],
+   "proto_siouan": [
+    "*(wa-)ʔį́•(-re)"
+   ],
+   "catawba": [
+    "į•ti [ks]"
+   ],
+   "editors_comment": "Cf. ‘ blood ’ in Catawba, where t also seems to match Proto-Siouan *r. In Mandan synchronically, prefixes before long vowels regularly trigger inserted ʔ as here: V1-V2•> V2ʔ. Saponi wicco ‘rock’ (Byrd) is probably not Siouan. Crow, Hidatsa, and Mandan may have *wa-ʔį•; the MVS languages seem to favor (different) suffixes. Chiwere -o or -ro remains unexplained, but may be related irregularly to Lakota -ya. Apart from basic *ʔį́•, the Proto-Siouan reconstruction is still a problem. Independent *-(r)E seems more widespread here than normal. It’s usually found only in Mandan and Biloxi. In verbal inflection, at least, Proto-Siouan sequences of *wa-ʔV- surface as *m-V-."
+  },
+  {
+   "id": 426,
+   "gloss": "road (1), path",
+   "proto_siouan_catawban": [
+    "*yą-"
+   ],
+   "proto_siouan": [
+    "*yą́•ku"
+   ],
+   "catawba": [
+    "yąʔ [ks]"
+   ],
+   "woccon": [
+    "yaub [lawson]"
+   ],
+   "editors_comment": "Cf. ‘ road (2) ’. DH has generalized the common nominal suffix -ke. Chiwere ną́•wų apparently contains a different suffix (or perhaps it is a second root), with only the first half cognate with Hoocąk. JGT92-216 contains several competing Chiwere forms which he transcribes náwun, na^ún, ná^un, náun, náwo, where ^ is ordinarily used for both ‘ and ‘. In this instance it probably represents a glottal stop. The w of the form is probably a replacement glide."
+  },
+  {
+   "id": 428,
+   "gloss": "ripe, cooked",
+   "proto_siouan": [
+    "*aRú•tE"
+   ],
+   "editors_comment": "If the Crow / Hidatsa forms are cognate, they suggest that the *R of this term is one of the epenthetic glides. On Hidatsa ó•ti ( Crow óoši compare Hidatsa aru > o•/__r; aku > o•/__k). If the Proto-Crow-Hidatsa form were *atuti (cf. Biloxi ) and if the aru/aku rules were more general, then Proto-Crow-Hidatsa **atuti > *o•ti. Proto-Biloxi-Ofo is difficult because the two attested forms suggest different sources. Proto-Biloxi-Ofo *atuti should give Biloxi atuti but Ofo athuti; Proto-Biloxi-Ofo *aruti should give Biloxi aduti but Ofo atuti. The evidence that Ofo was t and not th is strong, whereas there are several examples where Biloxi forms are recorded with both t and d. We therefore conclude that Biloxi may be a transcription error, and posit *r. Proto-Biloxi-Ofo *r for Proto-Siouan *R is regular. If BO actually is *r, however, the Proto-Crow-Hidatsa comment no longer applies and Crow and Hidatsa are not cognate."
+  },
+  {
+   "id": 439,
+   "gloss": "red (2)",
+   "proto_siouan": [
+    "*ašú•te"
+   ],
+   "editors_comment": "Dakotan shows a total merger of ‘red’ and ‘ripe’ through contamination. Thus Lakota lúta ‘red’ and Dakota dúta ‘red, scarlet’ (R-109) have the meaning of comparable forms in this entry, but the phonemic shape of entries in the ‘ ripe, cooked ’ entry. The Biloxi forms čtí and (a)čú•t are both frequently attested, and may reflect a canonical rule in that language. The DH forms should have initial š rather than ž, so there are interesting initial irregularities in two of the three MVS subgroups."
+  },
+  {
+   "id": 446,
+   "gloss": "rattle (2a)",
+   "proto_siouan": [
+    "*surą́he"
+   ],
+   "catawba": [
+    "sę́səreʔha [sp[88b]]",
+    "səréʔsəreʔhowe [sp[92]]"
+   ]
+  },
+  {
+   "id": 452,
+   "gloss": "raccoon",
+   "proto_siouan": [
+    "*wi-he(-ka)"
+   ],
+   "editors_comment": "Ofo apparently has lost the h and an epenthetic y appears in its place, cf. ‘ berry, grape ’ for a parallel case. MVS -ka is presumably suffixal, i.e. *wįh-ká, but nasalization and the treatment of á• are still unexplained. In this regard however, cf. ‘ raw ’. Hoocąk presumably has reformulated a term similar to that in Chiwere, cf. ‘ rabbit ’. A non-cognate Biloxi form may have spread areally. Compare Biloxi atukạ́ ~ atŭkí *watuka/i with Creek wó•tka ‘ raccoon ’ (other Muskogean is distinct). Tutelo mika could be the inherited form plus ka, as found elsewhere, or could be a borrowing."
+  },
+  {
+   "id": 456,
+   "gloss": "quantifier (2)",
+   "proto_siouan_catawban": [
+    "*wi"
+   ],
+   "proto_siouan": [
+    "*wi"
+   ],
+   "catawba": [
+    "-wi {in} čuwi [ks[152]]",
+    "-wi- {in} cuwəre [ks[152]]",
+    "-wí• {in} tcuwí• [ks[152]]"
+   ],
+   "editors_comment": "All DH examples occur in nasalizing contexts but appear to be cognate."
+  },
+  {
+   "id": 463,
+   "gloss": "push instrumental",
+   "proto_siouan": [
+    "*pa-"
+   ],
+   "catawba": [
+    "wawe [ks[190]]"
+   ],
+   "editors_comment": "An inner instrumental prefix. The morphophonological behavior of these instrumental prefixes suggests that they were, in fact, separate verb roots at least in pre- Proto-Siouan and perhaps also in Proto-Siouan. This is corroborated by the independent status of several of them in Catawba. Their phonological development is still not entirely understood. They fail to undergo the generalized Siouan aspiration rule in instances where it should surely apply. At the same time, the fused pronoun allomorphs found with the instrumental prefixes are the same as those found in the most conservative verb morphology. Chiwere / Hoocąk show reflexes of what would normally be postaccentual p in those languages."
+  },
+  {
+   "id": 477,
+   "gloss": "potato, ground nut",
+   "proto_siouan_catawban": [
+    "wVto-"
+   ],
+   "proto_siouan": [
+    "*waRó•, *wiRó•"
+   ],
+   "catawba": [
+    "witəki• [ks[181]]",
+    "witəiʔ [voorhis[102]]"
+   ],
+   "editors_comment": "Cf. ‘ turnip, Psoralea (2) ’ to justify reconstruction of Proto-Siouan vowel length."
+  },
+  {
+   "id": 505,
+   "gloss": "paddle, swim",
+   "proto_siouan_catawban": [
+    "*wąhi ~ *wąyi"
+   ],
+   "proto_siouan": [
+    "*i-wą́he"
+   ],
+   "catawba": [
+    "yəmayi [voorhis[113]]"
+   ],
+   "editors_comment": "The Chiwere term baǰe ‘ boat ’ provides the clues for proper segmentation of the other cognates. The Omaha-Ponca term contains locative o- and refers to paddling ‘in’, i.e., inside, nį́ ‘the water’. This set shows incomplete nasalization of *w to m in MVS and should probably be considered a recent derivation for that reason. It is possible that the nasalization may originate with water, q.v., but note that Dakotan forms have nį́ rather than the expected mnį́ The Catawba yə- is probably ‘ water ’."
+  },
+  {
+   "id": 508,
+   "gloss": "outside",
+   "proto_siouan_catawban": [
+    "*tą•"
+   ],
+   "proto_siouan": [
+    "*htą•-"
+   ],
+   "catawba": [
+    "tą• [ks[173]]"
+   ]
+  },
+  {
+   "id": 509,
+   "gloss": "otter",
+   "woccon": [
+    "chaunoc [lawson]"
+   ],
+   "editors_comment": "Cf. Tunica húhki (MRH); Mohawk onu:kote ‘weasel’ Bonvillain; Tuscarora chaunoc ‘ otter ’ (Lawson). The -nu/ahk- root turns up for various kinds of (mostly) Mustelidae all over eastern NA, probably via diffusion. The Kanza/Kaw tt variant and the listed Osage form may represent a conflation of *ptą- with *-Ro•šrą́ke. Cf. the non-cognate Lakota ptą ‘ otter ’ (EB:664a). Cf. ‘ beaver ’."
+  },
+  {
+   "id": 519,
+   "gloss": "one (1)",
+   "proto_siouan_catawban": [
+    "*rų•-"
+   ],
+   "proto_siouan": [
+    "*rų•-sa"
+   ],
+   "catawba": [
+    "napę́, dəpę [ks[171];sp]"
+   ],
+   "woccon": [
+    "tonne [lawson]",
+    "soone noponne [lawson]"
+   ],
+   "editors_comment": "Hidatsa nuwáca probably includes the -ca ‘all of’ suffix. However, this analysis is not transparent to speakers. In both Crow and Hidatsa, one appears to be related to some: Crow hawá; Hidatsa nuwá. In connection with this, cf. the similarity of Catawba dαpę ‘one’, dopα ‘something’ (Voorhis). We seem to have evidence for an ancient association between the numeral and the indefinite. Perhaps Crow and Hidatsa (and perhaps Catawba ) are not really cognate here, but reflect an old process. Alternatively, Crow may have replaced the cognate portion of the root. Biloxi initial s - is presumably due to assimilation at a distance, but it is not regular. Cf. ‘ collective suffix ’."
+  },
+  {
+   "id": 532,
+   "gloss": "nose (3), nostril",
+   "catawba": [
+    "hipį́su•ʔ [fs]"
+   ],
+   "editors_comment": "This form shows a pervasive nasalization, and differences in fricative grade. Aspiration of the intial consonant is to be expected, but is missing in Ofo. If, as JOD’s transcription suggests, Quapaw conflates Proto-Siouan *ų and *ą, the above Quapaw form may fit here. All in all, however, this is a very insecure set due to differences in vowel quality and nasalization. This is also one of several places in which Catawba and either Ofo, Biloxi or both, ( Ofo and Catawba in this instance) coincide in ways that would seem to be beyond coincidence. We believe that contact and borrowing have played a role, although given the historical locations of the Biloxi, Ofo and Catawba, it is hard to see just how. Because the sound correspondences between Siouan and Catawban are so poorly understood, the Catawba entry is listed under two distinct ‘nose’ terms. Cf. also Yuchi tə̨pʔi ‘nose’ (LB)."
+  },
+  {
+   "id": 533,
+   "gloss": "nose (2), end, point, tip (2)",
+   "proto_siouan": [
+    "*hpa-sú•"
+   ],
+   "catawba": [
+    "hipįsu•ʔ [fs]",
+    "dəpęsuʔ [sw;ks[166]]"
+   ],
+   "editors_comment": "Cf. ‘ head, nose (1), front end ’. This shows an old compound of *ahpá ‘head, nose’ and *sú• ‘ kernel, seed ’. Mandan has altered the fricative grade. The Catawba form may go with ‘ nose (3), nostril ’, q.v. Note that, in this compounded form, ‘head’ does not show the initial vowel which it displays in the simplex. Interestingly there is also no trace of (inalienable) possessive morphology with this body part term."
+  },
+  {
+   "id": 550,
+   "gloss": "navel",
+   "proto_siouan_catawban": [
+    "*i-pa(t) (?)"
+   ],
+   "proto_siouan": [
+    "*i-ré•tpa"
+   ],
+   "catawba": [
+    "hipat [fs]"
+   ],
+   "editors_comment": "The options in reconstructing Proto-Siouan: *i + é•tpa > yé•tpa would leave Chiwere / Hoocąk, DH unexplained as they have reflexes of Proto-Siouan *r. The better solution *i + é•tpa > i + r + é•tpa (with *r epenthetic) accounts for all but the OVS forms (that have numerous other irregularities). Lakota typically shows čh < *y < *r following this prefix. Here *i- is 3sg. inalienable possessor; the rest is ‘ navel ’. The Biloxi / Ofo forms Biloxi †čįpǫ́, tciⁿpóⁿ ~ -yaⁿ (DS-265a), Ofo †čhį́•pu, tché̄mpu (DS-329b, Ssf) may be related, but it is still uncertain how. There are several other problems with this set. Apart from the initial resonant, Crow and Hidatsa should normally inherit a long, accented vowel. The Catawba form, assuming it is cognate, suggests that the word is morphologically complex with a boundary between *-re•t- and *-pa. Any Proto-Siouan-Catawba reconstruction is always extremely tentative. This entry also shows that in DH, Proto-Siouan *tp > *pt > *ht just as *tk > *kt > *ht. In Lakota *tp > kp. Cf. also ‘ tongue ’, ‘ kettle ’. Inherited Crow / Hidatsa e > i unless the magic of glottalization preserves it. The fact that we’ve got an (irregular) short e here could be explained by shortening."
+  },
+  {
+   "id": 552,
+   "gloss": "name",
+   "proto_siouan": [
+    "*yá•še"
+   ],
+   "catawba": [
+    "yadi [headley]"
+   ],
+   "editors_comment": "Evidence for possessive *i- here is weaker than in the case of kin terms and body parts. Semantically it is not uncommon for name to be inalienable. Morphologically, the prefix actually occurs here only in Omaha-Ponca, where it may have been restored. Phonologically, the accented long vowel of the initial syllable suggests that a vowel has been lost to the left. The Catawba form is invitingly similar, but we cannot yet account for the Proto-Siouan *š: Catawba d correspondence."
+  },
+  {
+   "id": 556,
+   "gloss": "mouth, instrumental",
+   "proto_siouan": [
+    "*ra-"
+   ],
+   "catawba": [
+    "rą",
+    "rą ~ nα̨",
+    "yaⁿ"
+   ],
+   "editors_comment": "An inner instrumental. A Proto-Siouan-Catawba form may ultimately be reconstructible."
+  },
+  {
+   "id": 565,
+   "gloss": "moon, sun, orb",
+   "proto_siouan": [
+    "*wí•rą"
+   ],
+   "woccon": [
+    "Wittapare [lawson]"
+   ],
+   "editors_comment": "Cf. ‘ sun ’, ‘ star (1) ’. Nasalization of the initial syllable vowel and preceding consonant in this set is due to nasalization in the second syllable that spread across the glide to the first. The second syllable may be a suffixed reflex of *rą(ke) ‘be sitting, dwell’. Chiwere may argue for initial *W which represents a conflation of a root-initial *w with a prefixed *wV, usually the syncopated reflex of absolutive *wa- or *wi-. So there may have been an initial syllable, at least in some subgroups, arguing for Proto-Siouan *wa-wí•rą The long vowel in Chiwere supports this also, as does the intriguing cluster recorded by Voegelin. MRS would then be expected to have a long vowel, but it does not. The Fontaine Saponi form may represent either †mi or †mai, the latter corresponding to the last two syllables of the attested Tutelo forms. In languages which have both mi and miǫ́pa the former may mean either ‘ sun ’ or ‘moon’, but the latter always means ‘moon’."
+  },
+  {
+   "id": 592,
+   "gloss": "man, person (1)",
+   "proto_siouan": [
+    "*wą́•ke"
+   ],
+   "catawba": [
+    "yę [sp]"
+   ],
+   "editors_comment": "Cf. 1st inclusive actor prefix, which is apparently derived from, or remodeled on the basis of, this noun. The Catawba term is doubtfully related, but if the Proto-Siouan form had the initial sequence wų rather than wą dissimilation would be in order and Catawba might be related. Additional segmentation is possible, as the initial syllable may be absolutive *wa-. In Crow bacheé the consonants and vowels match except for V length and accent."
+  },
+  {
+   "id": 594,
+   "gloss": "make marks > mark, scratch",
+   "proto_siouan": [
+    "*ká•xE"
+   ],
+   "catawba": [
+    "kače [ks;sp]"
+   ],
+   "editors_comment": "Since Proto-Siouan ‘ do, make ’ appears to have been *ʔų•, which became an opaque element in numerous compounds, we suspect that this term originally meant ‘make marks’ (cf. MRS and Chiwere) and has been broadened in several languages to mean ‘make’. The Crow, Hidatsa, and Mandan forms may actually belong with ‘ scrape > scratching noise, scraping noise, sweep ’ q.v. All these terms may be related by sound symbolism in any event."
+  },
+  {
+   "id": 601,
+   "gloss": "loon",
+   "catawba": [
+    "ituse [sp]"
+   ]
+  },
+  {
+   "id": 608,
+   "gloss": "long (1)",
+   "proto_siouan_catawban": [
+    "*srét"
+   ],
+   "proto_siouan": [
+    "*srétE"
+   ],
+   "catawba": [
+    "səret- [sp[87];sp[88a]]"
+   ],
+   "editors_comment": "Cf. ‘ slide (4) ’ for the Catawba root, also."
+  },
+  {
+   "id": 609,
+   "gloss": "locative, demonstrative",
+   "catawba": [
+    "-kát {in} hukát [ks[168]]",
+    "-ká {in} hαkáte [ks[168]]",
+    "ya•kəwɛʔ [ks[225]]",
+    "-ką´ {in} dé•kα´ [ks[225]]",
+    "-ką {in} mónαkα [ks[225]]",
+    "-ką {in} ókα [ks[125]]",
+    "-ka {in} tci•(ka) [ks[227]]"
+   ],
+   "editors_comment": "The Catawba entries appear to be quite flexible morphotactically and are listed with both the prefixed and suffixed Siouan forms which are best considered distinct morphemes."
+  },
+  {
+   "id": 611,
+   "gloss": "locative (8)",
+   "catawba": [
+    "-tkα´- {in} utkα´ni [ks[150]]",
+    "-tkα- {in} atkαni•réko [ks[150]]",
+    "-tkα´- {in} utkα´nerekó [ks[150]]",
+    "-tkα´- {in} utkα´nihere [ks[150]]",
+    "-tka- {in} arátkənrɛ [ks[150]]",
+    "-tkα {in} aráʻtkαnire [ks[150]]"
+   ],
+   "editors_comment": "Cf. ‘ far, towards, into ’."
+  },
+  {
+   "id": 613,
+   "gloss": "locative (6)",
+   "proto_siouan": [
+    "*-ta"
+   ],
+   "catawba": [
+    "tak [ks[48]]",
+    "-tá•- {in} detá•ca [ks[248]]"
+   ],
+   "editors_comment": "Other instances of -ta locative in Mandan appear on H-484. -ta locative may be derived from or at least contaminated by †ta ‘other side’. Cf. -ša locative"
+  },
+  {
+   "id": 616,
+   "gloss": "locative (3)",
+   "catawba": [
+    "tcębárina [ks[53]]"
+   ]
+  },
+  {
+   "id": 618,
+   "gloss": "locative (1)",
+   "catawba": [
+    "-ki {in} mon kí [ks[164]]",
+    "-ki {in} impi kí [ks[164]]"
+   ]
+  },
+  {
+   "id": 619,
+   "gloss": "liver",
+   "proto_siouan_catawban": [
+    "*pí•"
+   ],
+   "proto_siouan": [
+    "*ahpí•"
+   ],
+   "catawba": [
+    "hipí•yą [fs]"
+   ],
+   "editors_comment": "N.B. Biloxi and Catawba -yą. This and other cases in which the southeastern Siouan languages match Catawba in very precise ways may turn out to be the result of borrowing rather than inheritance. In this instance, however, Mandan -ʔ- in conjunction with the Biloxi and Catawba -y- may indicate that -ʔ- and -y- mark juncture. On the basis of the comment in Dorsey and Swanton we speculate that the final *ą may be a fossilized correlative marker of inalienable possession. The Omaha-Ponca and Tutelo forms are compounded with ‘ bison ’ and ‘ deer, ruminant ’ respectively."
+  },
+  {
+   "id": 622,
+   "gloss": "lip",
+   "proto_siouan": [
+    "*išti"
+   ],
+   "catawba": [
+    "hístak [ks]"
+   ]
+  },
+  {
+   "id": 626,
+   "gloss": "lie, be lying, positional",
+   "proto_siouan": [
+    "*wų́•kE"
+   ],
+   "catawba": [
+    "wąʔ [sp]",
+    "mųri [voorhis[67]]"
+   ],
+   "editors_comment": "Positionals *wų́kE ‘lie’ and *hą́kE ‘ stand ’ were partially merged in Chiwere-Winnebago through replacement of *w- by h-, although the full form appears to be preserved in the compound ‘frost’. The Proto-Siouan sequence *wų is an unacceptible cluster in most Siouan languages, and it always dissimilates in one of two ways. Either *w > r or *ų > ą. Dakotan, Chiwere and DH all preserve at least two differently dissimilated reflexes of ‘be standing’. Proto-Siouan *rą•kE ‘sit’ has conjugated forms in which ą > į, mįk-, nįk-, etc. in DH, Chiwere (?) and dialectally in Dakota (Assiniboine). It appears that Proto-Siouan *wųkE ‘lie’ may have undergone a parallel (perhaps analogical) development illustrated by Quapaw xą́-įke ‘frost’ and Stoney wį́ga (P Assiniboine ) ‘stay overnight’. Koontz suggests that the w in many, if not all wų stems is actually epenthetic. This might provide a principled reason for the lack of match in the modern correspondences. Biloxi, Ofo forms are exceptional in retaining initial labial resonants normally lost in those languages. This may be what led Wolff to reconstruct an initial *a-. As classifiers, these positionals are postposed to nominals and often become clitics, a fact that may better account for the retained labial resonants in the Southeast. Cf. also important note under ‘be sitting’."
+  },
+  {
+   "id": 635,
+   "gloss": "leaf (1)",
+   "proto_siouan": [
+    "*á•pe"
+   ],
+   "catawba": [
+    "ha [ks]",
+    "yáp’há [sp]"
+   ],
+   "editors_comment": "Ofo aspiration may result from contamination of ‘ leaf (1) ’ and ‘ leaf (2) ’. The Mandan form ‘leaves, tea’ is a compound::wrą ‘tree’ and apE ‘leaf’."
+  },
+  {
+   "id": 636,
+   "gloss": "lay",
+   "proto_siouan": [
+    "*ʔų́pE"
+   ],
+   "catawba": [
+    "pi• [ks]"
+   ],
+   "editors_comment": "Cf. ‘ jump over ’ for similar consonant set, also ‘ fly (1) ’. Cf. also ‘lay down, lay on’. Hidatsa ákipi ‘harnessed; a team horse’ is from synchronic aki- ‘across’ + pE ‘lying’. Proto-Hoocąk-Chiwere *-t- *-r- in first and second person forms, extended to third. In Biloxi h often is found as a reflex of Proto-Siouan autonomous *ʔ. The Biloxi first vowel is probably due to assimilation, as is (historically) the first i in the Hidatsa forms. Cf. ‘ copulate (1) ’ The DH stem (k)-ǫ́he ‘ lay ’ may be related to this set."
+  },
+  {
+   "id": 637,
+   "gloss": "laugh",
+   "proto_siouan": [
+    "*-xahe ~ *-xehe"
+   ],
+   "catawba": [
+    "haha [ks]",
+    "kaha"
+   ],
+   "editors_comment": "Doublets in Ofo / Biloxi suggest Proto-Siouan *-xahe ‘to laugh’ and *í- ~ į- plus *k plus *-xahe ‘to laugh at’, where the root is made transitive by the prefixes. MRS shows only *k-xahe, Dakota and DH *i-xahe, Mandan and Chiwere / Hoocąk the full derivation. Biloxi / Ofo had both derived and simplex forms; Tutelo has only the full derivation. The variation in vowels in OVS is not accounted for. Hidatsa kh is from earlier *kVh or *kVx."
+  },
+  {
+   "id": 638,
+   "gloss": "lake, water",
+   "proto_siouan": [
+    "*waRé• ~ *ye•"
+   ],
+   "catawba": [
+    "yą, yąhiye• [ks]"
+   ],
+   "woccon": [
+    "yup•se [lawson]"
+   ],
+   "editors_comment": "Cf. ‘ water ’."
+  },
+  {
+   "id": 647,
+   "gloss": "knife",
+   "proto_siouan": [
+    "*sąhi (?)"
+   ],
+   "catawba": [
+    "sępaʔ [swadesh;ks]",
+    "sįpé [sp]"
+   ],
+   "editors_comment": "Cf. ‘ blade, edged tool ’, ‘ axe ’, ‘ chert, flint ’, ‘ sharp (1) ’, ‘ sharp (2) ’."
+  },
+  {
+   "id": 651,
+   "gloss": "kettle",
+   "proto_siouan": [
+    "*yeSE"
+   ],
+   "catawba": [
+    "yəskuʔ [ks]"
+   ],
+   "editors_comment": "Chiwere / Hoocąk and DH forms in *R are phonologically irregular and perhaps due to the falling together of ‘ kettle ’ and ‘ shine (1) ’, q.v. Biloxi są ‘white’."
+  },
+  {
+   "id": 662,
+   "gloss": "interrogative, indefinite > something, what",
+   "proto_siouan": [
+    "*ta•"
+   ],
+   "catawba": [
+    "ta- {in} tame [ks[248]]",
+    "tá- {in} táyo [ks[248]]",
+    "tá- {in} tárenɛ [ks[248]]",
+    "ta- [ks[53]]",
+    "ta- {in} taíyə [ks[208]]",
+    "tα- {in} tαpα [ks[133]]",
+    "tą",
+    "tα̨"
+   ],
+   "editors_comment": "*ta• appears uncompounded in Hidatsa, Mandan, and Chiwere, in all of which it also appears with a variety of suffixes. That derivation from *ta• was early is evident from cognate derivations in Catawba, Hidatsa and others. Chiwere variation is transcriptional only."
+  },
+  {
+   "id": 663,
+   "gloss": "interrogative (4)",
+   "proto_siouan": [
+    "*we•"
+   ],
+   "catawba": [
+    "-wę {in} təwε̨´ hinɛ [ks[249]]",
+    "-wę {in} tuwε̨ kəneyənə [ks[249]]",
+    "-wé {in} duwé [ks[247]]"
+   ],
+   "editors_comment": "Nasalization in Catawba unaccounted for. See †tu, †ta, and †Ro for the Catawba stems. Cf. ‘ who ’"
+  },
+  {
+   "id": 665,
+   "gloss": "interrogative (2)",
+   "catawba": [
+    "təwε̨´ hinɛ [ks[249]]",
+    "tu- {in} tuwε̨ kəneyənə [ks[249]]"
+   ]
+  },
+  {
+   "id": 668,
+   "gloss": "indefinite/interrogative (2)",
+   "proto_siouan": [
+    "*-pa"
+   ],
+   "catawba": [
+    "hį•pa [ks[207]]",
+    "-pə {in} tα´pə [ks[208]]",
+    "-pa [ks[208]]",
+    "-pa {in} dopa [ks[171]]",
+    "-pa [ks[171]]",
+    "-pa {in} núpa [ks[171]]",
+    "-pá [ks[207]]",
+    "-pá {in} nĕpá [ks[227]]",
+    "-pá",
+    "-pá {in} dĕpá",
+    "-pa",
+    "-pa {in} yépa",
+    "-ba {in} čęba"
+   ],
+   "editors_comment": "The variety of first syllables in Catawba constructions with indefinite sense suggests that -pa is indeed a suffix. This hypothesis is supported by the observation that “some” formations from *Ro show both suffixial -pa and suffixial -wa. See †ta• and †Ro."
+  },
+  {
+   "id": 671,
+   "gloss": "ice",
+   "proto_siouan": [
+    "*(wa)rų•xe"
+   ],
+   "catawba": [
+    "mǫhe• [ks;sw]",
+    "mǫ́hi• [ks;ss]"
+   ],
+   "editors_comment": "Dakota is possibly cognate, although the initial consonant and the first vowel are irregular. Pre- Dakota secondary clusters *wy´-, *wr´-, and *wR´- may all become čh´-. This may be the regular set for *R preceding a nasal vowel. The Quapaw form recorded by JOD is a denasalized version of the expected *nǫ́ɣe. Catawba suggests a possible dissimilation here, cf. ‘ sitting, be; sitting positional ’. Tutelo nâñqlub ‘icy’ (Hw.) and nōɣ ‘ hail ’ (H) may contain the root for ‘ ice ’, and if so suggest that the form is bimorphemic."
+  },
+  {
+   "id": 674,
+   "gloss": "hunt, seek",
+   "proto_siouan": [
+    "*-_Ré•"
+   ],
+   "catawba": [
+    "na•ni [ks]",
+    "ka•niʔ [fs]"
+   ],
+   "editors_comment": "Cf. ‘ find by seeking ’. The Ofo forms may belong to that set rather than this, since the *r/*R distinction is neutralized after *k. Biloxi and Tutelo n before an oral vowel suggest an earlier cluster. If Crow and Hidatsa are cognate forms, the length difference is unexplained, although forms with R frequently have a Mandan ʔ ( *ʔr is a possible source of *R ) that could have yielded length."
+  },
+  {
+   "id": 676,
+   "gloss": "howl",
+   "proto_siouan": [
+    "*wohé"
+   ],
+   "catawba": [
+    "wǫ’wǫ́’stere [ks;ss]",
+    "wu’wúhĕre [ks;g[531]]",
+    "wotáre [ks;ss]"
+   ],
+   "editors_comment": "Essentially imitative. On the Hidatsa form, contrast ‘ fish ’ and compare ‘ swell (2) ’ as regards length in Hidatsa. Evidently, *o•he > <a class=\"Language\" href=\"https://csd.clld.org/languages/hi\" title=\"Hidatsa\">Hidatsa</a> u•a. Cf. ‘ voice (1) ’ for possibly related forms."
+  },
+  {
+   "id": 695,
+   "gloss": "hit, pound",
+   "proto_siouan": [
+    "*aphá"
+   ],
+   "catawba": [
+    "kuspáʔ [sp]"
+   ],
+   "editors_comment": "It is difficult to separate completely the reflexes of Proto-Siouan *-phe ‘ grind ’ and *-pha ‘ hit ’, as they differ only by the vowel, which normally alternates between e and a in any event. The two verbs may indeed be doublets. Division of the forms differs depending on how much weight one assigns to phonology and how much to semantics. There remains some mixture."
+  },
+  {
+   "id": 710,
+   "gloss": "heat/cold, instrumental",
+   "proto_siouan": [
+    "aRá•-"
+   ],
+   "catawba": [
+    "dé [ks;g]",
+    "wi•rą́ [ks]",
+    "tαp [ks]"
+   ],
+   "editors_comment": "There seems to have been a good deal of morphological restructuring here. In DH, at least, this instrumental has fused with several verbs to form new stems that may themselves take other instrumental prefixes from the inner or outer sets, e.g., Kanza/Kaw gadá•sage ‘dry in the wind’ ( sagé ‘hardened, stiffened’); nądá•ską ‘thaw by walking on, as a path’; nądá•kkaǰe ‘heat up from running, as tires or a person’. Unlike the other instrumental prefixes, which transitivize, the ‘heat/cold’ prefix forms statives which can only be transitivized and inflected for person through causative derivations. Note different Catawba etymologies may help explain *R in MVS. *t ~ r in stem conflation."
+  },
+  {
+   "id": 714,
+   "gloss": "head, nose (1), front end",
+   "proto_siouan_catawban": [
+    "*pa"
+   ],
+   "proto_siouan": [
+    "*ahpá"
+   ],
+   "catawba": [
+    "dapęsuʔ [sw;ks]",
+    "pįsu•ʔ [fs;ks]"
+   ],
+   "woccon": [
+    "Poppe [lawson]"
+   ],
+   "editors_comment": "Cf. ‘ nose (2), end, point, tip (2) ’. Regarding the Biloxi forms collected by Haas"
+  },
+  {
+   "id": 733,
+   "gloss": "hand, instrumental",
+   "proto_siouan_catawban": [
+    "*ru"
+   ],
+   "proto_siouan": [
+    "*ru-"
+   ],
+   "catawba": [
+    "du- [fs;ks]"
+   ],
+   "editors_comment": "An inner instrumental, i.e., older. This is confirmed by the Catawba conjugation."
+  },
+  {
+   "id": 734,
+   "gloss": "hand > claws, nails",
+   "proto_siouan": [
+    "*i-šá•ke"
+   ],
+   "catawba": [
+    "iksa [ks]"
+   ],
+   "editors_comment": "In MVS this term is restricted to ‘claws, nails’, while in MRS it means ‘hand’. In OVS the situation is more obscure: in Biloxi / Ofo the term means ‘hand’, while the Tutelo form is a compound meaning ‘nails’. Cf. ‘ hand (2) ’."
+  },
+  {
+   "id": 740,
+   "gloss": "hail",
+   "proto_siouan": [
+    "*-Wá•su"
+   ],
+   "catawba": [
+    "wasa- [asg;ks]"
+   ],
+   "editors_comment": "If the term is a compound made up of ‘ snow (1) ’ and ‘ kernel, seed ’, then the initial *W is explained. It stems from the earlier sequence, secondary *ww, that we find in ‘ snow (1) ’. The long syllable here is the originally accented one and the Chiwere and Lakota forms have moved accent to conform with their predominant pattern, i.e., we have reconstructed the exceptional rather than the productive pattern from among the cognates on the assumption that the term does incorporate ‘ snow (1) ’."
+  },
+  {
+   "id": 750,
+   "gloss": "grind, pound",
+   "proto_siouan": [
+    "*pVhé•"
+   ],
+   "catawba": [
+    "paʔáwe"
+   ],
+   "editors_comment": "The Hidatsa form seems to entail ‘motion up and down’; hence derived forms meaning ‘digging stick’, ‘pump’, and ‘tattoo’ as well as the obvious ‘cornball’. Hidatsa aspiration is secondary, from earlier *pVhe. Cf. ‘ hit, pound ’ for possible doublets that developed from the a ablaut form of this verb. Tutelo length suggests that the second syllable was not the common verb suffix *-he; lack of aspiration in Tutelo is also indicative of our Proto-Southeastern form. Biloxi has assimilated the vowels; Ofo has irregularly syncopated the unstressed short vowel. Some languages have reinterpreted the final vowel as ablauting."
+  },
+  {
+   "id": 754,
+   "gloss": "gray (2)",
+   "proto_siouan": [
+    "*šó•tE < **ašó•tE"
+   ],
+   "woccon": [
+    "tooshe [lawson]"
+   ],
+   "editors_comment": "Part of a consonant ablaut set; cf. ‘ hazy, bluish, cloudy ’, ‘ gray (2) ’. Accent suggests a missing Proto-Siouan initial syllable. Judging from ‘ hazy, bluish, cloudy ’, q.v., only OVS preserves the expected initial syllable in this ablaut set. We have reconstructed all three related fricative symbolism grades together, taking into account the features of all."
+  },
+  {
+   "id": 763,
+   "gloss": "grandmother",
+   "proto_siouan": [
+    "*i-hkų́•"
+   ],
+   "editors_comment": "The increment *-nį is common in both the Southeast and in Chiwere / Hoocąk. It is unidentified unless it is the nasalized allomorph of *-re; it recurs in the same languages in ‘ mother (1) (referential) ’, q.v. Lack of expected aspiration in the SE is a more serious problem. All transcribers clearly marked the k as lenis or wrote it as g. Proto-Southeastern *k and Proto-Mississipi-Valley *hk simply do not match, so, although we are convinced that these terms are all related, their phonological development is irregular."
+  },
+  {
+   "id": 769,
+   "gloss": "good (4), heal",
+   "proto_siouan": [
+    "*ki-sí"
+   ],
+   "catawba": [
+    "ó•tsiə"
+   ],
+   "editors_comment": "Spirant grade suggests that Hidatsa is a borrowing from Mandan."
+  },
+  {
+   "id": 772,
+   "gloss": "good (1)",
+   "proto_siouan_catawban": [
+    "*pí•"
+   ],
+   "proto_siouan": [
+    "*ihpí•"
+   ],
+   "catawba": [
+    "pî•rɛ´, píhəre [swadesh;ks]"
+   ],
+   "editors_comment": "Cf. ‘ full ’. Missouria ( Missouria ) is from Lewis and Clark’s Journals. waphíʔų is a characteristic Ioway-Otoe proper name, so the transference or sharing with Missouria seems likely."
+  },
+  {
+   "id": 775,
+   "gloss": "go",
+   "proto_siouan": [
+    "*re•(he)"
+   ],
+   "catawba": [
+    "da•ʔ- [fs]",
+    "ra [ks]"
+   ],
+   "editors_comment": "Mandan preserves the final *-E of the root only in some (not all) ablauted forms, like the one given, where the root appears as ra•ha-. The root appears as re•h- in non-ablauted forms. It seems likely that this root was one of the first in Proto-Siouan where the ablaut spread from an unaccented final E to an accented root vowel; i.e., the sequence of changes may have been **re•he > *re•he. Catawba has a variety of motion verbs: da•ʔ- behaves like a Siouan instrumental prefix."
+  },
+  {
+   "id": 778,
+   "gloss": "give",
+   "proto_siouan_catawban": [
+    "*kʔú- ~ *kʔų́-"
+   ],
+   "proto_siouan": [
+    "*kʔu(-re)"
+   ],
+   "catawba": [
+    "kų́həre [ks]"
+   ],
+   "editors_comment": "As in several other cases, Ofo shows a preposed ạ in conjunction with an aspirate in cases where other languages have a following Cʔ. Reconstruction of the set Biloxi k: Ofo əkh: Tutelo (n)g as *kʔ is, admittedly, taking advantage of knowledge gained only from other subgroups, but this correspondence set is distinct from both the plain and aspirated sets, and would otherwise require the use of some arbitrarily chosen velar symbol for the reconstruction. Here Tutelo also has a peculiar reflex with initial nasalization of some sort. In Dorsey’s Biloxi work an apparently syllabic n- always varied with ą. This may be the case in Tutelo also. However we do not think the Tutelo nasality is related to the intrusive nasality in Chiwere and Hoocąk, which occurs in numerous other forms. We cannot consider the nasality explained though, since there seems to be variable nasalization of this root in Catawba. This is a transitive verb with only two arguments across Siouan, with the recipient marked as direct object."
+  },
+  {
+   "id": 782,
+   "gloss": "general deictic (2)",
+   "proto_siouan": [
+    "*o•"
+   ],
+   "catawba": [
+    "ó- [ks[125]]",
+    "ó- {in} ómä [ks[125]]",
+    "ó- [ks[125]]",
+    "ó- {in} ówa [ks[125]]",
+    "ó- [ks[125]]",
+    "ó- {in} ó-a [ks[125]]",
+    "ú- [ks[125]]",
+    "ú- {in} úwa",
+    "o-",
+    "o- {in} otα´’",
+    "a-",
+    "a- {in} atα´’",
+    "ó-",
+    "ó- {in} ókα"
+   ]
+  },
+  {
+   "id": 783,
+   "gloss": "general deictic (1)",
+   "proto_siouan": [
+    "*i-"
+   ],
+   "catawba": [
+    "i- [ks[206]]",
+    "i- {in} inərɛ"
+   ],
+   "editors_comment": "There is good evidence for a 3rd person prefix with the form *i- in Siouan relic morphology. That form may be related to this more general element. The Hidatsa ia- forms perhaps reflect earlier *-iha."
+  },
+  {
+   "id": 784,
+   "gloss": "gather (3)",
+   "proto_siouan": [
+    "*ru•wE"
+   ],
+   "catawba": [
+    "átkowa [ks]",
+    "atkú’hruwe [ks]"
+   ]
+  },
+  {
+   "id": 791,
+   "gloss": "frozen",
+   "proto_siouan": [
+    "*atá•he"
+   ],
+   "catawba": [
+    "tap [ks]"
+   ],
+   "editors_comment": "Initial Mandan k- is unexplained. Dakotan *tá, one of a very few roots with initial *t. OVS argues for final *h, the latter trait shared with Mandan. Since ordinary aspiration was not consistently distinguished by Gatschet and Dorsey in Biloxi, the heavy aspiration recorded in this form probably represents a cluster. Ofo aspiration may simply represent a recent application of the demonstrably active Ofo aspiration rule. If our reconstruction of the Ofo initial vowel to Proto-Siouan is correct, there is no explanation for the failure of -t- to aspirate in the MVS languages. Accent and length in Ofo may signal the presence of a locative prefix rather than the reflex of a Proto-Siouan initial vowel however. Or perhaps there has been contamination from the ‘ heat/cold, instrumental ’ prefix."
+  },
+  {
+   "id": 792,
+   "gloss": "frost (2)",
+   "proto_siouan": [
+    "*waxé•(re)"
+   ],
+   "catawba": [
+    "mǫhe• [ks]"
+   ],
+   "editors_comment": "The MVS forms are a compound: *xé• ‘frost’ + *wųke ‘lie’, q.v. Cf. also ‘ ask ’ for a similar treatment of the proto sequence *wų-, cf. also ‘ 1st inclusive actor prefix ’. The DH forms represent fossilized forms of PS *wųke ‘be lying’; verbal reflexes of *wųke are otherwise lacking throughout DH. In order to reconstruct a Proto-Dhegiha form with confidence the labial resonants should match. Koontz suggests that the w in many, if not all, of these wų stems is actually epenthetic. Presumably it would have appeared after Proto-Siouan *w > m preceding nasal vowels in many languages. This might provide a principled reason for the lack of match in the modern correspondences. Cf. also ‘ rain (2) ’, ‘ drip (1) ’."
+  },
+  {
+   "id": 802,
+   "gloss": "fox",
+   "proto_siouan_catawban": [
+    "*tVx-"
+   ],
+   "proto_siouan": [
+    "*ahtóx-ka"
+   ],
+   "proto_catawban": [
+    "*tą•se ~ *tą•xe"
+   ],
+   "catawba": [
+    "tą•se [ks]"
+   ],
+   "woccon": [
+    "Tauh-he [lawson]"
+   ],
+   "editors_comment": "Cf. ‘ antelope, goat ’, ‘ badger ’. Mandan ó•xaʔ ‘ fox ’ is probably not cognate. The MRS forms are problematic if cognate: the first syllable is unexplained, and the *x is not regular. Proto-Siouan *xk normally yields kh in DH. Proto-Siouan *xk remains in Crow, becoming hk only in Hidatsa. The DH forms cited here are from Dorsey’s slip files, in which he commonly failed to distinguish aspirates from geminates. Omaha-Ponca -i - matches Chiwere -ú- here. Neither form with ú is accounted for. Comparison of Catawba and Woccon suggests Proto-Catawba *tą́s ~ *tą́x ‘ dog ’. Perhaps the Proto-Siouan form is *wa- + *tóx + *-ka ‘attributive’?"
+  },
+  {
+   "id": 807,
+   "gloss": "forehead (1)",
+   "proto_siouan": [
+    "*i-hté"
+   ],
+   "catawba": [
+    "ta•p [fs]"
+   ],
+   "editors_comment": "Cf. ‘ face ’. These roots are distinct in Dakota, but may have merged in other languages."
+  },
+  {
+   "id": 809,
+   "gloss": "force, instrumental",
+   "proto_siouan": [
+    "*raka-"
+   ],
+   "catawba": [
+    "kąʔ ~ Ka- [sw;ks;ss]"
+   ],
+   "editors_comment": "In DH, the *k of *ka- is normally lost in 1Act and 2Act. E.g., in Kanza/Kaw, galü ‘shave’ is conjugated áalü, yáalü, galǘ-. The full form of ga- is preserved in the 1st and 2nd persons if a locative prefix is also present. Loss of -g- in prefixes may have something to do with stress placement, (e.g., 1Act á-a-ga-lü; 2Act á-ya-ga-lü, 3Act ágalü ‘shave off hair from the head’). In Dakotan, Mandan, and DH, relic traces of Proto-Siouan *ra- are preserved in irregular dative-possessive constructions, as noted above. In Mandan, at least, this r cannot be epenthetic. Mandan ki+X = kara-. *ra- may have been a morphemically distinct instrumental that could be compounded with *ka. Forms like Tutelo o-la-cpewa ‘cut’ suggest this, particularly when placed beside forms like lákatkúca ‘cut with axe’. Chiwere, Hoocąk have simply replaced *ka- with ki- everywhere for reasons unknown."
+  },
+  {
+   "id": 810,
+   "gloss": "foot, instrumental",
+   "proto_siouan_catawban": [
+    "*ra•-"
+   ],
+   "proto_siouan": [
+    "*rą•-"
+   ],
+   "catawba": [
+    "da•- [fs]"
+   ],
+   "editors_comment": "The prefix is an inner instrumental in every language but Dakotan. Perhaps Dakota is conservative and all the others have given in to the strong analogical pressure to regularize pronoun and instrumental prefix order. More likely the majority of languages preserve the original position and the instrumental has been reanalysed in Dakotan, perhaps because Dakota has a number of outer instrumentals which might form a model for the reanalysis. Catawba indicates that the instrumental is quite old and was inner in that language, the pronominal prefixes fusing with the initial consonant. We cannot account for the initial vowel and the ʔ in Hidatsa, though the latter might be related to the Ofo l where n is expected ( l frequently indicating r in association with a laryngeal articulation). Except for Ofo (a single example) and Mandan, which may be influenced by Hidatsa, nasalization is general in Siouan but lacking in Catawba. Length is attested only in some subgroups."
+  },
+  {
+   "id": 823,
+   "gloss": "flower (1)",
+   "proto_siouan": [
+    "*xyéhe"
+   ],
+   "catawba": [
+    "serak [ks]",
+    "sərak [sp[88]]"
+   ],
+   "editors_comment": "Cf. ‘ flower (2) ’. Mandan shows a different fricative symbolism grade. Biloxi xy before a front vowel is the normal reflex of *x; here, however, the intervening vowel suggests an original cluster. Ofo k should not correspond with Biloxi x. Ofo suggests possible Proto-Siouan length."
+  },
+  {
+   "id": 827,
+   "gloss": "flesh",
+   "proto_siouan_catawban": [
+    "*yó•"
+   ],
+   "proto_siouan": [
+    "*i-yó•"
+   ],
+   "catawba": [
+    "yú•; wí•dyo [ks;sp[6]]"
+   ],
+   "editors_comment": "Cf. Yuchi šo (LB). This is one of a number of roots in which Proto-Siouan-Catawba *y appears to match š in Yuchi. Cf. ‘ beaver ’, ‘ sacred (2a), snake ’, ‘ fish ’, ‘ water ’ also have Yuchi look-alikes with this apparent match."
+  },
+  {
+   "id": 834,
+   "gloss": "fish",
+   "proto_siouan": [
+    "*wi-hó•"
+   ],
+   "editors_comment": "The sole evidence for the Proto-Siouan initial vowel is from Tutelo, which suggests i. Cf. ‘ bison ’, ‘ dog ’ and other animates. Mandan initial p is a reflex of Proto-Siouan initial *w after initial syllable vowel syncope and a presumed intermediate stage with p-h. Proto-Crow-Hidatsa may be cognate, though just how is not clear. The postulated developments represent the reverse of rightward vowel exchange. Other speculations are, of course, possible."
+  },
+  {
+   "id": 837,
+   "gloss": "fire",
+   "proto_siouan": [
+    "*(wa-)hpé•te [rr]"
+   ],
+   "catawba": [
+    "į́•pi•ʔ [sp[9]]"
+   ],
+   "editors_comment": "The Vʔ sequences found in Omaha-Ponca and Biloxi represent the reflex of the long falling pitch characteristic of long accented vowels in many Siouan languages. Extreme pitch drop results in creaky voice or phonetic ʔ at the end of the syllable. In DH such a sequence always betrays a long vowel, and the same was probably true in Biloxi. This term has numerous look-alikes in Uto-Aztecan. Syllable restructuring, if that is what it is, in Mandan is unexplained."
+  },
+  {
+   "id": 838,
+   "gloss": "find by seeking",
+   "proto_siouan": [
+    "*ire"
+   ],
+   "catawba": [
+    "na•ni [ks]",
+    "ka•niʔ [fs]"
+   ],
+   "editors_comment": "The Ofo and Chiwere forms may belong to ‘ hunt, seek ’, q.v., rather than this, since the *r/*R distinction is neutralized after *k. The Chiwere form here may be a compound: *ire + okRe. MRS, Ofo, and Mandan show dative-reflexive prefixes. Tutelo n must be a reflex of an earlier cluster also."
+  },
+  {
+   "id": 840,
+   "gloss": "fight",
+   "proto_siouan": [
+    "*-hki•-"
+   ],
+   "catawba": [
+    "wi•tkərų́"
+   ],
+   "editors_comment": "This root suffers greatly from homophony with the reciprocal, with which it is often combined. The variety of final syllables suggests frequent renewal. Cf. ‘ soldier ’ for additional possibilities. The Ofo may be from *kih-te and thus parallel to the DH forms."
+  },
+  {
+   "id": 843,
+   "gloss": "female, woman",
+   "proto_siouan": [
+    "*wi-he {or} *wįhe"
+   ],
+   "catawba": [
+    "ya• [fs;ks]",
+    "įya• [sw;ks[253]]",
+    "į́•ya [ss;ks[253]]"
+   ],
+   "editors_comment": "Cf. 1st, 2nd daughter. There seem to be two patterns here, a primary, exemplified in Crow, Hidatsa, Mandan and Tutelo, and a secondary, represented in the other, geographically more central, languages. The older form, with the more diverse distribution and doublets in Tutelo, would appear to have been *wihe or possibly *wįhe ( Catawba, if cognate, suggests the latter). The secondary form adds -ą, meaning unknown, as a postclitic. It became fused to whatever stage of development had occurred in the subgroups. The root extension -h(e) is typically lost in MVS languages, and in these cases the resultant form is from *wi-ą. Chiwere, Hoocąk, Dakota, Ofo glides are probably epenthetic. The numerous entries in Riggs, (kin) terms for females that begin with non-nasalized wi-, along with the nasality variation throughout MVS suggest that the initial syllable was not originally nasalized, and that nasalization spread from the second syllable, phonologically where possible, analogically elsewhere, perhaps at different times. The Catawba suggests that initial w- in this set may be a reflex of *wi- ‘animate’."
+  },
+  {
+   "id": 846,
+   "gloss": "father (2) (vocative)",
+   "proto_siouan_catawban": [
+    "*tá•ti"
+   ],
+   "proto_siouan": [
+    "*tá•ti"
+   ],
+   "catawba": [
+    "táti [spandschaeffer]",
+    "nane [ks]"
+   ],
+   "editors_comment": "MVS moves stress to the final syllable in vocatives; this was probably not the case in Proto-Siouan. In the Hidatsa form recorded by HWM, final -ṡ = -š is the definite article."
+  },
+  {
+   "id": 852,
+   "gloss": "far, other, across",
+   "catawba": [
+    "-kę́- [ks[98]]",
+    "-kę́- {in} αkę́•rirɛ [ks[98]]",
+    "kę́- [ks[150]]",
+    "kę́- {in} kę́hareare",
+    "-kę-",
+    "-kę- {in} akę•hire"
+   ],
+   "editors_comment": "Cf. ‘ across > over, beyond, above ’"
+  },
+  {
+   "id": 859,
+   "gloss": "face",
+   "proto_siouan": [
+    "*í•te"
+   ],
+   "catawba": [
+    "ne•n [fs]"
+   ],
+   "editors_comment": "Cf. ‘ forehead (1) ’. These roots are distinct in Dakota, but may have merged in other languages. Swanton was aware of this distinction, but found no difference in Biloxi. Matthews ignored the distinction in his reconstruction. Lack of aspiration suggests earlier accent on leftmost syllable. Chiwere length and accent and Kanza/Kaw length support this analysis. It is a very odd accentual pattern however. Chiwere and DH sporadic nasalization are unexplained. Proto-Siouan may represent *i-íte here, i.e. a possessive prefix before a vowel-initial form. No glide is inserted, perhaps because the vowels were identical. This supposition would account for accent and vowel length. Cf. also Catawba įtu•ʔ ‘ eye ’ ( Kanza/Kaw )."
+  },
+  {
+   "id": 865,
+   "gloss": "enter (3)",
+   "proto_siouan": [
+    "*o-phÉ"
+   ],
+   "catawba": [
+    "pe•ʔ [rudes]"
+   ],
+   "editors_comment": "In DH there are other derived forms. The root appears, not unexpectedly, to be -phe with an approximate meaning of ‘tread, step’. Cf. ‘ follow ’. The cluster *ph was very rare in Proto-Siouan, and there is evidence in other forms that it may result from syncope of an earlier **pVh or **wVh sequence. Cf. ‘ follow ’, ‘ comb ’. The Catawba form, however, renders the syncope hypothesis suspect. Crow bíihpi ‘falling snow’ (GG-29, DEC-6), Hidatsa wa•hpi ‘to snow’, Hidatsa wirihpi, ‘ bathe ’ and Hidatsa tipihpi ‘sink into mud’ imply a verb -hpi with a meaning like ‘be immersed in’. If that form is to be compared here, we must explain the reverse order of presumed *w and *h. No explanation is forthcoming. The Lakota ‘go with, follow’ meanings may indicate that we have homophonous forms here. Speculatively, ‘go with’ might be derived from o-he ‘ follow ’, q.v., with an otherwise unattested (in Lakota ) prefix *p- meaning ‘with’. Cf. Hidatsa api- ‘with’."
+  },
+  {
+   "id": 867,
+   "gloss": "enter (1)",
+   "proto_siouan": [
+    "*-kpE"
+   ],
+   "catawba": [
+    "hákəpaʔ [susman;ks]"
+   ]
+  },
+  {
+   "id": 878,
+   "gloss": "egg",
+   "proto_siouan": [
+    "*itká"
+   ],
+   "catawba": [
+    "witką [ks;sp]"
+   ],
+   "editors_comment": "Chiwere and DH show reflexes of the usual *tk > kt > ht. The forms with initial w may reflect addition of the absolutive wa- or an old word for ‘bird’ *wą which appears in ‘ swallow (bird) ’, ‘ crow > raven ’, ‘ bird (1) ’, and ‘ bird > game bird, turkey ’. The latter term may also account for sporadic nasalization of the first syllable."
+  },
+  {
+   "id": 880,
+   "gloss": "eat",
+   "proto_siouan": [
+    "*rú•tE"
+   ],
+   "woccon": [
+    "[Eraute (?)] [lawson]"
+   ]
+  },
+  {
+   "id": 881,
+   "gloss": "earth, ground, land",
+   "proto_siouan": [
+    "*awą́•-"
+   ],
+   "catawba": [
+    "mánu• [fs]"
+   ],
+   "editors_comment": "Phonetically similar forms are found in Algonquian, Caddoan, Iroquoian, Hokan, etc. The Proto-Siouan post-accentual consonant is difficult to determine. Several subgroups suggest -r, while only MVS shows clear reflexes of -h. Instances of -r could be epenthetic between the root and suffix-initial vowels (as is frequently the case), or -re could be an instance of morpheme replacement and generalization of a common suffix. The Proto-Dakota *h is unexplained. Cf. ‘ mud, dirt, earth ’."
+  },
+  {
+   "id": 882,
+   "gloss": "ear (3), inner; hearing",
+   "catawba": [
+    "-duksu•ʔ [fs;ks]",
+    "tákshu [asg;ks]"
+   ],
+   "editors_comment": "Omaha-Ponca ǫ may be from either *ą or *ų, so cognacy is uncertain. *nixíde is the expected form."
+  },
+  {
+   "id": 898,
+   "gloss": "dream",
+   "proto_siouan": [
+    "*hąwre, *ihą́wre"
+   ],
+   "catawba": [
+    "cf. hí•mbare"
+   ],
+   "editors_comment": "Cf. ‘ sleep ’. Crow and Hidatsa have conflated the roots for ‘ sleep ’ and ‘ dream ’. Third person conjugated forms reflect ‘ sleep ’, while first and second person conjugated forms are based on ‘ dream ’. ‘ sleep ’ *hiyą has been extended with the *-wE < *-wre of ‘ dream ’ *ihą́wre. The Ofo form superficially resembles other OVS reflexes for ‘ sleep ’, q.v., but Proto-Siouan *y > čh normally in Ofo, so the y here is most likely epenthetic. h- is very frequently lost in both Biloxi and Ofo, so Ofo -i(y)ą́te most closely matches MVS/MRS ‘ dream ’, the Ofo reflex of Proto-Siouan ‘ sleep ’ should be *(h)ičhąti, but this word is not found in Ofo. The phonological and semantic similarities between Proto-Siouan *(i-)hą́•wre ‘dream of X’; and Proto-Siouan *hiyą́•(-re) ‘ sleep ’ are so great that the two terms may, in fact, be doublets from a single Proto-Siouan stem that would be cognate with Catawba hí•mbare ‘ sleep ’. On the hą of ‘ dream ’ perhaps cf. *hą ‘night’."
+  },
+  {
+   "id": 899,
+   "gloss": "dove, pigeon",
+   "proto_siouan": [
+    "*wayú•tka ~ *warú•tka"
+   ],
+   "catawba": [
+    "itúsi [ks]"
+   ],
+   "editors_comment": "Hidatsa shows rightward vowel exchange of u. Biloxi may show traces of an older root without -ka, or it may not be properly cognate. OVS argues for Proto-Siouan *wayú•t-ka, while MVS argues for Proto-Siouan *warú•t-ka. Mandan wráwit ‘dove, wild pigeon’ (H-300) may not be cognate; cf. wráwi ‘ elm ’. This term shows a generally regular development but probably incorporates a healthy degree of phonosymbolism, as do several Iroquoian, Keresan, etc. look-alikes. Cf. ‘ bird > game bird, turkey ’."
+  },
+  {
+   "id": 904,
+   "gloss": "do, make, work; to cause",
+   "proto_siouan": [
+    "*hi_E"
+   ],
+   "catawba": [
+    "če [ks]"
+   ],
+   "editors_comment": "The causative in Mandan is a transparent serial verb construction, both an independent verb and a cliticized auxiliary verb in Hidatsa, and strictly a cliticized auxiliary in Crow and the rest of the Siouan language family. Historically it seems to have been a verb with medial inflection for person *hi-_-E. Mandan and Hidatsa have both normalized inflection in the independent verb by moving person markers to the left of the initial element. When the Hidatsa auxiliary is suffixed to verbs in final -E, however, the original order of elements is preserved and indicated by the -hi- which appears between the final consonant of the root and the suffixed causative person markers. The historical order is also reflected in Dakotan and DH, where aspiration appears with the possessive reflexive ahead of the personal pronouns, and in the hi element which appears ahead of the pronouns in Biloxi. The glide which appears in many of the languages between the person markers and -E is epenthetic everywhere but not reconstructible to a single Proto-Siouan glide. Here, we represent it as *(r) because that fits every language but Biloxi. This is a notational convention only, however. Except in the reflexive possessive, Dakotan and DH have lost initial *hi-. In contrast, Chiwere / Hoocąk seem generally to have lost *-(r)E, retaining it only in fossilized (unconjugated) form with some verbs (cf. ‘ hard > cane, walking stick ’, ‘ fall > lie down ’). In modern Chiwere / Hoocąk the pronouns follow *hi- as if the remainder of the causative were still present. In all probability, *-(r)E has simply been absorbed by the pronouns. This is clearly the case in Hidatsa, where the short vowels of the pronominal prefixes are long in the causative. Reconstruction is facilitated by considering the ordinary and the reflexive causatives together. Catawba če may be related to Proto-Siouan *-(r)E, but the sound correspondences are not well understood. It would be much easier to relate the Siouan form if it were historically *ye."
+  },
+  {
+   "id": 905,
+   "gloss": "do, make",
+   "proto_siouan": [
+    "*ʔų́•"
+   ],
+   "catawba": [
+    "ʔǫči [ks]"
+   ],
+   "editors_comment": "This is one of the oldest and most widely used auxiliaries in Siouan. When unaccented, as is often the case when suffixed to other verb roots, it sometimes has the allomorph -(ʔ)ą. It has a distinctive conjugation in many Siouan languages. In DH generally the conjugation runs: 1Act mǫ; 2Act žǫ; 3Act ʔǫ-; 12Act ǫkǫ́-. In Dakota 12Act is ųkʔų́pi. Tutelo 1Act íwaoⁿ´¢a; 2Act íyaoⁿ¢a."
+  },
+  {
+   "id": 910,
+   "gloss": "dig > scratch",
+   "proto_siouan": [
+    "*kʔé(-re)"
+   ],
+   "catawba": [
+    "witəki’are [sp]",
+    "-ʔare [ks]"
+   ],
+   "editors_comment": "Here again Ofo shows an initial vowel that is unsupported in MRS and Biloxi, and once again it seems to be part of the Ofo reflex of Proto-Siouan *Cʔ. Here, the expected ə is obscured by the presence of the apparent locative prefix, a-. An additional problem here is that DS (i.e. JOD) do not mark the initial stop in the Biloxi reflex as lenis. Cf. ‘ die ’, ‘ give ’, which have the expected lenis stops. Vowel length is indeterminate because there are questions about its reflexes in the languages that show it. Hidatsa and Mandan, for example, level glottal paradigms so that sometimes inherited glottalized stops (regular only in third person) appear throughout the paradigm, sometimes are absent throughout the paradigm, and (rarely) are preserved in their regular distribution. This verb in contrast with ‘ die ’ suggests that, when the glottal is lost, the vowel is lengthened in both Mandan and Hidatsa. Glottals are always lost in Crow, with lengthening and usually with rising pitch. The two roots *kʔa ‘scrape’ and *kʔe ‘dig’ have merged phonologically in Dakotan. Cf. ‘ scrape > dig, scratch ’"
+  },
+  {
+   "id": 914,
+   "gloss": "demonstrative, locative (2)",
+   "catawba": [
+    "-wa [ks[125]]",
+    "-wa {in} ówa [ks[125]]",
+    "-wa",
+    "-wa {in} úwa"
+   ],
+   "editors_comment": "Cf. ‘ interrogative (3) ’."
+  },
+  {
+   "id": 915,
+   "gloss": "demonstrative, locative (1)",
+   "proto_siouan": [
+    "*-ši"
+   ],
+   "catawba": [
+    "-ci- [ks[227]]",
+    "-ci- {in} hadəwɛ tącidóʔ [ks[247]]"
+   ]
+  },
+  {
+   "id": 916,
+   "gloss": "demonstrative > that, this",
+   "proto_siouan_catawban": [
+    "*he"
+   ],
+   "proto_siouan": [
+    "*he ~ *he•"
+   ],
+   "catawba": [
+    "he [j;ks[224]]"
+   ]
+  },
+  {
+   "id": 918,
+   "gloss": "demonstrative (2)",
+   "proto_siouan": [
+    "*ʔa"
+   ],
+   "catawba": [
+    "a- [ks[98]]",
+    "a- {in} atkę́ [ks[125]]",
+    "a-",
+    "a- {in} atα´’",
+    "a- {in} αn [ks[226]]",
+    "a- {in} αné [ks[206]]",
+    "a- {in} αné kúdyirɛ"
+   ],
+   "editors_comment": "Evidence for the initial glottal stop appears in Chiwere, Hoocąk only."
+  },
+  {
+   "id": 919,
+   "gloss": "demonstrative (1)",
+   "proto_siouan": [
+    "*ha"
+   ],
+   "catawba": [
+    "ha- {in} det hacerɛ [ks[128]]",
+    "ha- {in} yē hare [ks[128]]",
+    "ha- [ks[53]]",
+    "ha- {in} dübä´ harihiré"
+   ],
+   "editors_comment": "Many instances of suffixial ha/hą in Siouan languages appear to be an adverbializer, a different morpheme. Also cf. indefinite/interrogative ha."
+  },
+  {
+   "id": 922,
+   "gloss": "deer, ruminant",
+   "proto_siouan_catawban": [
+    "*wité (?)"
+   ],
+   "proto_siouan": [
+    "*wi-htá•"
+   ],
+   "catawba": [
+    "widəbóye [sp]",
+    "wide• [fs]"
+   ]
+  },
+  {
+   "id": 924,
+   "gloss": "day",
+   "proto_siouan": [
+    "*hą́•pe"
+   ],
+   "catawba": [
+    "ya•p [fs]"
+   ],
+   "editors_comment": "MRS loses -h- and fuses the (innovated) prefix with the root. The sporadic loss of #h- in MVS is unusual. The Omaha-Ponca and Chiwere forms without initial h- may well be borrowings from Dakota, since of the remaining MVS languages, these are the two most closely associated with Dakota speakers. The Ponca form is from Frida Hahn’s correspondence with Franz Boas (via JEK). (Hahn, a native speaker of German, had no trouble distinguishing long vowels from short in Omaha-Ponca, and her transcriptions are especially valuable for that reason.) The semantics of the OVS prefix, ną-, is not understood, but cf. oną ‘prairie fire’ as well as the ‘by heat’ instrumental for possibilities. If the prefix were Proto-Siouan the MVS languages should have an initial reflex of *r-h (the product of syncope), but they do not, so we must look upon *ną- as a southeastern innovation. The correspondences here are not those that we reconstruct as *rh in, e.g., ‘ stand ’ or ‘ arrive here vertitive ’. This suggests that Tutelo may have remained most faithful to the original with Biloxi and Ofo losing -h- and collapsing the vowel sequence. This is another term in which we have OVS unity opposed to the rest of Siouan. An alternative hypothesis also has its attractions. If the Proto-Siouan form were *ą́•pE the lack of *h in Crow, Hidatsa, Dakota, Omaha-Ponca, IO, Biloxi, Ofo would need no explanation, and its presence in the other languages could be fairly convincingly ascribed to analogy with ‘night’, q.v., which does have the initial h. Some evidence for this is provided by the term for ‘ lightning, sheet (?) ’, q.v., in which even more of the languages lack the h-. Catawba also lacks h. Unfortunately loss of h could be regular anyway in Crow / Hidatsa, Biloxi and Ofo, so the hypothesis only aids us in analysis of IO (as opposed to Otoe ) and Omaha-Ponca (as opposed to the rest of DH). But these are the languages most influenced by neighboring Dakota, so this counter proposal does not explain as much as one would hope. Dakota is the language that really needs to be explained. One possibility is that the noun is deverbal, as Dakotan appears to lose root-initial h in verbs. Use of this root in various ‘sunrise’ expressions suggests that this hypothesis bears further investigation."
+  },
+  {
+   "id": 932,
+   "gloss": "dance",
+   "proto_siouan": [
+    "*ri•h-ší"
+   ],
+   "catawba": [
+    "bari [voorhis[19]]"
+   ],
+   "editors_comment": "We believe that we may be dealing with a compound in this form, perhaps something like **rí•he + **ši, with meanings of the constituents unknown, although the Catawba form suggests that the meaning of the first element may have been ‘ dance ’. This compound would produce *rí•hši in Proto-Siouan, similar to the forms found in Proto-Crow-Hidatsa and Proto-Biloxi-Ofo, assuming that **hš > *čh in Proto-Biloxi-Ofo. Prefixing *wa- ‘ absolutive ’ in Proto-Mississipi-Valley would have produced the trisyllabic *warí•hši; simplification to the preferred disyllabic structure of lexical roots (with subsequent loss of r from its initial position in the resulting cluster) could have produced *wahší, with further reductions in the descendant languages. Osage / Kanza/Kaw nasalization is irregular, but may be explained in terms of the cognate Omaha-Ponca form. Numeral terms meaning ‘do once, do twice’, etc., in DH are formed by suffixing ǫ, a reflex of Proto-Dhegiha *ʔǫ ‘ do, make ’, to the basic number. In the process, the ǫ frequently fuses with the final vowel of the number so that, e.g., †nǫbá + †ʔǫ > nǫbą́ ‘twice’, but †ðą́•bðį + †ʔǫ > ðá•bðį ‘thrice’. The same process may have taken place here, †wačhí + †ʔǫ giving wačhį́. Omaha-Ponca uses gá•ɣe, the modern verb ‘make’ to form dance and may be thought of as a modern calque of the historical form with reflexes of an analogous calque occurring in Kanza/Kaw / Osage. Of all the Siouan languages for which the term is attested, only Mandan and Quapaw have replaced it (with rą́ʔpE and ožá respectively)."
+  },
+  {
+   "id": 934,
+   "gloss": "cut strips > chop, tear",
+   "proto_siouan": [
+    "*-sá•(-re)"
+   ],
+   "catawba": [
+    "sę [ks]"
+   ],
+   "editors_comment": "Cf. ‘ break (2) ’"
+  },
+  {
+   "id": 938,
+   "gloss": "cut (3)",
+   "proto_siouan_catawban": [
+    "*kąʔ"
+   ],
+   "proto_siouan": [
+    "*-ką́"
+   ],
+   "catawba": [
+    "kąʔ [swadesh;ks]"
+   ],
+   "editors_comment": "Assuming cognacy of the Catawba root, a Proto-Siouan form is, of course, presumed. It is not reconstructible internally within Siouan however, since it is represented only in MVS."
+  },
+  {
+   "id": 943,
+   "gloss": "cry",
+   "proto_siouan": [
+    "*xa•kE"
+   ],
+   "catawba": [
+    "ake [ks]"
+   ],
+   "editors_comment": "This is one of the rare roots that consistently shows initial ɣ in MVS. Even in Kanza/Kaw and Osage it is recorded with initial ɣ by JOD. In all probability this indicates an initial element now missing in MVS. Hidatsa and Mandan show a different ablaut grade. Crow číaxi ‘ mourn ’ and corresponding Hidatsa kí•xi ‘whimper, whine’ do not line up phonologically."
+  },
+  {
+   "id": 968,
+   "gloss": "cord, sinew, vein (1)",
+   "proto_siouan": [
+    "*i-hką́ [rr]"
+   ],
+   "woccon": [
+    "Wee-kau [lawson]"
+   ],
+   "editors_comment": "Aspiration in MVS argues for an initial syllable. However, lack of affrication in Dakotan suggests either that this vowel was not the i- attested elsewhere or that the i- was lost early and sporadically replaced. Deverbal instrumental nouns normally show wa+i rather than i- by itself. Thus i- is almost certain to have been the inalienable possessive prefix so often found with body parts. This prefix normally disappears in MVS except with kinship terms, so the i- in the MVS languages illustrated here (variable in Dakota, Chiwere and Hoocąk ) must represent reapplication of one of the prefixes of this shape. Late reapplication would account for lack of the expected affrication in Dakota (where the form should be a non-occurring *ičhą́ if the prefix were old). Since even the forms occurring without the prefix have reflexes of aspiration, the prefix must be reconstructed to Proto-Mississipi-Valley and probably Proto-Siouan. In MVS the prefix was systematically lost and then selectively reapplied. The single language here that suggests a Proto-Siouan form without aspiration is Biloxi. Dorsey fairly consistently transcribes the form with the diacritic for unaspirated k. He even does this when there is an initial syllable however, so it is impossible to know how much credence to place in his transcription. Cf. ‘ cord, string (2) ’, which may have influenced the Biloxi form. The Mandan form iká has lost nasalization in the second syllable, providing yet another example of sporadic nasalization changes in this language. It is possible that there has been some blending of the two forms; cf. ‘ cord, string (2) ’."
+  },
+  {
+   "id": 975,
+   "gloss": "come vertitive",
+   "proto_siouan": [
+    "*kihú• [art]"
+   ],
+   "catawba": [
+    "kowa [ks]"
+   ],
+   "editors_comment": "MVS shows no trace of the expected aspiration in the 3rd person citation form. Biloxi / Ofo seem to lack reflexes of h also, but Tutelo, Crow, Hidatsa, and Mandan seem to show them. If Catawba is cognate, it too lacks any reflex of the consonantism of the corresponding plain verb, hú•ʔ. The DH conjugated forms can be derived from forms with or without *h, since aspirates can never occur as the second members of clusters. The forms are: Omaha-Ponca 1Act ppi, 2Act ški, 3Act gi; Kanza/Kaw 1Act ppü, 2Act škü, 3Act gǘ; Quapaw 1Act ppi, 2Act ški, 3Act ki. First and second person forms would regularly lack any trace of the h, and this may have spread to the third person as well in DH and possibly throughout MVS."
+  },
+  {
+   "id": 976,
+   "gloss": "come",
+   "proto_siouan": [
+    "*hú•(-re)"
+   ],
+   "catawba": [
+    "hu•ʔ- [fs]"
+   ],
+   "editors_comment": "Catawba ʔ suggests some final consonant if it is not an artifact of pre-vocalic morpheme boundary. It has been noted that the h- is missing in all the vertitive forms of this verb in MVS. But cf. comment on ‘ come vertitive ’. Reconstructing *u• with the assumption that hu• forms are by analogy with *hi• ‘ arrive there ’ might be tempting except for the fact that all the languages but Ofo show at least traces of the h and even Catawba has hu•ʔ. In DH this verb behaves like a full-fledged H-stem, taking the obstruentized allomorphs of the actor person-number prefixes. Omaha-Ponca 1Act phi; 2Act ši; 3Act hí. Kanza/Kaw 1Act phü; 2Act šü; 3Act hǘ. Quapaw 1Act phi; 2Act ši; 3Act hí. While Crow and Hidatsa forms suggest nothing unusual about initial h, the conjugation is part of a special pattern found only in a core group of motion verbs. Crow 1Act boó; 2Act dalóo; 3Act húu (GG-49, DEC-32). Hidatsa: 1Act wa•hú•, 2Act. rárahu•, 3p. ra•huʔa. The conjugation is modeled on regular forms of ‘ go ’ Crow 1Act oó shows assimilation and the rising pitch pattern of lost intervocalic h, cf. ‘ hair, fur, feathers ’ and other forms. The w which appears in some Tutelo forms (imperatives?) may be comparable to the w which appears in the Lakota imperative (B&D para. 135) -- presumably an epenthetic glide."
+  },
+  {
+   "id": 981,
+   "gloss": "cold",
+   "proto_siouan": [
+    "*sarį́-he"
+   ],
+   "catawba": [
+    "čįʔ [ks]",
+    "čiʔ [sp]",
+    "čihi [sp]",
+    "čihα [sp]"
+   ],
+   "editors_comment": "Crow / Hidatsa and Tutelo either preserve or innovate an initial syllable vowel. Note however that they are different. The Tutelo version is the lectio difficilior as it cannot be explained by assimilation. If the Tutelo vowel is organic, a Proto-Siouan reconstruction *sarį́•-he would be justified. Ofo oⁿtcehí ‘it is cold’ (DS-328a) is most likely non-cognate, though note the resemblance to Catawba. The Proto-Crow-Hidatsa *-he is to be compared with Biloxi -hi-, but not with the hi/hį of MVS. Reflexes of Proto-Siouan -he are not preserved in MVS except where they are protected. So the -hi in these instances must be thought of as an MVS innovation. It may be some sort of partial reduplication or, at least in Quapaw, a separate morpheme, -hi ‘very’."
+  },
+  {
+   "id": 997,
+   "gloss": "chew",
+   "proto_siouan": [
+    "*ra-thé (?)"
+   ],
+   "woccon": [
+    "Noccoo Eraute"
+   ],
+   "editors_comment": "This is a perplexing set. Superficially it appears to be transparently Proto-Siouan *ra- ‘ mouth, instrumental ’ and a verb root *-thé. The usual source of DH th is Proto-Mississipi-Valley *rh, but the regular outcome of *rh (itself normally a secondary cluster) in MVS is Dakotan h, Chiwere / Hoocąk ǰ and DH th. There is no regular sound correspondence set with th throughout (but cf. ‘ bear > black bear (2) ’), and Proto-Siouan / Proto-Mississipi-Valley *th is virtually one-of-a-kind. Also, Biloxi should have *daté; although this could be either an irregular assimilation or a case of contamination by *rute ‘eat, dip’. There is still much to explain here."
+  },
+  {
+   "id": 999,
+   "gloss": "chert, flint",
+   "proto_siouan_catawban": [
+    "*wą́h-"
+   ],
+   "proto_siouan": [
+    "*wą́•he"
+   ],
+   "catawba": [
+    "wą [sp[102]]",
+    "wanhá, wanhí [g[545];ks]"
+   ],
+   "woccon": [
+    "Wonsh-shee [lawson]"
+   ],
+   "editors_comment": "Cf. ‘ sharpen, grind ’ for related verbal forms. Cf. ‘ blade, edged tool ’ for derived forms. The southeastern languages show compounds with *-ksi• for ‘arrowhead(?)’ N.B. Ofo fh < *hs < *ks, a series of sound changes which recurs in other cognate sets. On loss of initial w- after prefixes, compare Crow and Hidatsa possessed forms of ‘blanket’, Hidatsa ita•ši."
+  },
+  {
+   "id": 1004,
+   "gloss": "carry > pack on back",
+   "proto_siouan": [
+    "*kʔį́(-re)"
+   ],
+   "catawba": [
+    "kida [ks]"
+   ],
+   "editors_comment": "The Mandan form kihkíʔroʔš has layered ki- prefixes."
+  },
+  {
+   "id": 1006,
+   "gloss": "call, shout",
+   "proto_siouan": [
+    "*pą́he"
+   ],
+   "catawba": [
+    "wǫ• [ks]"
+   ],
+   "editors_comment": "The Hidatsa imperative form shows this to be an old h-final and supports our claim that *ahe becomes a• as *ihe becomes ia and *uhe becomes ua. That Hidatsa also has the (unrelated ?) verb pá•he ‘ sing ’, however, indicates that loss of h is not an unconditioned process. Catawba may be related, but a w/p correspondence is not yet verified, much less understood."
+  },
+  {
+   "id": 1021,
+   "gloss": "burn (4)",
+   "proto_siouan_catawban": [
+    "*wira"
+   ],
+   "proto_siouan": [
+    "*wirá•"
+   ],
+   "catawba": [
+    "wi•rą [ks]"
+   ],
+   "editors_comment": "Final *ʔ might be reconstructible on the basis of Hidatsa and Mandan forms, but final ʔ is not otherwise a feature of Proto-Siouan, and present day Mandan speakers also know Hidatsa, so the precise status of ʔ is unclear. Mandan often places a nondistinctive ʔ at the end of citation forms ending with a short vowel, and Hollow recorded the form without ʔ. The Catawba form, because of its nasality, fits better with ‘burn (3), prairie fire’. It is possible however that at some point both sets were related formally along with the ‘ heat/cold, instrumental ’ instrumental prefix."
+  },
+  {
+   "id": 1023,
+   "gloss": "burn (2), prairie fire",
+   "proto_siouan_catawban": [
+    "*rą"
+   ],
+   "proto_siouan": [
+    "*rą́"
+   ],
+   "catawba": [
+    "wi•rą [ks]"
+   ],
+   "editors_comment": "Biloxi is probably náǫ ‘fire + do, make’."
+  },
+  {
+   "id": 1026,
+   "gloss": "bulrush, cane (plant)",
+   "proto_siouan_catawban": [
+    "*wasá, *wąsá"
+   ],
+   "proto_siouan": [
+    "*wasá"
+   ],
+   "catawba": [
+    "wąsa [ks]"
+   ],
+   "editors_comment": "Here we are in the enviable position of being able to reconstruct a Proto-Siouan form when the cognate set itself is restricted to one subgroup. The Catawba term implies that the Proto-Siouan form must have existed. The only imponderable is nasality in the initial syllable."
+  },
+  {
+   "id": 1036,
+   "gloss": "breast (female)",
+   "proto_siouan_catawban": [
+    "*ási"
+   ],
+   "proto_siouan": [
+    "*á•si"
+   ],
+   "catawba": [
+    "ha•s [ks]",
+    "wita•s, wiha•š [ks]",
+    "ta• [sp[71]]",
+    "wi•tás"
+   ],
+   "editors_comment": "Osage moⁿçé ‘woman’s breast’ (LF-96a) has been influenced by the word for ‘ chest, breast ’. All derivations from ‘breast’ are from baçé. The same remodeling may have affected Quapaw, which shows the reflex of *w, not the expected *W, even in derived forms. Nasalization in Mandan may also show the influence of ‘ chest, breast ’ historically, though ‘chest’ has apparently not survived into present-day Mandan. Given the short vowel in Hidatsa ‘udder’, we believe that long vowel forms in Crow / Hidatsa are possessed (body parts). However, Hoocąk also shows vowel length here, even in compounded forms. Thus we tentatively reconstruct a long vowel. Though Crow / Hidatsa sometimes loses initial w after possessive prefixes, the absence of w in Lakota and Proto-Biloxi-Ofo is strong evidence that w has been added where it appears. It is presumably the de-possessivizing absolutive. The t which appears in Proto-Biloxi-Ofo is unaccounted for unless it, too, is the remnant of an old word for ‘chest’ or ‘breastbone’ (cf. Catawba ) or perhaps possessive *hta. Final i is supported by Proto-Crow-Hidatsa and Proto-Biloxi-Ofo."
+  },
+  {
+   "id": 1044,
+   "gloss": "break off (2)",
+   "proto_siouan": [
+    "*-ksE"
+   ],
+   "catawba": [
+    "sę [ks]"
+   ],
+   "editors_comment": "Unless the Omaha-Ponca form cited under *ksa ‘cut off’, q.v., can occur separately from ðisé, there are no (other) DH confirmations of a -sa root. This would mean that Biloxi really provides the only evidence for two separate roots *kse/*ksa. If this is the case, it might be best to look upon the Biloxi case as a language-specific lexicalization of the two vocalic ablaut grades."
+  },
+  {
+   "id": 1058,
+   "gloss": "brant",
+   "catawba": [
+    "kasą́ [asg]"
+   ],
+   "editors_comment": "Biloxi / Ofo normally lose *#m-, so OVS languages all seem to form compounds with *wą ~ *awą́• ‘ bird > game bird, turkey ’ or ‘nest’. Tutelo shows the compounding most clearly. The other common element here seems to be *asą• ‘ white (1) ’, q.v., or alternatively a phonosymbolic element of the same shape representing a duck call. The match between DH and the southeastern languages may simply represent parallel derivation. The term may also have spread areally as there is a Yuchi look-alike, šaʔane (LB) as well as a Catawba form."
+  },
+  {
+   "id": 1060,
+   "gloss": "brain (1)",
+   "proto_siouan": [
+    "*rąt-"
+   ],
+   "catawba": [
+    "mųtu [ks]"
+   ],
+   "editors_comment": "Several of the reconstructible words involving the upper body begin with the syllable ną, cf. ‘ brain (1) ’, ‘ brain (2) ’, ‘ ear (1) ’, ‘ ear (2), external opening ’, and ‘ hair of head ’. Where Crow or Hidatsa show cognate forms, the initial syllable is a and following (unexplained) preaspiration, not the expected cognate, ra. It is possible that the syllable is historically a classificatory prefix, and that the compound structure of these words was still evident in Proto-Crow-Hidatsa when the (irregular) loss of r(a)- affected the initial morpheme. (Alternatively, the r may be epenthetic between the possessive pronominal prefixes and the vowel-initial morpheme.) The medial cluster of Mandan is unexplained. Crow / Hidatsa long prefixes are possessed forms (body parts); short prefixes are unpossessed. Reduction of the regular geminate in Crow ‘head’ is probably due to contamination from ‘ horn ’."
+  },
+  {
+   "id": 1067,
+   "gloss": "boat",
+   "proto_siouan_catawban": [
+    "*Wát, *WáHt (?)"
+   ],
+   "proto_siouan": [
+    "*Wá•te (?)"
+   ],
+   "woccon": [
+    "Watt"
+   ],
+   "editors_comment": "There are many phonological problems in this set: (1) Nasal vowels in DH are not accounted for. (2) The hati of the SE languages is very difficult to relate to central Siouan. (3) Quapaw nasality is unexpected, since the reflex of *W should be b (unlike Omaha-Ponca where the normal reflex is m ). (4) DH generally shows an irregular shift in accent. (5) Hidatsa preaspiration (not attested in Crow ) is difficult to account for even from hati since h should not have been lost in Crow. (6) Mandan should have -E rather than -a. Although it may be possible to justify a Proto-Siouan reconstruction for ‘ boat ’, we believe that in reality this word is equally most likely a diffused form, ultimately an early borrowing or adaptation of a reflex of proto-Algonquian *meʔteko:ši ‘dug-out canoe’ (Aubin-1231). As in ‘ bow ’, q.v., only approximately the first two syllables are ever borrowed into Siouan, probably at a variety of different times and from different Algonquian languages or dialects. In this set, what appears as a reflex of *W in several languages may stem either from interaction between m and ʔ, or from the fact that Algonquian phonemic m was treated differently in Siouan from the native nasalized w ’s. Most Siouan *W come from *w-w sequences that arise secondarily due to syncope of a medial vowel."
+  },
+  {
+   "id": 1070,
+   "gloss": "blow (2)",
+   "proto_siouan": [
+    "*puxą́he"
+   ],
+   "catawba": [
+    "pu•- [fs;ks]",
+    "pu•su•ʔ [fs]"
+   ],
+   "editors_comment": "DH bi- may reflect unrounding of *pü- preaccentually. This u plus those in Biloxi, Ofo, and Mandan leads us to reconstruct Proto-Siouan *puxą. In Dakotan, the *pu- has been reshaped under influence of the (archaic) po- ‘by blowing’ prefix. There is a strong element of phonosymbolism in this set; the archetype pu(S) is common for ‘blow, puff’, etc. worldwide. There are several ‘blow’ sets in Siouan that are related by such symbolism. Cf. ‘ foam, boil ’. There is a possibility that this set represents a fused compound of Proto-Siouan *puxE ‘blow’ and *ʔų́ ‘ do, make ’. This is clearly the case for Biloxi †apúx hǫ́ni ‘blowgun’."
+  },
+  {
+   "id": 1072,
+   "gloss": "blood",
+   "proto_siouan_catawban": [
+    "*i•-"
+   ],
+   "proto_siouan": [
+    "*(wa-)ʔí•(-re)"
+   ],
+   "catawba": [
+    "i•t [fs]"
+   ],
+   "editors_comment": "This appears to be a noun-verb pair, Proto-Siouan *ʔí•re ‘bleed’, *wa-ʔí•re ‘what is bled = blood’. In the southeastern languages we seem to have different means of eliminating the vowel cluster; epenthesis of ʔ (perhaps) in Biloxi, h in Ofo, and y in Tutelo. Biloxi and Ofo h- correspondences are not entirely regular, but they do appear very frequently. Biloxi h is frequently the reflex of Proto-Siouan *ʔ; there are numerous examples. Biloxi h plus the glottal stop in Hoocąk (cf. ‘blanket (1)’) lead us to reconstruct the glottal stop in Proto-Siouan. The third syllable of Ofo may be reduplication, or the result of distant assimilation in original *ahí•ri. The Chiwere form is unusual, and not currently explained. The DH forms appear to exemplify multiple reapplications of wa- ‘ absolutive ’ to a form that had already fused such a prefix, i.e., underlyingly DH is *wa + Wa-ʔį. The second of the two prefixes shows a reflex of *W, a product of already juxtaposed w+w, cf. ‘ snow (1) ’. There is a very close Yuchi look-alike weʔí ‘ blood ’ (LB)."
+  },
+  {
+   "id": 1078,
+   "gloss": "blade, edged tool",
+   "proto_siouan": [
+    "*wą́•hį"
+   ],
+   "editors_comment": "The form is probably a compound whose first element is Proto-Siouan *wą•he ‘ chert, flint ’, q.v. In MVS, final *-he disappears unless protected by a suffix (e.g. *-ka, cf. ‘ earth, ground, land ’). The second element may be Proto-Siouan *į, which appears to be attested in some reflexes of ‘ end, point, tip (1) ’, q.v. In this case, the h of MVS forms has been protected. On the other hand, the second element may be equated with Proto-Siouan *hi ‘ tooth (1), edge, point ’, with loss of older *he in MVS and rightward spread of nasalization. The Hidatsa ʔi strongly indicates a bimorphemic form in that language, though it is not necessarily the case that the Hidatsa -i is to be directly compared to the į elsewhere. Lakota and Dakota show a fuller derivation with įkpa ‘tip’ (not just the į ). Hoocąk, Osage, and Quapaw form a further derivation with su ‘ kernel, seed ’."
+  },
+  {
+   "id": 1086,
+   "gloss": "bison",
+   "proto_siouan_catawban": [
+    "*wité•"
+   ],
+   "proto_siouan": [
+    "*wi-hté•"
+   ],
+   "catawba": [
+    "widé• [fs]"
+   ],
+   "editors_comment": "Cf. also the well known resemblance with Yuchi wedi ‘bovine’; wadįga ‘ bison ’; wedza ‘hog’ (LB). Ballard speculates we- refers to ‘non-Yuchi animate’. Nasal vowel in Mandan is not regular here (but cf. the nasal/non-nasal doublets in Yuchi). Mandan tkúš ‘true, real’. Hidatsa ká•ti ‘true, real’. Cf. ‘ five (2) ’ for the development of *pt in Proto-Mississipi-Valley."
+  },
+  {
+   "id": 1098,
+   "gloss": "beyond > other, across (1)",
+   "proto_siouan": [
+    "*ko•"
+   ],
+   "catawba": [
+    "-ko {in} atkαni•réko [ks[150]]",
+    "-kó {in} utkα´nerekó [ks[150]]"
+   ]
+  },
+  {
+   "id": 1123,
+   "gloss": "beaver",
+   "proto_siouan": [
+    "*wi-yá•pe"
+   ],
+   "catawba": [
+    "chaupee [gallatin]"
+   ],
+   "editors_comment": "Crow / Hidatsa and Chiwere / Omaha-Ponca / Tutelo disagree on vowel length for this form. Biloxi táma ‘ beaver ’ DS-269b may be a borrowing from Proto-Eastern-Algonquian *tema•xkwe•wa ‘beaver, little severer of trees’ as reconstructed by Siebert (1975). The final vowel appears to show variation between a ~ e analogous to the ablaut found primarily in verbs. Nouns ordinarily do not show ablauting however; this is one of rather few that seem to. Citation forms in -a are found geographically distributed in the North with -e confined to the South of Siouan-speaking territory. Saponi has generalized -a here, although the closely related Tutelo shows the consonant-final form consistent with late loss of earlier -e, -i. Tutelo generalizes -a in verbs however, and this presumably provided a pattern. Cf. ‘ dog ’ for similar overall distribution."
+  },
+  {
+   "id": 1125,
+   "gloss": "bear > black bear (2)",
+   "proto_siouan": [
+    "*wi-hų́te, *wa-hų́te"
+   ],
+   "editors_comment": "Given that ‘ bear > black bear (1) ’, meaning ‘(little) black one’ is found in those languages that lack reflexes of *wi-hų́te, *wa-hų́te, this is most likely the original ‘black bear’ term. The Dakota term is not found in any of the published sources and was provided to RR by Gerald Red Elk, Ft. Peck, Poplar, MT. The somewhat irregular initial consonants (e.g. Dakota, Hoocąk ), the various UA look-alikes cited by Miller along with the phonological similarity to the ‘ bear > grizzly ’ word suggest a good deal of borrowing and contamination in the ‘bear’ sets. Cf. Miller PUA #30 ‘bear’ NT vóxi; My hoóso; Cr huúceʔe; Hch húuce. Length and accent would be accounted for if the original were *wV-hų́te with an initial syllable, wi- ‘animate absolutive’ or simply wa- ‘ absolutive ’. Additional argument for this analysis derives from the fact that the sequence *wu is highly unstable in Siouan and commonly dissimilates. Here it is found intact, and is, thus, almost certainly secondary."
+  },
+  {
+   "id": 1129,
+   "gloss": "be",
+   "proto_siouan_catawban": [
+    "*rį"
+   ],
+   "proto_siouan": [
+    "*rį"
+   ],
+   "catawba": [
+    "ri ~ ni [ks]"
+   ],
+   "editors_comment": "Cf. rį ‘ alive ’, rį ‘moving’, which are conjugated differently, at least in Kanza/Kaw. The oral reflexes of r in DH suggest that it may be epenthetic. At least it is treated as such in DH. Organic *r should have nasalized in all the languages preceding a nasal vowel. Cf. also ‘ breathe ’. The Crow / Hidatsa forms are derived from Crow baaxpáa ‘holy’ and Hidatsa xupa• ‘holy’. Crow -ia *-ihe suggests a connection with or contamination by ‘ breathe ’, which has an h. If the Crow, Hidatsa, and Mandan forms are cognate they are unique relics in each language; there is no general -rį meaning ‘ be ’ in these languages."
+  },
+  {
+   "id": 1132,
+   "gloss": "basket",
+   "proto_catawban": [
+    "*tus"
+   ],
+   "catawba": [
+    "tus, itus [sp]"
+   ],
+   "woccon": [
+    "Tooseawau [lawson]"
+   ],
+   "editors_comment": "A widespread southeastern root. Baskets in this area were often made of white oak splints, hence the connection with that meaning; Tutelo clearly means “basket tree”. The Ofo word also contains a root for ‘ bag, sack, container ’, q.v. Catawban and OVS have the s-grade fricative, while Proto-Mississipi-Valley has the š-grade. See ‘ oak (1) ’, essentially the same root, for a set of very similar southeastern terms from Muskogean, Yuchi and other languages. This term is best not reconstructed to Proto-Siouan. In fact, the individually reconstructible terms for OVS and MVS with their non-cognate fricatives may well be from distinct sources. The Catawban term appears to reflect the rounded vocalism common to several of the Muskogean terms."
+  },
+  {
+   "id": 1133,
+   "gloss": "base, root, stump",
+   "proto_siouan": [
+    "*hú•tE"
+   ],
+   "catawba": [
+    "teṭ [ks]"
+   ],
+   "editors_comment": "Biloxi loses initial h-. Thus Crow / Hidatsa stand alone in suggesting unambiguously lack of h in Proto-Siouan. Perhaps the h- has been innovated in central Siouan; or perhaps Proto-Crow-Hidatsa irregularly lost it. On the other hand, the Catawba form may help explain the anomaly, as it suggests an old compound: Proto-Siouan *hu• ‘ tree, bone, leg, stalk, stem, trunk ’ plus (V)te ‘root’, with subsequent reinterpretation."
+  },
+  {
+   "id": 1135,
+   "gloss": "bare",
+   "proto_siouan_catawban": [
+    "*Srá, *šra"
+   ],
+   "proto_siouan": [
+    "*šra [rr]"
+   ],
+   "catawba": [
+    "səráhę́ʔ [sp[110]]"
+   ]
+  },
+  {
+   "id": 1136,
+   "gloss": "ball joint > shoulder",
+   "proto_siouan_catawban": [
+    "*-re•t"
+   ],
+   "catawba": [
+    "híri•t [fs]"
+   ],
+   "editors_comment": "Cf. ‘ shoulder ’, ‘ heel ’, ‘ navel ’. The first syllable of these forms may derive from the third person possessive prefix; the Proto-Siouan-Catawba root appears to be *re•t. Note that the Dakotan entries may then be borrowings from Pre-Winnebago: in MVS, the third person possessive prefix is found with initial /h/ in Hoocąk only, the normal Dakotan form being /*i-/. By normal development, Proto-Dakota would have shown **iyéta. When possessive *i- is prefixed to nouns with initial *r, the *r > čh in Dakotan. This pattern recurs numerous times in our sets but not here. As an alternative analysis, therefore, it is possible that hį- here is/was a lexical morpheme that was reanalyzed by speakers as the possessive in several languages. Compare the DH terms for ‘ heel ’, all of which share the same root, *-rete, but compounded with ‘ foot ’. The root most likely refers to something like ‘ball-shaped bone’, with the shoulder being the -rete par excellence. Quapaw détta ( *ret-ka probably) also has this root. It is translated ‘upper part of leg’ and probably refers to the other ball-shaped joint, the hip. This analysis of Lakota / Hoocąk *hį- is partially confirmed by comparing ‘ shoulder ’, q.v."
+  },
+  {
+   "id": 1138,
+   "gloss": "bag, sack, container",
+   "proto_siouan_catawban": [
+    "*pą-"
+   ],
+   "proto_siouan": [
+    "*hpą́•he"
+   ],
+   "catawba": [
+    "pąʔ [ks]"
+   ],
+   "editors_comment": "Lack of nasalization in the Mandan nouns is problematic. The Catawba form suggests a verb-noun pair, in which case the Proto-Siouan noun might be *wapą́•he. The attested and reconstructed aspirate implies a (now missing) initial syllable. Since tree stumps and broken trunks generally were a prime source of basket splints, the Quapaw form is a possible candidate for cognacy."
+  },
+  {
+   "id": 1143,
+   "gloss": "back",
+   "proto_siouan": [
+    "*i-rą́•he"
+   ],
+   "catawba": [
+    "-ta•k; įtak [ks]"
+   ],
+   "editors_comment": "Mandan rąhú•re rą́h ‘ back ’ + hú•re ‘ bone ’; Crow dúula Hidatsa nú•ri *r(ah+h)uuri. Dakotan shows the same sequence of elements with an intervening -ka. Mandan ną́he shows lexical accent."
+  },
+  {
+   "id": 1144,
+   "gloss": "axe",
+   "proto_siouan_catawban": [
+    "*sį́pe"
+   ],
+   "proto_siouan": [
+    "*-sepe"
+   ],
+   "catawba": [
+    "sįpé [sp]",
+    "sępaʔ [swadesh]"
+   ],
+   "editors_comment": "Cf. ‘ sharp (1) ’. The Kanza/Kaw and Osage forms are compounds with *wą•hi ‘ blade, edged tool ’ q.v. The southeastern forms might well derive from *wą•h-sepi also. OVS *hs cluster accounts for some of the Ofo fh that Swanton wrote so frequently. Crow reflects earlier *wa•hsepi. Dakota †mazų́spe ‘ axe ’ contains máza ‘metal’ and ųspé. Dorsey (1896) commented in “Omaha dwellings, furniture”, etc. p.278. Omaha maⁿze-pe ‘sharp iron’ “But the Kansa have the ancient name, maⁿ´hispe, answering to the Dakota, waⁿhíspe, ‘sharp flint’”. Omaha -ppe could be ‘sharp’ as h is lost V_V; *ppahí > *ppaí > ppe when unstressed in a compound."
+  },
+  {
+   "id": 1150,
+   "gloss": "ask",
+   "proto_siouan_catawban": [
+    "*wų"
+   ],
+   "proto_siouan": [
+    "*wų́xE"
+   ],
+   "catawba": [
+    "mǫhare, mǫ [sp[15];ks]"
+   ],
+   "editors_comment": "This is one of the few examples of an apparent w-stem. Cf. ‘ lie, be lying, positional ’ for a similar w ~ r in Dakota, DH. Quapaw apparently preserves the original irregular conjugation; cf. Dakota. DH stress has been shifted. The sequence *w+u seems to be inherently unstable in Siouan, and the result is always dissimilation of either the vowel, to a, or the glide, to r (or its various reflexes). Crow and Hidatsa show rightward vowel exchange of inherited -u-. Mandan suggests vowel length, but this is not confirmed by any other language. The Crow / Hidatsa long spirant is unaccounted for. JEK suggests that w-stems may, in fact, simply be vowel-initial stems with an epenthetic glide. This could explain the variability of the glide. Note that vanishingly few Siouan verb roots are vowel-initial. W-stems have unusual conjugations. Here are some details for the present form: Lakota 1Act imų́ɣa; 2Act inų́ɣa (all dialects). Hoocąk 1Act hipą́x. Omaha-Ponca 1Act (wawe) mąɣe. Quapaw 1Act ímǫɣe; 2Act ížoɣe; 3Act plural ímaɣawe. In Kanza/Kaw ‘ ask ’ is conjugated as an r-stem; in Osage it is conjugated as both r- and í- stem In Biloxi háyiⁿ is conjugated, while naxĕ´ is invariant."
+  },
+  {
+   "id": 1152,
+   "gloss": "ashes (1)",
+   "catawba": [
+    "yáči"
+   ],
+   "editors_comment": "Cf. Yuchi yaše (GW). Catawba/Yuchi similarity may be due to borrowing, but the meaning is rather basic. Ofo should show aspiration in the accented syllable. The term is limited to the SE. Pre- Proto-Biloxi-Ofo could be either *ayú•si or *wa-yú•si, since both Biloxi and Ofo lose initial labial resonants."
+  },
+  {
+   "id": 1160,
+   "gloss": "armpit",
+   "proto_siouan_catawban": [
+    "*Roksi ~ *Rǫksi (?)"
+   ],
+   "proto_siouan": [
+    "*Roksí"
+   ],
+   "catawba": [
+    "hinų́ksu [fs]"
+   ],
+   "editors_comment": "Virtually all instances where Quapaw #do- is expected show #to-. This appears to be a regular sound change as there is only one exception to this in the entire Quapaw lexicon. Osage appears to show a similar change in progress with singular/plural listed differently (as h/d = ð/t ). Ofo fh once again appears to have a *C + s > hs > sh > fh antecedent. The final vowels of this set present a difficulty that has not been resolved. In DH a former compound of ‘ armpit ’ with *hu ‘ bone ’ is possible but not obviously justified. Vowel harmony of a sort is occasionally found in Kanza/Kaw, but -u# is pervasive here and is found even in Catawba. If this noun is like most body parts, it should have been inalienably possessed, i.e., had a prefixed *i-. The initial consonants of the Ofo and Biloxi forms are incompatible unless Proto-Siouan *R has these reflexes in the SE. Nor is nasalization in the SE accounted for in this set. Crow shows rightward vowel exchange and the addition of a final syllabic."
+  },
+  {
+   "id": 1176,
+   "gloss": "across > over, beyond, above",
+   "proto_siouan": [
+    "*ake"
+   ],
+   "catawba": [
+    "akę•- [ks[150]]",
+    "akę•- {in} akę•hire [ks[98]]",
+    "αkę́•-",
+    "αkę́•- {in} αkę́•rirɛ"
+   ],
+   "editors_comment": "Hidatsa ákipi ‘harnessed; a team horse’ is from aki- ‘across’ + pE ‘lying’. Hidatsa short a- is sure. Length in Crow and Mandan may be due to influence of a•ka. Cf. ‘ far, other, across ’ and ‘ demonstrative (2) ’ Osage and Quapaw have ákki- ‘across’, but the geminate shouldn’t match a plain stop in the other languages, so we can’t consider these cognate. Cf. ‘ teen formative ’."
+  },
+  {
+   "id": 1179,
+   "gloss": "ache",
+   "proto_siouan_catawban": [
+    "*-re"
+   ],
+   "proto_siouan": [
+    "*Ré-ʔE"
+   ],
+   "catawba": [
+    "warepa [ks]"
+   ],
+   "editors_comment": "Biloxi n before oral e typically represents an earlier sequence of n, r, R and a laryngeal articulation h. Cf. ‘ arise (2) > get up ’, ‘ standing, inanim. classifier ’, and ‘ apportative, + or - vertitive ’. Thus the Biloxi form suggests an earlier *r-he arising through syncope. In the cases just cited, the Ofo reflex of *rh would seem to be l, not t as here, suggesting an earlier form without the *he we reconstruct for Proto-Biloxi-Ofo. Ofo t can reflect either *r or *R. Ofo initial i- is unexplained. Proto-Biloxi-Ofo *h can reflect earlier *h or *ʔ. Biloxi -di is the common suffix *-re. Quapaw d reflects *R and Omaha-Ponca, Kanza/Kaw, and Osage n may perhaps also come from this source if n is the regular reflex of *R before a nasal vowel. Proto-Dhegiha shows fairly common loss of intervocalic ʔ without merger of the vowels. If Quapaw is cognate, it reflects metathesis of *R and *į prior to the nasalization of *R. Hoocąk t reflects Proto-Siouan *R, while Chiwere čʔ reflects Proto-Mississipi-Valley *n, *r, *R, *t preceding a glottal stop. In Lakota intervocalic glottal stop has been lost and replaced by y. Mandan ą cannot be explained from either *rį́-ʔE or *Ré. Proto-Crow-Hidatsa *areʔ could reflect an earlier *arʔE, *areʔE, or *areʔE since Proto-Crow-Hidatsa CʔV regularly becomes CVʔ, which then develops an echo vowel ( CVʔV ), whereupon Crow usually loses the intervocalic glottal stop; cf. ‘ speak, talk ’. In any event, Proto-Crow-Hidatsa initial a is unexplained. Proto-Crow-Hidatsa r can reflect either *r or *R. The Proto-Crow-Hidatsa form here may reflect *re plus *ʔE and an added a-, perhaps locative. Quapaw and Hoocąk clearly reflect *Re, while Omaha-Ponca, Kanza/Kaw, Osage, Chiwere, and Lakota reflect Proto-Mississipi-Valley *nį-ʔE. Hoocąk and Chiwere suggest long vowels in both alternative forms. Hoocąk length may stem from monosyllabic lengthening; Chiwere length is either unaccounted for or suggests an earlier monosyllabic root. Proto-Siouan length is not supported by Crow / Hidatsa, which would normally retain it. Accent placement in Mandan, Chiwere, Osage along with initial V present in Proto-Crow-Hidatsa, Quapaw and Ofo may suggest a Proto-Siouan initial syllable, but a Proto-Siouan monosyllable would be accented anyway. Nasalization may be secondary where it occurs throughout the family. Hoocąk, Quapaw, Biloxi / Ofo all suggest that the reconstruction should have no nasalization. Note that the only difference between the reconstructions *Ré-ʔE and *rį́-ʔE is the feature [+nasal]."
+  },
+  {
+   "id": 1188,
+   "gloss": "2nd singular possessor",
+   "proto_siouan_catawban": [
+    "*yi(•)-"
+   ],
+   "proto_siouan": [
+    "*yi•- ~ *yį•-"
+   ],
+   "catawba": [
+    "yi- [fs]",
+    "ya-",
+    "y-"
+   ],
+   "editors_comment": "Variable nasality in this and analogous other prefixes deserves further investigation. Siebert (1945) believed it related to noun classes."
+  },
+  {
+   "id": 1189,
+   "gloss": "2nd singular patient clitic",
+   "proto_siouan": [
+    "*yi• ~ *yį•"
+   ],
+   "catawba": [
+    "yV-"
+   ],
+   "editors_comment": "The *yi•- variant in MVS appears as a relic in Dakota čhi- ‘I/you’, q.v. So the Proto-Mississipi-Valley reconstruction here is an artifact of the decision to reconstruct the allomorphs separately. The fact that the patient pronominals do not undergo syncope suggests that their status as true prefixes in the proto-language is questionable; they show a more clitic-like behavior generally. Compare the behavior of the actor prefixes which undergo syncope regularly in certain environments. A thorough study of the variable nasality of these prefixes is needed. The nasality extends to all three persons and is found in virtually all subgroups. Siebert (1945) believed it related to particular noun classes in Catawba."
+  },
+  {
+   "id": 1191,
+   "gloss": "2nd singular actor, syncope product (allomorph)",
+   "proto_siouan": [
+    "*š-"
+   ],
+   "catawba": [
+    "č- [fs]"
+   ],
+   "editors_comment": "From Biloxi and Tutelo it appears that *y - may either obstruentize to *š- ~ *ž- or vocalize to *i-. The latter is more likely an analogical development from independent pronouns. 1st sg. actor prefixes in mi- in late (20th century) transcriptions of Tutelo suggest that this may be the case generally. Cf. independent forms in Tutelo. The reflex of Proto-Siouan *y- < **ya- ‘2act’ was probably *š- before stems beginning with *r-, *h-, *ʔ-, *w-, *p-, *t-, *k- in Proto-DH, then *š- > *ž- replacing root-initial *ʔ and *w-. It is, however, possible to start with *ž, as a more natural development of *y, and derive š. In Omaha-Ponca *š > h /__*r generally. *šr > *šn > hn in Omaha-Ponca and Kanza/Kaw. *šr can become št in Osage and Quapaw, and *št > *ht > tt in Quapaw. Second person prefix development in DH is a bit messy here but essentially regular."
+  },
+  {
+   "id": 1192,
+   "gloss": "2nd singular actor prefix",
+   "proto_siouan_catawban": [
+    "*ya(•), *ayá (?)"
+   ],
+   "proto_siouan": [
+    "*ya•-, *ya-, < *aya- (?)"
+   ],
+   "catawba": [
+    "ya-, yi- [fs]"
+   ],
+   "editors_comment": "There is consensus that the glide here was Proto-Siouan *y rather than *r, i.e., Proto-Siouan *ya(•)-, with *ra- developing only in MVS. The Dakota ‘I-you’ portmanteau contracts to a *y product, ( čhi- ), not an *r product ( *bli ). So there are relics of *y, even in MVS. Additionally, the obstruentized allomorphs, q.v., are all palatals also. Note the parallel metatheses in Biloxi and Crow / Hidatsa by which *ya > *ay / __-V. In Crow / Hidatsa, both first and second person pronouns metathesize before the locative prefixes. This suggests a (synchronic?) reanalysis of an older infixing formation. However, if Proto-Siouan or Proto-Siouan-Catawba were *ayá, the otherwise aberrant second person stress and length are explained."
+  },
+  {
+   "id": 1200,
+   "gloss": "1st plural (exclusive?)",
+   "proto_siouan_catawban": [
+    "*rų"
+   ],
+   "catawba": [
+    "-nǫ-, -nų-, do- [voorhis[4];ks]"
+   ],
+   "editors_comment": "Mandan and Catawba all have both oral and nasal allomorphs; Tutelo may have, but if so, it is unattested. The Catawba pronominal also forms the basis for independent 1pl pronouns (Voorhis, Rudes PC). The Tutelo form contrasts in this VP with another form in which -mi- replaces -nu- with an identical translation. The verb ‘to be a man/Indian’ is unique in its conjugation, and this Tutelo pronominal is a hapax legomenon."
+  }
+ ]
+}

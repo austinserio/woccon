@@ -1,0 +1,115 @@
+{
+  "id": "matthews1967",
+  "title": "Matthews and Red Thunder Cloud, Catawba Texts (IJAL 33, 1967)",
+  "source_description": "pages of a 1967 journal article (International Journal of American Linguistics) giving Catawba texts and grammar; each image is ONE COLUMN of a two-column page",
+  "layout_note": "Each strip is part of one column of a two-column journal page. Transcribe everything in the strip, English and Catawba alike, line by line. Catawba words appear in running English text, in lists, and in numbered texts with translations. Copy the running header, page number and footer if they are in the strip. Small capital letters (I, E, R, Y printed smaller than ordinary capitals, inside Catawba words) are separate sounds: write them with the small-capital characters in the table, never as ordinary capitals or lower case. If a few letters from the neighbouring column show at the left or right edge of the strip, ignore them: transcribe only the column the strip is centred on.",
+  "marks": [
+    [
+      "glottal stop: a small raised mark like a question mark without the dot",
+      "ʔ (U+0294; never an ordinary ? )"
+    ],
+    [
+      "PRIMARY stress: grave accent over a vowel",
+      "à è ì ò ù (also on ə ɔ: ə̀ ɔ̀)"
+    ],
+    [
+      "secondary stress: acute accent over a vowel",
+      "á é í ó ú"
+    ],
+    [
+      "long vowel: macron over a vowel",
+      "ā ē ī ō ū. An accent is often printed on top of the macron, touching it (kā́ni, hī́nę, hī̀yohá): look for the bar under every accent and write both"
+    ],
+    [
+      "nasal vowel: hook (ogonek) attached below the vowel",
+      "letter + U+0328, e.g. ą ę į ǫ ų ɔ̨. ǫ and ɔ̨ are both used and easy to confuse: ɔ̨ is open on the left (otɔ̨́ʔ, yagicɔ̨́ʔ), ǫ is a closed ring (káhǫwą, nɔmǫ́h)"
+    ],
+    [
+      "small capital I (lax vowel)",
+      "ɪ (U+026A)"
+    ],
+    [
+      "small capital E (lax vowel)",
+      "ᴇ (U+1D07)"
+    ],
+    [
+      "small capital R (voiceless r)",
+      "ʀ (U+0280)"
+    ],
+    [
+      "small capital Y (voiceless y)",
+      "ʏ (U+028F)"
+    ],
+    [
+      "upside-down e (schwa)",
+      "ə (U+0259, not ǝ U+01DD)"
+    ],
+    [
+      "open o",
+      "ɔ"
+    ],
+    [
+      "s with a háček",
+      "š"
+    ],
+    [
+      "eng (n with a tail)",
+      "ŋ"
+    ],
+    [
+      "parenthesized letters in the list of sounds",
+      "copy the parentheses as printed"
+    ]
+  ],
+  "folds": [
+    [
+      "ǝ",
+      "ə"
+    ],
+    [
+      "ɑ",
+      "a"
+    ],
+    [
+      "ı",
+      "i"
+    ],
+    [
+      "ȩ",
+      "ę"
+    ],
+    [
+      "a̧",
+      "ą"
+    ],
+    [
+      "i̧",
+      "į"
+    ],
+    [
+      "o̧",
+      "ǫ"
+    ],
+    [
+      "u̧",
+      "ų"
+    ]
+  ],
+  "apostrophe_class": "'’′´`‘",
+  "legacy_ocr_fixes": [],
+  "calibration": {
+    "min_key_exact": 0.95,
+    "min_double_read_agreement": 0.9,
+    "min_key_entries": 15
+  },
+  "symbol_key": {
+    "source": "Matthews 1967, pp. 8-9 (IJAL 33.1)",
+    "letters": "p, b, t, d, c, (j), k, g, ʔ, s, (š), (x), h, m, n, (ŋ), (w), w, (R), r, (Y), y, į, (I), i, ę, (E), e, ə, a, ą, ɔ, ɔ̨, o, ǫ, u, ų; parenthesized letters are rare and probably nonphonemic",
+    "c j": "palatal strident stops (Speck's tc)",
+    "x": "very lax and often voiced",
+    "small caps": "w, R, Y are voiceless counterparts of w, r, y; I, E (and e?) lax; the others tense",
+    "length": "indicated by a macron",
+    "stress": "primary = grave accent, secondary = acute accent, unstressed = no diacritic",
+    "ʔ": "glottal stop; appears after every accented short vowel in open syllables in Red Thunder Cloud's dialect"
+  }
+}

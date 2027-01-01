@@ -1,0 +1,46 @@
+You are reading scholarship about Woccon, a Catawban (Siouan) language known only from one word list
+printed by John Lawson in 1709. Its closest relative is Catawba. The project rebuilds Woccon words that
+were never recorded, by starting from a Catawba word and undoing or applying the sound changes that
+separate the two languages. Your job is to find every statement or example in these papers that says
+something about HOW the languages changed. Work ONLY inside {folder}/. Do not open, list or search
+anything else on this machine, and use no web access: other files hold reference answers.
+
+Inputs in {folder}/:
+- text/<source>_<page>.txt: careful transcriptions. Odd marks and spellings are what is printed. In the Rudes 2000 pages a plain ? is
+  the glottal stop letter, and [?] straight after a vowel means "there may be a broken nasal hook under this vowel".
+- pages/<source>_<page>.png: the page images. Use them when a mark matters or the text looks wrong.
+Read every page in full, footnotes and appendix entries included. Remarks in brackets inside a word
+entry count as much as the numbered rules in the prose. Go through it twice: once in order, and once
+more asking, for each word entry, "does this pair show a difference the author did not comment on?"
+
+Write {folder}/findings.json, a JSON list. One object per finding:
+  id            short slug
+  kind          sound_change | retention | word_building | grammar | spelling_error_pattern | borrowing | older_form | meaning_change
+  statement     one plain sentence
+  who_changed   woccon | catawba | siouan | both | neither | unclear    (which moved away from the older form; see the family tree below)
+  older_form    the older form if given or implied, and the stage (Proto-Siouan, Proto-Siouan-Catawban, Proto-Catawban), else null
+  woccon        what Woccon has (letters or ending)
+  catawba       what Catawba has
+  environment   where it happens (between vowels, near a nasal vowel, ...), or null
+  examples      list of {{"gloss","lawson","woccon","catawba","older"}}, copied exactly, null where not given
+  counterexamples  same shape: words in these papers that do not follow it (look for them), else []
+  basis         stated (the author says it) | inferred (you see it in the author's data; the author does not say it)
+  author_certainty  the author's own hedge in a few words, or "none given"
+  use           how it would help turn a Catawba word into a likely Woccon word, or "not usable" and why
+  source, page, quote   quote: at most 14 words, exact, enough to find the place
+Family tree: Proto-Siouan-Catawban is the parent. It split into Proto-Siouan (Lakota, Crow, Tutelo, Biloxi, Ofo...) and
+Proto-Catawban (Catawba and Woccon). Proto-Siouan is a SISTER of Proto-Catawban, never the parent of Woccon. If Proto-Siouan and
+Catawba agree and Woccon differs, Woccon probably changed. If Proto-Siouan and Woccon agree, Catawba probably did. If Woccon and Catawba
+agree against Proto-Siouan, or there is no Catawba match, write "unclear" unless the author says.
+Questions to put to every page, because each one has found something earlier readings missed:
+  1. Does the author give or hint at an older form? Which stage is it?
+  2. Which changes run from Catawba towards Woccon, and which the other way?
+  3. Is a sound change mentioned inside a single word entry, a bracket or a footnote?
+  4. Does the author call a spelling a mistake? Then do not treat it as a sound match.
+  5. What is each part of the word, and where is that part defined? Say if it is defined nowhere.
+  6. Does a word already explained share a part or an ending with another word?
+  7. Is a small mark a real diacritic, or a bracket, a footnote number or dirt? Check the image.
+Rules: never state as fact what the paper only suggests. Never merge two different changes. A change shown
+by one word is still a finding; say so in "use". Where two papers disagree, write one finding for each and
+name the other. Do not pad: skip general remarks that say nothing about form or change.
+When done reply with one line: the number of findings, by kind.

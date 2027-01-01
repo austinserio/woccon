@@ -1,0 +1,352 @@
+{
+  "language_name": "Woccon",
+  "language_family": "Eastern Siouan (Coastal Catawban)",
+  "historical_location": "North Carolina coastal plain (lower Neuse River), between Neuse River and Contentnea Creek",
+  "documentation_source": "John Lawson's word list (1709), containing 143 attested words",
+  "historical_context": {
+    "tribe_information": "Woccon tribe first documented in 1701 by John Lawson",
+    "population": "Estimated 500-600 individuals in early 1700s",
+    "location": "About two leagues east of the southern villages of the Tuscarora tribe, near present-day Goldsboro/Snow Hill (Wayne/Greene County)",
+    "fate": "Last mentioned in 1712 treaty; likely absorbed by Tuscarora following the Tuscarora wars of 1711-1713"
+  },
+  "phonology": {
+    "vocalic_phonemes": {
+      "short_oral_vowels": ["i", "e", "a", "u"],
+      "long_oral_vowels": ["i·", "e·", "a·", "u·"],
+      "nasal_vowels": ["į", "ę", "ą", "ų"]
+    },
+    "consonantal_phonemes": [
+      {"grapheme": "p", "features": "bilabial stop"},
+      {"grapheme": "t", "features": "alveolar stop"},
+      {"grapheme": "k", "features": "velar stop"},
+      {"grapheme": "ʔ", "features": "glottal stop", "note": "assumed from Catawba; Lawson's spelling does not show it (Rudes 2000:231)"},
+      {"grapheme": "č", "features": "palatal affricate", "note": "represented as 'č' in linguistic notation"},
+      {"grapheme": "s", "features": "alveolar fricative"},
+      {"grapheme": "h", "features": "glottal fricative"},
+      {"grapheme": "m", "features": "bilabial nasal"},
+      {"grapheme": "n", "features": "alveolar nasal"},
+      {"grapheme": "r", "features": "liquid", "note": "defective in Catawba, cannot occur word-initially"},
+      {"grapheme": "w", "features": "labial-velar approximant"},
+      {"grapheme": "y", "features": "palatal approximant"}
+    ],
+    "phonological_processes": [
+      {
+        "process": "nasalization",
+        "description": "Woccon usually has a long oral vowel where Catawba has a nasal vowel (Rudes 2000:230)",
+        "examples": [
+          {"Woccon": "iktá·ʔ", "Catawba": "iktą́re·", "gloss": "bread"},
+          {"Woccon": "tá·si", "Catawba": "tą́si", "gloss": "dog"}
+        ]
+      },
+      {
+        "process": "nasalization (the other way)",
+        "description": "In a few words Woccon has a nasal vowel where Catawba has a long oral vowel (Rudes 2000:231)",
+        "examples": [
+          {"Woccon": "á·hąʔ", "Catawba": "á·ha·ʔ", "gloss": "goose"},
+          {"Woccon": "į́pą", "Catawba": "į́pa·", "gloss": "tobacco"}
+        ]
+      },
+      {
+        "process": "r to n near a nasal vowel",
+        "description": "In Woccon 'four' the r's became n's because of the nasal vowel in the middle of the word, so Lawson wrote Punnum-punne for older párąpari (Rudes 2000, item 18). One word shows it; 'two' (Num-perre) keeps its r, so it is possible, not automatic",
+        "examples": [
+          {"Woccon": "Punnum-punne (párąpari)", "Catawba": "párapari", "gloss": "four"}
+        ]
+      },
+      {
+        "process": "denasalization",
+        "description": "Many instances of m and n before oral vowels became b and d in Catawba but not in Woccon (Rudes 2000:231)",
+        "examples": [
+          {"Woccon": "nápusa·", "Catawba": "dábusa·", "gloss": "eight"}
+        ]
+      },
+      {
+        "process": "voicing between vowels (Catawba only)",
+        "description": "An older t became d between vowels in Catawba. Woccon keeps the t (Rudes 2000:234)",
+        "examples": [
+          {"Woccon": "kú·wate·", "Catawba": "kú·wade·", "gloss": "come along!"}
+        ]
+      }
+    ],
+    "sound_correspondences": {
+      "Woccon_to_Catawba": [
+        {"Woccon": "p", "Catawba": "p"},
+        {"Woccon": "t", "Catawba": "t"},
+        {"Woccon": "k", "Catawba": "k"},
+        {"Woccon": "č", "Catawba": "č"},
+        {"Woccon": "s", "Catawba": "s"},
+        {"Woccon": "sy", "Catawba": "š", "note": "Tentative. Rudes 2000:231: Lawson gives no evidence of š in Woccon; Catawba š derives in some cases from an underlying |sy| cluster, in others is an archaic retention from Proto-Siouan-Catawban."},
+        {"Woccon": "h", "Catawba": "h"},
+        {"Woccon": "m", "Catawba": "m", "note": "In Catawba, m often became b before oral vowels (Rudes 2000:231)"},
+        {"Woccon": "n", "Catawba": "n", "note": "In Catawba, n often became d before oral vowels"},
+        {"Woccon": "n", "Catawba": "r", "note": "From 'four' only (Punnum-punne), where r became n near a nasal vowel (Rudes 2000, item 18)"},
+        {"Woccon": "r", "Catawba": "n", "note": "In some words. Woccon keeps an initial r that Catawba changed to n before nasal vowels (Rudes 2000:231)"},
+        {"Woccon": "r", "Catawba": "r", "note": "In Catawba, initial r appears as d before oral vowels and n before nasal vowels"},
+        {"Woccon": "w", "Catawba": "w"},
+        {"Woccon": "y", "Catawba": "y"},
+        {"Woccon": "m", "Catawba": "mn", "note": "A hint, not a rule: one known word, Nam-mee 'three' beside Catawba ná·mina"},
+        {"Woccon": "a·", "Catawba": "į", "note": "Occasional: 'Indians' yá·ye beside yį́ye, 'potato' wá·ti beside wį́ti 'root' (Rudes 2000:239)"}
+      ]
+    }
+  },
+  "morphology": {
+    "lexical_morphology": {
+      "simple_words": {
+        "description": "Words composed of a single morpheme",
+        "examples": [
+          {"word": "kus", "gloss": "corn"},
+          {"word": "suk", "gloss": "house"}
+        ]
+      },
+      "complex_words": {
+        "description": "Words composed of two or more morphemes",
+        "examples": [
+          {"word": "yéhu·", "gloss": "wind", "components": "ye (air) + hu· (come)"}
+        ]
+      }
+    },
+    "common_roots": [
+      {
+        "root": "ya-",
+        "meaning": "water, fluid, natural element",
+        "derivatives": [
+          {"form": "yawowa", "gloss": "rain"},
+          {"form": "yéhiya·", "gloss": "water"}
+        ]
+      },
+      {
+        "root": "roo-",
+        "meaning": "opening piece on words for made things",
+        "derivatives": [
+          {"form": "roo-iune", "gloss": "blankets"},
+          {"form": "rooe-pu", "gloss": "hoe"}
+        ]
+      }
+    ],
+    "reduplication": {
+      "description": "Repetition of all or part of a root to signal frequency or intensity",
+      "examples": [
+        {
+          "word": "sapí pé·ʔpe·ʔ",
+          "gloss": "mat",
+          "derivation": "From sapí (on top) and the root pe·ʔ (step), repeated to show frequency"
+        },
+        {
+          "word": "ʔyápʔyap í·suwą",
+          "gloss": "rundlet",
+          "derivation": "From ʔyap (tree), repeated to show intensity, and í·suwą (river)"
+        }
+      ]
+    },
+    "number_system": {
+      "type": "subtractive for seven and eight",
+      "description": "Numbers show internal structure with identifiable roots",
+      "numerals": [
+        {"value": 1, "form": "Tonne", "woccon": "tų", "catawba": "tų", "note": "the Catawba word means 'little'"},
+        {"value": 2, "form": "Num-perre", "woccon": "ną́pari", "catawba": "ną́pari"},
+        {"value": 3, "form": "Nam-mee", "woccon": "ná·mi", "catawba": "ná·mina"},
+        {"value": 4, "form": "Punnum-punne", "woccon": "párąpari", "catawba": "párapari", "note": "the r's became n's near the nasal vowel"},
+        {"value": 5, "form": "Webtau"},
+        {"value": 6, "form": "Is-sto"},
+        {"value": 7, "form": "Nommis-sau", "woccon": "ná·misa·", "note": "built on 'three'"},
+        {"value": 8, "form": "Nupsau", "woccon": "nápusa·", "catawba": "dábusa·", "note": "built on 'two': ten lacking two"},
+        {"value": 9, "form": "Weihere", "woccon": "waʔčá·re·", "catawba": "wą́ʔča·", "note": "literally 'there are nine'"},
+        {"value": 10, "form": "Soone", "woccon": "są", "note": "the 'ten' piece in 'Soone noponne' and 'Soone nomme'"},
+        {"value": 11, "form": "Tonne hauk sea", "woccon": "tų há·ksa·ʔ", "catawba": "dapiné há·ksa·ʔ", "note": "Lawson's list prints 'pea', a copying mistake for 'sea'"},
+        {"value": 11, "form": "Soone noponne", "woccon": "są napiné", "structure": "ten + one", "note": "Lawson's list gives ten; Carter and Rudes read eleven"},
+        {"value": 13, "form": "Soone nomme", "woccon": "są ná·mi", "structure": "ten + three", "note": "Lawson's list gives twelve; Carter and Rudes read thirteen"}
+      ],
+      "note": "Seven and eight are counted back from ten, 'ten lacking three' and 'ten lacking two' (Rudes 1985). Lawson did not mix them up"
+    },
+    "affixes": {
+      "prefixes": [],
+      "suffixes": [
+        {
+          "form": "-re",
+          "function": "independent/indicative mode marker",
+          "examples": ["kuwá·re· (he kills it)", "waʔčá·re· (there are nine)"],
+          "type": "modal"
+        }
+      ]
+    },
+    "inflectional_morphology": {
+      "modes": [
+        {
+          "name": "independent",
+          "marker": "-re",
+          "description": "Indicates statements or facts",
+          "examples": [
+            {"form": "kuwá·re·", "gloss": "he kills it"},
+            {"form": "waʔčá·re·", "gloss": "there are nine"}
+          ]
+        },
+        {
+          "name": "participial",
+          "marker": "-(a)ʔ",
+          "description": "Used as ending on verbs in compound verbal construction or as nominalizer",
+          "examples": [
+            {"form": "iktá·ʔ", "gloss": "bread (from the verb 'bake')"},
+            {"form": "waráphaʔ", "gloss": "one's fever"}
+          ]
+        },
+        {
+          "name": "imperative",
+          "marker": "-te·",
+          "description": "Used to form commands. The matching Catawba ending is -de·",
+          "examples": [
+            {"form": "ni ku·ʔrá·te·", "gloss": "give me something to eat"},
+            {"form": "kú·wate·", "gloss": "come along!"}
+          ]
+        },
+        {
+          "name": "interrogative",
+          "marker": "-ne",
+          "description": "Used to form questions",
+          "examples": [
+            {"form": "katé·ne", "gloss": "is that all?"}
+          ]
+        }
+      ],
+      "possession": {
+        "description": "Inalienably possessed nouns mark possessor with prefix; alienably possessed nouns mark possessor with suffix",
+        "examples": [
+          {
+            "word": "ruísap píswaʔ",
+            "gloss": "stockings",
+            "possession": "alienable",
+            "possessive_form": "píswaʔ",
+            "possessive_gloss": "skin with the third person possessive suffix -waʔ",
+            "lawson": "Rooesoo possoo",
+            "catawba": "ísap 'leggings, trousers' + pis 'skin' + -waʔ",
+            "source": "Rudes 2000:232, 234"
+          }
+        ]
+      },
+      "pronominal_marking": {
+        "description": "Pronominal objects marked by proclitics, with third person singular objects unmarked",
+        "examples": [
+          {
+            "form": "ni ku·ʔrá·te·",
+            "gloss": "give me something to eat",
+            "analysis": "first singular object + give-participial-eat-imperative"
+          }
+        ]
+      }
+    },
+    "noun_composition": {
+      "patterns": [
+        {"structure": "Noun + Noun", "example": "Yau-hauk", "meaning": "snake"},
+        {"structure": "Root + Descriptive", "example": "Wattapi untakeer", "meaning": "star"}
+      ]
+    },
+    "compounding": {
+      "patterns": [
+        {
+          "example": "roo-iune",
+          "meaning": "blankets",
+          "components": ["roo- (opening piece on made things)", "-iune (blanket; Catawba nú·ne·ʔ)"]
+        },
+        {
+          "example": "yauh-he",
+          "meaning": "Indians",
+          "components": "means 'person-genuine', like Catawba yį́ye"
+        },
+        {
+          "example": "Yopoonitsa",
+          "meaning": "box",
+          "components": "ʔyap (tree) + a piece nobody has identified"
+        },
+        {
+          "example": "Tooseawau",
+          "meaning": "kettle",
+          "components": "itús (pot) + yehíya· (water)"
+        }
+      ]
+    }
+  },
+  "numeral_patterns": [
+    {
+      "name": "teens",
+      "description": "Soone (ten) comes first, then the smaller number, in 'Soone noponne' and 'Soone nomme' (Rudes 2000:239, 241)"
+    }
+  ],
+  "lexical_semantics": {
+    "semantic_domains": {
+      "water_terms": {
+        "root": "ya-",
+        "derivatives": [
+          {"form": "yawowa", "meaning": "rain"},
+          {"form": "yéhiya·", "meaning": "water"},
+          {"form": "Yacunne", "meaning": "fish", "note": "first part probably 'fish', Catawba yi· (Rudes 2000:241); Carter 1980 thought it might be 'water'"}
+        ]
+      },
+      "wood_terms": {
+        "root": "yap/yop",
+        "derivatives": [
+          {"form": "Yonne", "meaning": "wood"},
+          {"form": "Yopoonitsa", "meaning": "box"}
+        ]
+      },
+      "made_item_terms": {
+        "root": "roo-",
+        "derivatives": [
+          {"form": "roo-iune", "meaning": "blankets"},
+          {"form": "rooe-pu", "meaning": "hoe"}
+        ]
+      }
+    },
+    "relic_forms": [
+      {"form": "Yau", "meaning": "fire", "note": "This appears to be a relic form in Catawba, where the usual root for fire is [ipi?]"},
+      {"form": "Yonne", "meaning": "wood", "note": "This appears to be a relic form in Catawba, a compound of [yana] tree and [pis] skin"}
+    ]
+  },
+  "syntax": {
+    "word_order": {
+      "head_modifier": "Head noun followed by modifier (Object-Verb syntax)",
+      "examples": [
+        {
+          "phrase": "į́ti tirú·",
+          "gloss": "boulder",
+          "analysis": "stone + big",
+          "lawson": "Itte teraugh 'Hard or heavy'",
+          "catawba": "į́ti tirú· 'big stone, boulder'",
+          "source": "Rudes 2000:232"
+        }
+      ],
+      "note": "Limited syntactic information available due to nature of word list documentation"
+    }
+  },
+  "lexicon": {
+    "core_vocabulary": [
+      {"Woccon": "tauh-he", "meaning": "dog", "Catawba": "tasi", "Proto-Siouan": "*šųke"},
+      {"Woccon": "yauh", "meaning": "path", "Catawba": "yq"},
+      {"Woccon": "yau", "meaning": "fire", "Catawba": "yamu"},
+      {"Woccon": "kus", "meaning": "corn", "Catawba": "kus/kusi"},
+      {"Woccon": "yicau", "meaning": "old woman", "Catawba": "ya (woman), yamusi (old woman)"},
+      {"Woccon": "wawawa", "meaning": "snow", "Catawba": "wa?/wa?wo"}
+    ],
+    "cross_family_cognates": [
+      {"Woccon": "wattapi untakeer", "meaning": "star", "Proto-North-Caddoan": "*hu-piri"},
+      {"Woccon": "wawawa", "meaning": "snow", "Proto-Siouan": "*wa"}
+    ]
+  },
+  "dialects": {
+    "relation_to_catawba": {
+      "classification": "Part of Coastal Catawban language family",
+      "dialectal_features": "Woccon maintained certain archaic features not preserved in Catawba",
+      "note": "Woccon was spoken on the eastern edge of the territory while Catawba was spoken at the southwestern edge"
+    },
+    "relation_to_catawba_simple": "Distant relative in Eastern Siouan subfamily",
+    "note": "Woccon and Catawba show considerable divergence despite genetic relationship"
+  },
+  "training_considerations": {
+    "data_limitations": "Only 143 items in Lawson's word list",
+    "orthographic_variation": "Original transcription from 1709 with potential spelling inconsistencies",
+    "potential_errors": "Some numerals may have been confused or transposed in original documentation",
+    "reconstruction_approaches": [
+      "Leverage Catawba cognates where available",
+      "Use Proto-Siouan reconstructions for missing items",
+      "Consider sound correspondences with other Siouan languages"
+    ]
+  }
+}

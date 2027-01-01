@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>__TITLE__</title>
+<meta name="claude:search" content="__SEARCH__">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gentium+Plus:ital,wght@0,400;0,700&family=Figtree:wght@400;600;700&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#11131b);--ink:light-dark(#14161d,#eceef6);--mute:light-dark(#555b6e,#a6adc4);--line:light-dark(#d5d9e6,#343a50);--soft:light-dark(#eef1fd,#1b2033);--blue:light-dark(#1b3fd1,#8ea4ff);--on:light-dark(#fff,#0d1020);--warn:light-dark(#b3261e,#ff9d94)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Figtree,system-ui,sans-serif;overflow-x:clip}
+.w{max-width:1080px;margin:auto;padding-inline:max(16px,4vw)}
+header{background:#1b3fd1;color:#fff;padding-block:30px 26px}
+h1{font:700 clamp(30px,6vw,46px)/1.05 "Gentium Plus",Georgia,serif;margin:0 0 10px}
+header p{margin:0;max-width:62ch;font-size:17px}
+#bar{position:sticky;top:0;z-index:2;background:var(--bg);border-bottom:1px solid var(--line);padding-block:10px}
+#bar .w{display:flex;gap:14px;align-items:center;flex-wrap:wrap}
+#track{flex:1 1 120px;height:8px;border-radius:4px;background:var(--soft);overflow:hidden}#track i{display:block;height:100%;width:0;background:var(--blue)}
+#save{font-size:14px;color:var(--mute)}
+h2{font:700 clamp(24px,4.5vw,32px)/1.15 "Gentium Plus",Georgia,serif;margin:44px 0 6px}
+.tip{max-width:66ch;margin:0 0 18px;color:var(--mute)}.tip b{color:var(--ink);font-family:"Gentium Plus",serif;font-size:1.15em}
+.ref{display:flex;flex-wrap:wrap;gap:12px;margin:0 0 18px}.ref figure{margin:0}.ref figcaption,.src{font-size:14px;color:var(--mute)}
+.pr{background:#fff;border-radius:6px;display:block;max-width:100%}
+.ref img{height:58px;width:auto;border:1px solid var(--line)}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,430px),1fr));gap:18px}
+.c{border:1px solid var(--line);border-radius:12px;padding:14px;display:grid;gap:10px;align-content:start}
+.c.d{border-color:var(--blue)}
+.c>.im{background:#fff;border-radius:6px;padding:8px;height:112px;display:flex;align-items:center;justify-content:center}
+.im img{max-width:100%;max-height:96px;object-fit:contain;display:block}
+.op{display:grid;gap:8px}
+button,input{font:inherit;color:inherit}
+button{min-height:48px;border:1px solid var(--line);border-radius:8px;background:var(--bg);cursor:pointer;padding:6px 14px}
+button:hover{border-color:var(--blue)}:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+.op button{font:26px/1.3 "Gentium Plus","Charis SIL",Georgia,serif;text-align:center;overflow-wrap:anywhere}
+.op b{color:var(--blue);font-weight:700}
+.op button[aria-pressed=true]{background:var(--blue);color:var(--on);border-color:var(--blue)}.op [aria-pressed=true] b{color:inherit;text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:7px}
+.op .no{font:16px/1.3 Figtree,sans-serif}
+input{width:100%;min-height:46px;border:1px solid var(--line);border-radius:8px;background:var(--bg);padding:6px 12px;font-family:"Gentium Plus",serif;font-size:18px}
+details{font-size:14px;color:var(--mute)}summary{cursor:pointer;min-height:32px;padding-top:4px}details img{margin-top:6px;width:100%;height:auto}
+.g{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:12px}
+.s{display:grid;gap:6px;border:1px solid var(--line);border-radius:10px;padding:10px;align-content:start}
+.s .im{background:#fff;border-radius:6px;height:76px;padding:6px;display:flex;align-items:center;justify-content:center}.s .im img{max-height:62px}
+.s .r{display:flex;justify-content:space-between;align-items:center;gap:8px}.s .r span{font:22px/1.3 "Gentium Plus",serif;overflow-wrap:anywhere}
+.s .r button{flex:none;font-size:14px;min-height:44px}.s.x{border-color:var(--warn)}.s.x .r button{background:var(--warn);color:var(--bg);border-color:var(--warn)}
+.all{margin:14px 0 0;width:100%;font-weight:600}.all[aria-pressed=true]{background:var(--blue);color:var(--on)}
+.cards.r{grid-template-columns:minmax(0,1fr)}
+.c.r{padding:18px;gap:14px}.c.r h3{margin:0;font-size:20px;line-height:1.3}.c.r .why{margin:4px 0 0;max-width:70ch}
+.ps{display:flex;flex-wrap:wrap;gap:14px;align-items:flex-start}.ps figure{margin:0;max-width:100%}.ps figure>div{overflow-x:auto;background:#fff;border:1px solid var(--line);border-radius:6px;padding:10px}
+.ps .pr{height:auto;max-width:100%;border-radius:0}.ps figcaption{font-size:14px;color:var(--mute);margin-top:4px}.sw{display:none}
+.c.r .op{grid-template-columns:repeat(auto-fit,minmax(min(100%,380px),1fr))}.c.r .op .no,.c.r .op input,.c.r .op details{grid-column:1/-1}
+.c.r .op button:not(.no){font:19px/1.45 "Gentium Plus","Charis SIL",Georgia,serif;text-align:left;padding:10px 14px;display:flex;flex-direction:column;justify-content:flex-start}
+.op small{display:block;font:600 14px/1.5 Figtree,sans-serif;color:var(--mute)}.op [aria-pressed=true] small{color:inherit}.c.r .op [aria-pressed=true] b{text-underline-offset:4px}
+.c.r details p{margin:6px 0;font-family:"Gentium Plus",serif;font-size:16px;overflow-wrap:anywhere;max-width:80ch}
+@media(max-width:640px){.c.r{padding:14px}.ps .wide .pr{max-width:none;width:700px}.wide .sw{display:inline}}
+h3{margin:26px 0 10px;font-size:18px}
+footer{margin-top:52px;background:var(--soft);padding-block:26px 40px}footer p{max-width:62ch}
+#copy{background:var(--blue);color:var(--on);border-color:var(--blue);font-weight:600}
+[hidden]{display:none!important}
+</style></head><body>
+<header><div class="w"><h1 id="h"></h1><p id="in"></p></div></header>
+<div id="bar"><div class="w"><strong id="count"></strong><div id="track"><i></i></div><span id="save" role="status">Connecting…</span></div></div>
+<main class="w" id="m"></main>
+<footer><div class="w"><h2 style="margin-top:0">When you're done</h2><p>Your taps save as you go, so you can stop and come back. Tell Claude you've finished, and it will read them from here. If saving isn't working, copy your answers and paste them into the chat.</p><button id="copy">Copy my answers</button></div></footer>
+<script src="images.js"></script>
+<script>
+{
+const P=f=>`data:image/${f.endsWith("png")?"png":"jpeg"};base64,${window.IMG?.[f]||""}`;
+const I=__ITEMS__;
+const G=__PAGE__, Q=G.questions, S=G.scan?G.scan.groups:[];
+const esc=s=>String(s).replace(/[&<>"']/g,c=>"&#"+c.charCodeAt()+";"), $=i=>document.getElementById(i);
+const asked=Q.flatMap(q=>q.items), KEY=G.key; let A={}, db=null; const ver={};
+try{A=JSON.parse(localStorage.getItem(KEY))||{}}catch{}
+const pic=id=>`<div class="im" style="background:${I[id].bg}"><img src="${P(id+".png")}" width="${I[id].w}" height="${I[id].h}" alt="The word as printed"></div>`;
+const card=id=>{const x=I[id];return `<article class="c" id="c-${id}">${pic(id)}<div class="op">${x.o.map((o,i)=>`<button data-id="${id}" data-i="${i}" aria-pressed="false" aria-label="${esc(x.t[i])}">${o.map(([c,d])=>d?`<b>${esc(c)}</b>`:esc(c)).join("")}</button>`).join("")}<button class="no" data-id="${id}" data-i="none" aria-pressed="false">Neither, or not sure</button><input id="n-${id}" data-n="${id}" hidden placeholder="What do you see? (optional)" aria-label="What do you see?"></div><details><summary>See it on the page${x.p?` (scan page ${x.p})`:""}</summary><img class="pr" src="${P(id+"_line.jpg")}" width="${x.lw}" height="${x.lh}" alt="The word in its printed lines"></details></article>`};
+const rule=id=>{const x=I[id];return `<article class="c r" id="c-${id}"><div class="hd"><h3>${esc(x.title)}</h3><p class="why">${esc(x.why)}</p></div><div class="ps">${x.pr.map(([f,w,h,c,s])=>`<figure${s>700?' class="wide"':""}><div><img class="pr" src="${P(f)}" width="${s}" height="${Math.round(h*s/w)}" alt="The printed passage"></div><figcaption>${esc(c)}<span class="sw"> (swipe the picture sideways)</span></figcaption></figure>`).join("")}</div><div class="op">${x.o.map(([l,t],i)=>`<button data-id="${id}" data-i="${i}" aria-pressed="false"><small>${esc(l)}</small><span>${t.map(([c,d])=>d?`<b>${esc(c)}</b>`:esc(c)).join("")}</span></button>`).join("")}<button class="no" data-id="${id}" data-i="none" aria-pressed="false">Neither, or not sure</button><input id="n-${id}" data-n="${id}" placeholder="Add a note (optional)" aria-label="Note">${x.full.length?`<details><summary>What is stored now, in full</summary>${x.full.map(f=>`<p>${esc(f)}</p>`).join("")}</details>`:""}</div></article>`};
+$("m").innerHTML=Q.map(q=>`<section><h2>${esc(q.title)}</h2><p class="tip">${esc(q.tip)}</p>${q.refs?`<div class="ref">${q.refs.map(([i,t])=>`<figure><img class="pr" src="${P(i+".png")}" alt=""><figcaption>${esc(t)}</figcaption></figure>`).join("")}</div>`:""}<div class="cards${q.items.some(i=>I[i].r)?" r":""}">${q.items.map(i=>I[i].r?rule(i):card(i)).join("")}</div></section>`).join("")+
+(G.scan?`<section><h2>${esc(G.scan.title)}</h2><p class="tip">${esc(G.scan.tip)}</p>${S.map(g=>`<h3>${esc(g.title)}</h3><div class="g">${g.items.map(id=>`<div class="s" id="c-${id}">${pic(id)}<div class="r"><span>${esc(I[id].t[0])}</span><button data-w="${id}" aria-pressed="false">Wrong</button></div><input id="n-${id}" data-n="${id}" hidden placeholder="What's different? (optional)" aria-label="What's different?"></div>`).join("")}</div><button class="all" data-all="${g.key}" aria-pressed="false">I've looked at all ${g.items.length}: the rest match</button>`).join("")}</section>`:"");
+$("h").textContent=G.heading;$("in").textContent=G.intro;
+const say=t=>$("save").textContent=t;
+function paint(){
+ for(const b of document.querySelectorAll("[data-i]")){const a=A[b.dataset.id];b.setAttribute("aria-pressed",!!a&&String(a.pick)==b.dataset.i)}
+ for(const id of asked){$("c-"+id).classList.toggle("d",!!A[id]&&A[id].pick!=null)}
+ for(const b of document.querySelectorAll("[data-w]")){const on=!!A[b.dataset.w]?.wrong;b.setAttribute("aria-pressed",on);$("c-"+b.dataset.w).classList.toggle("x",on)}
+ for(const n of document.querySelectorAll("[data-n]")){const a=A[n.dataset.n];n.hidden=!I[n.dataset.n].r&&!(a&&(a.pick=="none"||a.wrong));if(n!==document.activeElement)n.value=a?.note||""}
+ for(const b of document.querySelectorAll("[data-all]"))b.setAttribute("aria-pressed",!!A["all-"+b.dataset.all]?.seen);
+ const n=asked.filter(i=>A[i]&&A[i].pick!=null).length;$("count").textContent=`${n} of ${asked.length}`;$("track").firstElementChild.style.width=100*n/asked.length+"%";
+}
+const busy={},dirty={};
+async function push(id){if(!db)return;if(busy[id]){dirty[id]=1;return}busy[id]=1;say("Saving…");
+ try{do{dirty[id]=0;await db.doc("answers/"+id).set(A[id])}while(dirty[id]);say("Saved")}catch{say("Not saved. Use Copy my answers below.")}busy[id]=0}
+function put(id,ch){A[id]={...A[id],...ch,at:Date.now()};try{localStorage.setItem(KEY,JSON.stringify(A))}catch{}paint();push(id)}
+$("m").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;const d=b.dataset;
+ if(d.i!=null){const same=A[d.id]&&String(A[d.id].pick)==d.i, i=d.i=="none"?"none":+d.i;put(d.id,same?{pick:null,form:null}:{pick:i,form:i=="none"?null:I[d.id].t[i]})}
+ else if(d.w)put(d.w,{wrong:!A[d.w]?.wrong});else if(d.all)put("all-"+d.all,{seen:!A["all-"+d.all]?.seen})});
+const tm={};$("m").addEventListener("input",e=>{const id=e.target.dataset.n;if(!id)return;clearTimeout(tm[id]);const v=e.target.value;tm[id]=setTimeout(()=>put(id,{note:v}),500)});
+$("copy").onclick=async()=>{const t=Object.entries(A).map(([k,a])=>`${k}: ${a.form||(a.pick=="none"?"neither/not sure":a.wrong?"WRONG":a.seen?"rest match":"-")}${a.note?" | "+a.note:""}`).join("\n")||"No answers yet";
+ try{await navigator.clipboard.writeText(t);$("copy").textContent="Copied"}catch{const x=document.createElement("textarea");x.value=t;x.rows=8;x.style.width="100%";$("copy").after(x);x.select()}};
+paint();
+(async()=>{let r=null;try{r=await window.claude?.use?.("db")}catch{}
+ if(!r){say("Saved on this device only");return}
+ try{const s=await r.collection("answers").get();db=r;const seen={};for(const d of s.docs){const v=d.data();seen[d.id]=1;if(!A[d.id]||(v.at||0)>(A[d.id].at||0))A[d.id]={...v};else if((A[d.id].at||0)>(v.at||0))push(d.id)}
+  for(const k in A)if(!seen[k])push(k);say("Saves as you go");paint()}catch{say("Saved on this device only")}})();
+}
+</script></body></html>

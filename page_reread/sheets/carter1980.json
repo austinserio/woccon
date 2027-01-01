@@ -1,0 +1,20 @@
+{
+  "id": "carter1980",
+  "title": "Carter, The Woccon Language of North Carolina (IJAL 46, 1980)",
+  "source_description": "pages of a linguistics journal article printed in two columns, one column per strip",
+  "layout_note": "Numbered comparative entries: W, Lawson's Woccon spelling, English meaning in italics; C, the Catawba word in roman type, its meaning in italics. Catawba words carry small marks. Put _underscores_ around italic words. Transcribe tables row by row with | between columns. Footnotes are in smaller type.",
+  "marks": [
+    ["raised glottal stop (a small question mark without a dot, raised)", "ʔ"],
+    ["raised dot (length)", "·"],
+    ["colon-like length mark", ":"],
+    ["hook (ogonek) attached below a vowel (nasal vowel)", "letter + U+0328, e.g. ą ę į ǫ ų"],
+    ["upside-down e", "ə"],
+    ["c, s or z with a háček", "č š ž"],
+    ["acute accent over a vowel", "á"],
+    ["raised footnote number", "^ + the number, e.g. ^15"]
+  ],
+  "folds": [["ǝ", "ə"], ["ı", "i"], ["ˀ", "ʔ"], ["ȩ", "ę"], ["a̧", "ą"], ["i̧", "į"], ["u̧", "ų"]],
+  "apostrophe_class": "'’",
+  "legacy_ocr_fixes": [],
+  "calibration": {"min_key_exact": 0.95, "min_double_read_agreement": 0.90, "min_key_entries": 15}
+}

@@ -1,0 +1,46 @@
+These are photographs of pages from a handwritten Catawba dictionary, compiled in the 1980s and 1990s from the notes of earlier collectors. One image is one page.
+Usually the English is on the left, the Catawba form in the middle, and on the right a respelling for English readers with the stressed part in CAPITALS.
+Little brackets under a word name the meaning of its parts.
+
+Write down EVERYTHING on the page, from top to bottom, one line for each thing, starting with one of these labels:
+HEAD    text                              the underlined heading and whatever stands beside it (page II, explanations)
+SRC     text                              a collector and date, as written: Gatschet, December 1881
+FORM    English | Catawba | respelling    one line for each Catawba form. Leave a column empty if nothing stands there; when several forms follow one English
+                                          meaning, write the English only at the first. Both bars are always written: FORM | hi·tɑk | heetuhk
+PARTS   piece = MEANING; piece = MEANING  the brackets under (or over) the form just before: the letters each bracket covers with their marks, and its label
+SEE     text                              the boxed cross-reference (compare: ...)
+WOCCON  text                              anything about the Woccon language
+NOTE    text                              any other remark, bracketed comment, long passage, "continued"; one NOTE line per bracketed remark
+RED     text                              anything in red, pink, pencil or another hand (not the page number)
+Where one thing runs over several rows of writing, put " / " at each row break: FORM daylight shining through, / or "daylight through" | ya’uhi′ɑk | ya’ooHIuhk
+The lines and dashes that join columns, ticks, underlining of whole words, brackets at the left edge and the page number at the top right ([1-2]) are not copied.
+If a remark is about one form (a speaker, a dialect, a question mark), write it as a NOTE straight after that form.
+
+Copy exactly what the ink shows. Never correct, normalize, complete or guess a word, and never make a form agree with another, or with its respelling: the
+differences are what we need. If a mark or letter can't be made out, write [?] in its place. Use exactly these characters in the Catawba and respelling columns:
+- a, the ordinary letter (a closed ring with a straight stem)              a
+- script a (one looped stroke, open at the right like a small fish: ɑ)     ɑ     a different vowel from a: decide for every single a
+- hook below a vowel (nasal)                                              ą ę į ǫ ų ɑ̨  Ą Ę Į Ǫ Ų     a hook under two letters goes on the first: ęe ǪO
+- raised question mark, with or without its dot, inside or after a word     ʔ
+- plain dot below a vowel                                                 ạ ẹ ị ọ ụ
+- grave accent                                                            à è ì ò ù
+- a large dot that points to a remark                                     •
+  A tick standing over a length dot is written before it: i′·
+  His plain a is one loop with a short stem, and with a hook it is easily taken for ǫ or ę. Look for the stem, and compare the respelling: ą is said "ą", ę is said "ąy", ǫ is said "ǫ".
+- raised dot after a vowel (length)                                       ·
+- raised slanting tick after a vowel (stress)                             ′
+- the same tick centred directly above a vowel                             á é í ó ú     (up and to the right of the vowel counts as after it: a′)
+- raised comma, curled like a 9 (a catch in the throat)                   ’     comma and tick together, in the order they stand: ’′ or ′’; two commas ’’
+- raised comma curled the other way, like a 6                             ‘
+- raised exclamation mark                                                 !
+- short and long marks above a vowel                                      ă ā     a hat â, two dots ä; a line over two letters  o͞o
+- upside-down e                                                           ə     as a capital  Ǝ
+- open o, like a c turned round                                           ɔ
+- n with a tail                                                           ŋ     small raised n ⁿ
+- c, s or z with a háček                                                  č š ž
+- a single letter underlined inside a word                                 e̱
+Look under every vowel for a hook, over every vowel for a mark, and after every syllable for raised marks: they are small. Most pages are clear at the size given; enlarge a word only when you can't decide a mark. An asterisk that points to a remark is copied.
+If a page is blank write [blank].
+
+HOW TO WORK
+Transcribe every image in pages/ into out/<image name without .jpg>.txt, one file per page, in name order; skip pages that already have a file. Work in groups: open about 6 images in one message, then write those 6 files in one message, and so on. Some pages nearly repeat an earlier one: type each from its own picture and never copy text from a page you have written, because the small differences matter. Use only this folder. Enlarge a word only when you can't decide a mark, keep crops and any script inside this folder (other readers share the scratchpad) and delete them afterwards. Red marks without words are not copied. When every page has a file, reply with one line: files written, and any reading you are unsure of.

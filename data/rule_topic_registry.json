@@ -1,0 +1,275 @@
+{
+  "version": 1,
+  "description": "Tiered topic checklist for Woccon grammar/pronunciation capture validation.",
+  "topics": {
+    "modal_modes": {
+      "tier": "A",
+      "label": "Independent modal modes (-re, participial, imperative, -ne)",
+      "keywords": [
+        "modal",
+        "participial",
+        "imperative",
+        "interrogative",
+        "-re",
+        "*-re",
+        "-ne",
+        "*-ne",
+        "independent modal"
+      ],
+      "categories": ["grammar"]
+    },
+    "possession": {
+      "tier": "A",
+      "label": "Alienable vs inalienable possession",
+      "keywords": [
+        "alienable",
+        "inalienable",
+        "possession",
+        "possessor",
+        "-wa",
+        "*-wa",
+        "suffix *-wa"
+      ],
+      "categories": ["grammar"]
+    },
+    "vowel_inventory": {
+      "tier": "A",
+      "label": "Twelve-vowel inventory (short/long/nasal series)",
+      "keywords": [
+        "twelve vowel",
+        "12 vowel",
+        "vowel inventory",
+        "short oral",
+        "long oral",
+        "nasal vowel",
+        "*wátupi",
+        "wátupi"
+      ],
+      "categories": ["grammar", "pronunciation"]
+    },
+    "correspondences": {
+      "tier": "A",
+      "label": "Nasal↔oral correspondences and defective *r",
+      "keywords": [
+        "correspondence",
+        "nasal vowel",
+        "long oral",
+        "defective",
+        "*r",
+        "*r̄",
+        "word-initial"
+      ],
+      "categories": ["grammar", "pronunciation"]
+    },
+    "reduplication": {
+      "tier": "A",
+      "label": "Reduplication (frequentive/intensive)",
+      "keywords": [
+        "reduplication",
+        "reduplic",
+        "frequentive",
+        "intensive",
+        "full-root"
+      ],
+      "categories": ["grammar"]
+    },
+    "compound_syntax": {
+      "tier": "A",
+      "label": "Compound templates and syntax",
+      "keywords": [
+        "compound",
+        "parasite",
+        "clothing",
+        "manufactured",
+        "template"
+      ],
+      "categories": ["grammar"]
+    },
+    "syncope": {
+      "tier": "A",
+      "label": "Vowel weakening / syncope in unstressed syllables",
+      "keywords": [
+        "syncope",
+        "weakening",
+        "unstressed",
+        "vowel loss"
+      ],
+      "categories": ["grammar", "pronunciation"]
+    },
+    "third_person_plural": {
+      "tier": "A",
+      "label": "Third-person plural prefix *i-",
+      "keywords": [
+        "third person plural",
+        "3pl",
+        "prefix *i-",
+        "*i-",
+        "plural prefix"
+      ],
+      "categories": ["grammar"]
+    },
+    "obstruent_inventory": {
+      "tier": "B",
+      "label": "Proto-Catawban obstruent inventory",
+      "keywords": [
+        "obstruent",
+        "*b",
+        "*d",
+        "glottal",
+        "proto-catawban",
+        "proto catawban"
+      ],
+      "categories": ["grammar", "pronunciation"]
+    },
+    "proto_ru_prefix": {
+      "tier": "B",
+      "label": "Proto-Catawban *ru- prefix (by hand / manufactured)",
+      "keywords": [
+        "*ru-",
+        "by hand",
+        "manufactured",
+        "ru- prefix"
+      ],
+      "categories": ["grammar"]
+    },
+    "denasalization": {
+      "tier": "B",
+      "label": "Denasalization (m/n → b/d)",
+      "keywords": [
+        "denasalization",
+        "denasal",
+        "m and n became b and d",
+        "nasal became"
+      ],
+      "categories": ["grammar", "pronunciation"]
+    },
+    "nasal_assimilation": {
+      "tier": "B",
+      "label": "Regressive nasal assimilation",
+      "keywords": [
+        "regressive nasal",
+        "nasal assimilation",
+        "esaw",
+        "saraw"
+      ],
+      "categories": ["grammar", "pronunciation"]
+    },
+    "siouan_comparative": {
+      "tier": "B",
+      "label": "Siouan comparative morphology/phonology",
+      "keywords": [
+        "siouan",
+        "comparative",
+        "catawban",
+        "eastern siouan",
+        "reconstruction"
+      ],
+      "categories": ["grammar"]
+    },
+    "grapheme_orthography": {
+      "tier": "C",
+      "label": "Lawson grapheme / copyist orthography notes",
+      "keywords": [
+        "grapheme",
+        "copyist",
+        "orthograph",
+        "lawson",
+        "kú·wate"
+      ],
+      "categories": ["grammar", "pronunciation"]
+    },
+    "glide_phonemes": {
+      "tier": "C",
+      "label": "Glides *w / *y",
+      "keywords": [
+        "glide",
+        "*w",
+        "*y",
+        "/w/",
+        "/y/"
+      ],
+      "categories": ["pronunciation"]
+    },
+    "stress_accent": {
+      "tier": "C",
+      "label": "Stress and accent patterns",
+      "keywords": [
+        "stress",
+        "accent",
+        "pitch",
+        "syllable weight"
+      ],
+      "categories": ["pronunciation"]
+    }
+  },
+  "document_profiles": {
+    "Resurrecting": {
+      "match_patterns": ["Resurrecting", "Coastal Catawban"],
+      "tier_a": [
+        "modal_modes",
+        "possession",
+        "vowel_inventory",
+        "correspondences",
+        "reduplication",
+        "compound_syntax",
+        "syncope",
+        "third_person_plural"
+      ],
+      "tier_b": [
+        "obstruent_inventory",
+        "proto_ru_prefix",
+        "denasalization",
+        "nasal_assimilation"
+      ],
+      "tier_c": ["grapheme_orthography", "glide_phonemes", "stress_accent"]
+    },
+    "Carter-WocconLanguageNorth": {
+      "match_patterns": ["Carter-WocconLanguageNorth", "Carter-Woccon Language North", "Carter 1980"],
+      "tier_a": [
+        "modal_modes",
+        "possession",
+        "vowel_inventory",
+        "correspondences",
+        "reduplication",
+        "compound_syntax",
+        "syncope",
+        "third_person_plural"
+      ],
+      "tier_b": [
+        "obstruent_inventory",
+        "proto_ru_prefix",
+        "denasalization",
+        "nasal_assimilation"
+      ],
+      "tier_c": ["grapheme_orthography", "glide_phonemes"]
+    },
+    "Woccon by Carter": {
+      "match_patterns": ["Woccon by Carter", "Woccon-by-Carter"],
+      "tier_a": [
+        "modal_modes",
+        "possession",
+        "vowel_inventory",
+        "correspondences",
+        "reduplication"
+      ],
+      "tier_b": ["obstruent_inventory", "denasalization"],
+      "tier_c": ["grapheme_orthography"]
+    },
+    "Rudes": {
+      "match_patterns": ["Rudes", "rudes1985", "Rudes 1985"],
+      "tier_a": ["vowel_inventory", "correspondences", "possession"],
+      "tier_b": ["siouan_comparative", "denasalization", "nasal_assimilation"],
+      "tier_c": ["stress_accent"]
+    },
+    "Grammar_Pronunciation Guide": {
+      "match_patterns": [
+        "Grammar_Pronunciation",
+        "Pronunciation Guide",
+        "Grammar/Pronunciation"
+      ],
+      "tier_a": ["vowel_inventory", "correspondences", "possession", "modal_modes"],
+      "tier_b": [],
+      "tier_c": ["stress_accent", "grapheme_orthography"]
+    }
+  }
+}

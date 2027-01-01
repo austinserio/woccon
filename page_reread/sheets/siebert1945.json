@@ -1,0 +1,94 @@
+{
+  "id": "siebert1945",
+  "title": "Siebert, Linguistic Classification of Catawba, Parts I and II (IJAL 11, 1945)",
+  "source_description": "pages of a 1945 journal article (International Journal of American Linguistics) comparing Catawba with other Siouan languages; each image is ONE COLUMN of a two-column page, or part of a table that runs across the page",
+  "layout_note": "Each strip is part of one column of a two-column journal page (full-width tables may be cut at the middle; transcribe what is in the strip). Transcribe everything, English and Native-language words alike, line by line. Forms from Catawba and from other languages (Crow, Hidatsa, Dakota, Mandan, Winnebago, Biloxi, Iowa, ...) appear in running text, footnotes and tables; copy them all exactly. Glosses are often in italics. In tables, write one table row per line with ' | ' between cells. Copy braces, brackets, parentheses, hyphens and superscript footnote numbers as printed (footnote numbers as ^1, ^20). If a few letters from the neighbouring column show at the left or right edge of the strip, ignore them: transcribe only the column the strip is centred on.",
+  "marks": [
+    [
+      "glottal stop: a small raised mark like a question mark without the dot (often before a hyphen, e.g. duče?-)",
+      "ʔ (U+0294; never an ordinary ? inside a word)"
+    ],
+    [
+      "raised dot after a vowel (long vowel)",
+      "·"
+    ],
+    [
+      "acute accent over a vowel (stress)",
+      "á é í ó ú"
+    ],
+    [
+      "grave accent over a vowel",
+      "à è ì ò ù"
+    ],
+    [
+      "nasal vowel: hook (ogonek) attached below the vowel",
+      "letter + U+0328, e.g. ą ę į ǫ ų"
+    ],
+    [
+      "c, s or z with a háček",
+      "č š ž"
+    ],
+    [
+      "upside-down e",
+      "ə"
+    ],
+    [
+      "Greek letters used as phonetic letters",
+      "χ γ"
+    ],
+    [
+      "superscript letters",
+      "Unicode superscripts where they exist (ⁿ ʷ ʸ ʰ), otherwise ^ + letter"
+    ]
+  ],
+  "folds": [
+    [
+      "ǝ",
+      "ə"
+    ],
+    [
+      "ɑ",
+      "a"
+    ],
+    [
+      "ı",
+      "i"
+    ],
+    [
+      "ȩ",
+      "ę"
+    ],
+    [
+      "a̧",
+      "ą"
+    ],
+    [
+      "i̧",
+      "į"
+    ],
+    [
+      "o̧",
+      "ǫ"
+    ],
+    [
+      "u̧",
+      "ų"
+    ],
+    [
+      "ʻ",
+      "‘"
+    ]
+  ],
+  "apostrophe_class": "'’′´`‘",
+  "legacy_ocr_fixes": [],
+  "calibration": {
+    "min_key_exact": 0.95,
+    "min_double_read_agreement": 0.9,
+    "min_key_entries": 15
+  },
+  "symbol_key": {
+    "source": "No key in either part; IJAL 1945 standard Americanist symbols, as printed on the pages",
+    "marks seen": "ʔ glottal stop (duče?-, haʔke), · length (re·, da·-), acute stress (widé·), ogonek nasal (dupą, pąʔ-, ptį·), č š",
+    "risk": "readers may type the glottal stop as an ordinary question mark"
+  }
+}
