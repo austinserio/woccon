@@ -211,17 +211,17 @@ def who(collector):
     return " & ".join(names) or (YEARS.get(year[0], "") if year else "")
 
 
-MARK = re.compile(r"\s*([•*#†‡])(?=\s|$)")
+MARK = re.compile(r"\s*([•*#▲†‡])(?=\s|$)")
 
 
 def footnotes(pg):
-    """Takes his footnote marks (• * #) off the forms and respellings of a page and puts what each one points to in "footnotes".
-    A mark with no footnote on the page stays, since it may be part of the spelling."""
+    """Takes his footnote marks (• * # ▲) off the forms, respellings and English of a page and puts what each one points to in "footnotes".
+    A mark with no footnote on the page stays, since it may be part of the word."""
     said = [n for n in [n for e in pg["entries"] for n in e.get("notes", [])] + pg.get("see", []) + pg.get("notes", [])]
     for e in pg["entries"]:
-        for k in ("form", "respelling"):
+        for k in ("form", "respelling", "english"):
             for m in MARK.findall(e[k]):
-                found = [n.strip("( ")[1:].strip() for n in said if n.strip("( ").startswith(m)]
+                found = [(n.strip()[1:].removesuffix(")") if n.strip().startswith("(") else n).strip()[1:].strip() for n in said if n.strip("( ").startswith(m)]
                 if found:
                     e[k] = re.sub(rf"\s*{re.escape(m)}(?=\s|$)", "", e[k])
                     e.setdefault("footnotes", []).extend(n for n in found if n not in e.get("footnotes", []))
