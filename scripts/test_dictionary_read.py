@@ -6,7 +6,7 @@ import tempfile
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
-from page_reread.dictionary import collect, compare, credit, held, judge, judged, merged, lines, pair, same, who  # noqa: E402
+from page_reread.dictionary import collect, compare, credit, footnotes, held, judge, judged, merged, lines, pair, same, who  # noqa: E402
 
 assert same("yų́yąk") == same("yų′yąk") and same("dáni·re") == same("da′ni·re")      # a tick over or just after its vowel
 assert same("yąk") != same("yak") and same("ya·") != same("ya") and same("ya’") != same("ya‘") and same("hɑ") != same("ha")
@@ -44,6 +44,9 @@ assert judge(run, "01") == 1 and "yí" in (run / "judge01" / "ASK.txt").read_tex
 (run / "judge01" / "ANSWERS.txt").write_text("1. FORM | yį | yee\n", encoding="utf-8")
 assert judged(run) == 1 and compare(run) == (10, 0, 0) and collect(run, run / "x.json")[0]["entries"][2]["form"] == "yį"
 one = lambda page, form, eng: {"page": page, "heading": "FISH", "entries": [{"english": eng, "form": form, "respelling": "yee", "collector": "Speck, 1913-1944", "who": "Speck", "status": "two_readings"}]}
+pg = one("01_001", "yi′ *", "fish"); pg["entries"][0].update(respelling="yee• yee", notes=["* heard only once"]); pg["see"] = ["• compare: SHARK"]
+assert [footnotes(pg)["entries"][0][k] for k in ("form", "respelling", "footnotes")] == ["yi′", "yee yee", ["heard only once", "compare: SHARK"]]
+assert merged([pg])[0]["footnotes"][0] == "heard only once" and footnotes(one("01_001", "yo•", "fish"))["entries"][0]["form"] == "yo•"    # no footnote: the mark stays
 got = merged([one("01_001", "yí", "fish"), one("01_002", "yi′", "a fish"), one("01_003", "yį́", "fish")])
 assert [w["pages"] for w in got] == [["01_001", "01_002"], ["01_003"]] and got[0]["english"] == ["fish", "a fish"]    # a photocopy counts once; a hook is a difference
 assert [who(x) for x in ("Speck, 1913-1944", "1881", "Gatchet, December 1884", "Barton, 1798 (probably plagiarized from Thomas Jefferson)", "Swanton & Speck, 1923", "")] == ["Speck", "Gatschet", "Gatschet", "Barton", "Speck & Swanton", ""]

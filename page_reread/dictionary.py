@@ -211,6 +211,23 @@ def who(collector):
     return " & ".join(names) or (YEARS.get(year[0], "") if year else "")
 
 
+MARK = re.compile(r"\s*([•*#†‡])(?=\s|$)")
+
+
+def footnotes(pg):
+    """Takes his footnote marks (• * #) off the forms and respellings of a page and puts what each one points to in "footnotes".
+    A mark with no footnote on the page stays, since it may be part of the spelling."""
+    said = [n for n in [n for e in pg["entries"] for n in e.get("notes", [])] + pg.get("see", []) + pg.get("notes", [])]
+    for e in pg["entries"]:
+        for k in ("form", "respelling"):
+            for m in MARK.findall(e[k]):
+                found = [n.strip("( ")[1:].strip() for n in said if n.strip("( ").startswith(m)]
+                if found:
+                    e[k] = re.sub(rf"\s*{re.escape(m)}(?=\s|$)", "", e[k])
+                    e.setdefault("footnotes", []).extend(n for n in found if n not in e.get("footnotes", []))
+    return pg
+
+
 def collect(run, dest):
     """One record a page. Every form carries its English (the last one written above it), its collector and the named parts of the word."""
     settled = load(run)
@@ -241,7 +258,7 @@ def collect(run, dest):
                 pg["entries"][-1].setdefault("notes", []).append(text)
             elif text:
                 pg.setdefault({"SEE": "see", "WOCCON": "woccon", "RED": "red"}.get(kind, "notes"), []).append(text)
-        pages.append(pg)
+        pages.append(footnotes(pg))
     if missing:
         sys.exit(f"{len(missing)} lines have no answer in settled.json: {', '.join(missing[:20])}")
     Path(dest).write_text(json.dumps(pages, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
@@ -258,6 +275,7 @@ def merged(pages):
             for k, v in (("english", e["english"]), ("respellings", e["respelling"]), ("headings", pg["heading"]), ("pages", pg["page"])):
                 if v and v not in w[k]: w[k].append(v)
             w["parts"] += [q for q in e.get("parts", []) if q not in w["parts"]]
+            if "footnotes" in e: w["footnotes"] = list(dict.fromkeys(w.get("footnotes", []) + e["footnotes"]))
             if e["status"] == "unsure": w["status"] = "unsure"
             if "unclear" in e: w["unclear"] = e["unclear"]
     return list(out.values())
