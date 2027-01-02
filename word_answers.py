@@ -56,7 +56,7 @@ _WORD_REQUEST_PATTERNS = [
 # Targets that are about the language rather than a word ("what are the suffixes in Woccon").
 _NOT_A_WORD_TARGET = re.compile(
     r"\b(grammar|suffix|suffixes|prefix|prefixes|sound|sounds|phonem\w*|morphem\w*|structure|"
-    r"verbs?|nouns?|plurals?|tenses?|sentences?|order|spelling|pronunciation|history|language)\b"
+    r"verbs?|nouns?|plurals?|tenses?|sentences?|order|spelling|pronunciation|history|(?<!^our )language)\b"
 )
 _COURTESY = re.compile(r"(?:[,.!?]\s*(?:thanks|thank you)|[\s,.!?]+(?:please|pls))$")
 _MEANING_PATTERNS = [
@@ -110,10 +110,14 @@ def extract_meaning_request(text: str) -> Optional[str]:
 # --- Finding the entries --------------------------------------------------------------------
 
 def source_of(entry: Entry) -> Tuple[int, str]:
-    """(order, name) of the source this entry cites. English-Woccon, the corrected list, is 0."""
+    """(order, name) of the source this entry cites. English-Woccon, the corrected list, is 0, with Rebecca's additions."""
+    if (entry.get("source") or "").lower() == "community_additions":
+        return 0, "the community's 2026 additions to English-Woccon, by Rebecca Fecher"
     cited = (entry.get("citation_short") or "").strip()
     low = cited.lower()
     if "english-woccon" in low:
+        if entry.get("base_entry_id"):  # replaced by a newer spelling
+            return 1, "an older version of the community's English-Woccon list"
         return 0, "the community's English-Woccon list"
     if "woccon words" in low:
         return 1, "the community's Woccon Words list"
@@ -142,17 +146,35 @@ def _standard(e: Entry) -> bool:
     return source_of(e)[0] == 0
 
 
+_SENTENCE = re.compile(r"\b(?:i|you|we|we're|it's|it is|my name)\b")
+
+
+def _sentence(text: str) -> bool:
+    return bool(_SENTENCE.search((text or "").lower().replace("\u2019", "'")))
+
+
+def _another_kind(e: Entry, target: str) -> bool:
+    """A sentence or a beginning or ending, when a word was asked for: "Are you afraid?" is no answer to "afraid"."""
+    form = (e.get("woccon") or "").strip()
+    return _sentence(e.get("english") or "") != _sentence(target) or form.startswith("-") or form.endswith("-")
+
+
+def _newest(e: Entry) -> bool:
+    return "additions" in source_of(e)[1]
+
+
 def without_superseded(lexicon: List[Entry]) -> List[Entry]:
     """The entries the model is shown: older spellings are left out where English-Woccon has a word for that meaning."""
-    has = {tuple(k) for e in lexicon if _standard(e) for k in gloss_keys(e.get("english") or "")}
+    has = {tuple(k) for e in lexicon if _standard(e) and not _another_kind(e, "") for k in gloss_keys(e.get("english") or "")}
     return [e for e in lexicon if _standard(e) or tuple(key_words(e.get("english") or "")) not in has]
 
 
-def _ranked(found: List[Tuple[int, int, Entry]], lexicon: List[Entry]) -> List[Entry]:
-    """Best first, one per spelling. A spelling English-Woccon uses for anything comes before one it doesn't use."""
+def _ranked(found: List[Tuple[int, int, Entry]], lexicon: List[Entry], target: str) -> List[Entry]:
+    """Best first, one per spelling. Words come before sentences and endings unless one was asked for. Rebecca's
+    newest words come before the sheet's. A spelling English-Woccon uses for anything comes before one it doesn't use."""
     if len(found) > 1:
         used = {letters(e.get("woccon")) for e in lexicon if _standard(e)}
-        found.sort(key=lambda f: (not _standard(f[2]), f[0], letters(f[2]["woccon"]) not in used, source_of(f[2])[0],
+        found.sort(key=lambda f: (_another_kind(f[2], target), not _standard(f[2]), f[0], not _newest(f[2]), letters(f[2]["woccon"]) not in used, source_of(f[2])[0],
                                   not f[2].get("is_base_entry"), not f[2].get("pronunciation"), f[1]))
     out: Dict[str, Entry] = {}
     for _, _, e in found:
@@ -169,11 +191,13 @@ def find_matches(target: str, lexicon: List[Entry]) -> Tuple[List[Entry], List[E
         if not e.get("woccon") or not asked:
             continue
         keys = gloss_keys(e.get("english") or "")
-        if asked in keys:  # "Skin (human)" comes after a plain "skin"
+        if asked in keys and _sentence(e["english"]) and not _sentence(target):
+            partial.append((0, i, e))  # "How old are you?" includes "old" but isn't the word for it
+        elif asked in keys:  # "Skin (human)" comes after a plain "skin"
             exact.append((int(asked != keys[0] and "(" in e["english"]), i, e))
         elif set(asked) <= set(keys[0]):
             partial.append((0, i, e))
-    return _ranked(exact, lexicon), _ranked(partial, lexicon)
+    return _ranked(exact, lexicon, target), _ranked(partial, lexicon, target)
 
 
 def find_meanings(form: str, lexicon: List[Entry]) -> Tuple[List[Entry], bool]:
@@ -209,7 +233,7 @@ def _listed(e: Entry) -> str:
 
 def _gloss_note(e: Entry, target: str) -> str:
     english = (e.get("english") or "").strip()
-    return "" if key_words(english) == key_words(target) else f" (listed as \u201c{english}\u201d)"
+    return "" if key_words(english) == key_words(target) and _sentence(english) == _sentence(target) else f" (listed as \u201c{english}\u201d)"
 
 
 def _say_word(target: str, exact: List[Entry], lexicon: List[Entry]) -> str:
@@ -219,7 +243,7 @@ def _say_word(target: str, exact: List[Entry], lexicon: List[Entry]) -> str:
     text += f", pronounced {guide}.\n" if guide else ".\n"
     text += f"Listed in: {_listed(first)}."
     if others:
-        text += "\n\nThe same list also has:\n" + "\n".join(f"\u2022 {e['woccon']}{_gloss_note(e, target)}" for e in others)
+        text += "\n\nThe community lists also have:\n" + "\n".join(f"\u2022 {e['woccon']}{_gloss_note(e, target)}" for e in others)
     return text
 
 
@@ -238,7 +262,8 @@ def _say_meaning(form: str, entries: List[Entry], same: bool, lexicon: List[Entr
     if len(entries) == 1:
         e = entries[0]
         text = f"**{e['woccon']}** means \u201c{e['english'].strip()}\u201d.{said}\nListed in: {_listed(e)}."
-        best = find_matches(e["english"], lexicon)[0]
+        asked = re.sub(r"\([^)]*\)", "", e["english"]) if "older version" in _listed(e) else e["english"]
+        best = find_matches(asked, lexicon)[0]
         if best and letters(best[0]["woccon"]) != letters(e["woccon"]):
             text += f"\n\nThe form to use is **{best[0]['woccon']}**, from {_listed(best[0])}."
         return text

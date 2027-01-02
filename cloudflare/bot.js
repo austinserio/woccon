@@ -172,7 +172,7 @@ const WORD_REQUEST_PATTERNS = [
 ];
 const IN_WOCCON_END = /\s+in\s+(?:the\s+)?woccon(?:\s+language)?$/;
 const NOT_A_WORD_TARGET =
-  /\b(grammar|suffix|suffixes|prefix|prefixes|sound|sounds|phonem\w*|morphem\w*|structure|verbs?|nouns?|plurals?|tenses?|sentences?|order|spelling|pronunciation|history|language)\b/;
+  /\b(grammar|suffix|suffixes|prefix|prefixes|sound|sounds|phonem\w*|morphem\w*|structure|verbs?|nouns?|plurals?|tenses?|sentences?|order|spelling|pronunciation|history|(?<!^our )language)\b/;
 const COURTESY = /(?:[,.!?]\s*(?:thanks|thank you)|[\s,.!?]+(?:please|pls))$/;
 const MEANING_PATTERNS = [
   /\bwhat\s+does\s+(.+?)\s+mean(?:\s+in\s+english)?$/,
@@ -237,7 +237,13 @@ function stableSort(arr, key) {
     .map((x) => x[2]);
 }
 
-const standard = (e) => e.source[0] === 0; // English-Woccon, the corrected list
+const standard = (e) => e.source[0] === 0; // English-Woccon, the corrected list, and Rebecca Fecher's additions to it
+const sentence = (text) => /\b(?:i|you|we|we're|it's|it is|my name)\b/.test((text || "").toLowerCase().replace(/\u2019/g, "'"));
+// A sentence or a beginning or ending, when a word was asked for: "Are you afraid?" is no answer to "afraid".
+function anotherKind(e, target) {
+  const form = (e.woccon || "").trim();
+  return sentence(e.english) !== sentence(target) || form.startsWith("-") || form.endsWith("-");
+}
 
 function group(found, order, key) {
   const out = new Map();
@@ -247,9 +253,9 @@ function group(found, order, key) {
   return [...out.values()];
 }
 
-function ranked(bot, found) {
+function ranked(bot, found, target) {
   if (found.length > 1) bot.usedSpellings ||= new Set(bot.lexicon.filter(standard).map((e) => letters(e.woccon)));
-  return group(found, ([tier, e]) => [standard(e) ? 0 : 1, tier, bot.usedSpellings.has(letters(e.woccon)) ? 0 : 1, e.source[0],
+  return group(found, ([tier, e]) => [anotherKind(e, target) ? 1 : 0, standard(e) ? 0 : 1, tier, e.source[1].includes("additions") ? 0 : 1, bot.usedSpellings.has(letters(e.woccon)) ? 0 : 1, e.source[0],
     e.is_base_entry ? 0 : 1, e.pronunciation ? 0 : 1], (e) => letters(e.woccon));
 }
 
@@ -263,11 +269,12 @@ export function findMatches(bot, target) {
       if (!e.woccon) return;
       const keys = bot.lex_gloss[i];
       const at = keys.findIndex((k) => k.join(" ") === id);
-      if (at >= 0) exact.push([at > 0 && e.english.includes("(") ? 1 : 0, e]);
+      if (at >= 0 && sentence(e.english) && !sentence(target)) partial.push([0, e]);
+      else if (at >= 0) exact.push([at > 0 && e.english.includes("(") ? 1 : 0, e]);
       else if (asked.every((w) => keys[0].includes(w))) partial.push([0, e]);
     });
   }
-  return [ranked(bot, exact), ranked(bot, partial)];
+  return [ranked(bot, exact, target), ranked(bot, partial, target)];
 }
 
 function findMeanings(bot, form) {
@@ -288,7 +295,7 @@ const listed = (e) => e.source[1];
 
 function glossNote(e, target) {
   const english = (e.english || "").trim();
-  return keyWords(english).join(" ") === keyWords(target).join(" ") ? "" : ` (listed as \u201c${english}\u201d)`;
+  return keyWords(english).join(" ") === keyWords(target).join(" ") && sentence(english) === sentence(target) ? "" : ` (listed as \u201c${english}\u201d)`;
 }
 
 function sayWord(target, exact) {
@@ -298,7 +305,7 @@ function sayWord(target, exact) {
   let text = `The Woccon word for \u201c${target}\u201d is **${first.woccon}**${glossNote(first, target)}`;
   text += guide ? `, pronounced ${guide}.\n` : ".\n";
   text += `Listed in: ${listed(first)}.`;
-  if (others.length) text += "\n\nThe same list also has:\n" + others.map((e) => `\u2022 ${e.woccon}${glossNote(e, target)}`).join("\n");
+  if (others.length) text += "\n\nThe community lists also have:\n" + others.map((e) => `\u2022 ${e.woccon}${glossNote(e, target)}`).join("\n");
   return text;
 }
 
@@ -314,7 +321,8 @@ function sayMeaning(bot, form, entries, same) {
   const said = guide ? `\nPronounced ${guide}.` : "";
   const e = entries[0];
   if (entries.length === 1) {
-    const best = findMatches(bot, e.english)[0][0];
+    const asked = listed(e).includes("older version") ? e.english.replace(/\([^)]*\)/g, "") : e.english;
+    const best = findMatches(bot, asked)[0][0];
     const other = best && letters(best.woccon) !== letters(e.woccon) ? `\n\nThe form to use is **${best.woccon}**, from ${listed(best)}.` : "";
     return `**${e.woccon}** means \u201c${e.english.trim()}\u201d.${said}\nListed in: ${listed(e)}.${other}`;
   }

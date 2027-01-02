@@ -8,6 +8,7 @@ function attestationLabel(entry: LexiconEntry, isBase: boolean): string | null {
   if (isBase) return "Definitive vocabulary";
   if (entry.source === "lawson" || entry.source?.includes("lawson")) return "Lawson (1709)";
   if (entry.source === "vocab_base") return "Definitive vocabulary";
+  if (entry.source === "community_additions") return "Community addition";
   if (entry.source === "community_drive") return "Community source";
   return entry.citation?.document_title || entry.citation?.short || null;
 }

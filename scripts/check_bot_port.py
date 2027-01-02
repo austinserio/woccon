@@ -34,6 +34,8 @@ QUESTIONS = [
     "how do I say dog", "how do you say one", "word for acorns", "How would you say owl in Woccon?",
     "dog", "what does wa mean", "how do you say dog and computer", "word for undressed", "word for skin, please", "how do you say give it to me",
     "word for wampum", "word for dog in Catawba", "what is gender in woccon", "what does that mean", "what does hannatockor mean", "word for your",
+    "word for afraid", "how do you say are you afraid", "how do you say I love you", "how do you say it\u2019s raining", "word for her",
+    "what does yaubyuh mean", "how do you say our language", "word for man", "how do you say how old are you",
 ]
 RAWS = [
     "{lookup_form} is the documented word.",

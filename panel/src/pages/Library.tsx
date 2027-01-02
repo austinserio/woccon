@@ -26,6 +26,7 @@ function SourceTypeBadge({ sourceType }: { sourceType: string }) {
     seed: "Seed",
     vocab_base: "Vocab base",
     pronunciation_guide: "Pronunciation",
+    community_additions: "Community words",
   };
   const label = labels[sourceType] || sourceType;
   const styles: Record<string, string> = {

@@ -644,7 +644,13 @@ def import_base_vocab(db: Session, *, file_id: Optional[str] = None) -> Dict[str
     updated = 0
     source_url = _source_url(fid)
     gold_doc = ensure_pronunciation_document(db)
-    gold_doc_id = gold_doc.id if gold_doc else None
+    owned = {gold_doc.id} if gold_doc else set()
+
+    from panel_api.services.community_additions import additions_document, apply_community_additions
+
+    additions_doc = additions_document(db)
+    if additions_doc:
+        owned.add(additions_doc.id)
 
     from panel_api.services.base_vocab_curation import (
         curated_english_override,
@@ -694,8 +700,8 @@ def import_base_vocab(db: Session, *, file_id: Optional[str] = None) -> Dict[str
                 ),
                 None,
             )
-        if row is not None and gold_doc_id and row.is_base_entry and row.source_document_id == gold_doc_id:
-            # English-Woccon owns this head: never rewrite its spelling, gloss or guide.
+        if row is not None and row.is_base_entry and row.source_document_id in owned:
+            # English-Woccon, or Rebecca's additions to it, owns this head: never rewrite its spelling, gloss or guide.
             # Keep this doc's spelling as a linked variant instead.
             if key != row.woccon_normalized:
                 own = next(
@@ -771,6 +777,8 @@ def import_base_vocab(db: Session, *, file_id: Optional[str] = None) -> Dict[str
     from panel_api.services.base_vocab_curation import apply_base_vocab_curation
 
     curation_stats = apply_base_vocab_curation(db)
+    # Last, so the community's newest words stand whatever the older lists say.
+    additions_stats = apply_community_additions(db)
     doc.status = "ready"
     doc.error_message = None
     doc.progress_pct = 100
@@ -792,6 +800,7 @@ def import_base_vocab(db: Session, *, file_id: Optional[str] = None) -> Dict[str
         "pronunciation": pron_stats,
         "dedupe": dedupe_stats,
         "curation": curation_stats,
+        "community_additions": additions_stats,
     }
 
 

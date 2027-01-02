@@ -132,7 +132,7 @@ def build_citation_out(
     full = format_chicago_full(doc) if doc else (fallback_source or "")
     if not short and not full and not url:
         return None
-    file_url = f"/api/documents/{doc.id}/file" if doc and not card_file else None
+    file_url = f"/api/documents/{doc.id}/file" if doc and not card_file and doc.source_type != "community_additions" else None  # a typed list: no file to open
     if card_file:
         page = page_end = None
     return CitationOut(
