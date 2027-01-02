@@ -146,8 +146,17 @@ def hidden(form, gloss):
 
 
 @functools.lru_cache(None)
+def slips():
+    """{plain spelling: the 1709 word} where Rudes quotes Lawson with letters the 1709 page doesn't have (lawson_print.json)."""
+    p = LANG / "lawson_print.json"      # not in the public copy
+    return {bare(s["rudes"]): s["printed"] for s in read(p)["rudes_slips"]} if p.exists() else {}
+
+
+@functools.lru_cache(None)
 def _sets():
-    return read(LANG / "cognate_sets/rudes_carter_seed.json")["sets"]
+    """Rudes's and Carter's word sets, with Lawson's own word where Rudes miscopied it."""
+    sets = read(LANG / "cognate_sets/rudes_carter_seed.json")["sets"]
+    return [{**s, "lawson_form": slips().get(bare(s.get("lawson_form") or ""), s.get("lawson_form"))} for s in sets]
 
 
 @functools.lru_cache(None)
@@ -155,7 +164,7 @@ def woccon():
     """[(form, meaning, who)] from Lawson and the community lists, once each, locked words left out."""
     # ew_link_ rows join a community word to Catawba (Hehunahun, owl): Lawson never wrote them down.
     lawson = {bare(s["lawson_form"]) for s in _sets() if s.get("lawson_form") and not s["id"].startswith("ew_link_")} | {bare(e["woccon"]) for e in read(LANG / "dictionary.json")["lexicon"] if e.get("woccon")}
-    rows = [((e.get("woccon") or "").strip(), (e.get("english") or "").strip()) for e in read(LANG / "dictionary_unified.json")["lexicon"]]
+    rows = [(slips().get(bare(e.get("woccon") or ""), (e.get("woccon") or "").strip()), (e.get("english") or "").strip()) for e in read(LANG / "dictionary_unified.json")["lexicon"]]
     gone, out = {bare(f) for f, g in rows if f and g and hidden(f, g)}, {}      # hidden under one meaning, hidden under all
     for f, g in rows:
         if f and g and bare(f) not in gone:

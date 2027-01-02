@@ -221,6 +221,8 @@ On each entry a reviewer agrees, disagrees or is unsure (or has an idea about an
   rests on, and what is open. The check refuses a draft that claims to be surer than its records allow. Adding either doesn't undo people's answers on the piece. Test: `python scripts/test_piece_older.py`.
 - The entries come from `woccon_language/word_review.json`. After changing `part_inventory.json`, `piece_matches.json`, `piece_older_forms.json`, `piece_older_drafts.json`, `suggested_words.json`, `word_parts.json`, the rules or the spelling key, run
   `python scripts/build_word_review.py`. It refuses to write a word held back for the locked test. Don't edit the file by hand.
+- Lawson's words are shown in Rebecca Fecher's English-Woccon spelling, with the 1709 print in small type where it differs. Both come from `woccon_language/lawson_print.json`;
+  the build stops if a word on the page isn't in it. Entry ids keep the older spelling, because answers hang on them.
 - Test: `python scripts/test_word_review.py`.
 
 ### Email (invites and password reset)

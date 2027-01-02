@@ -56,7 +56,7 @@ def pairs():
     """[(Lawson's letters, sounds, meaning)], one per word; phrases Rudes read only in part are left out."""
     ids, out = ev.locked()[0], {}
     for s in ev._sets():
-        f, r = s.get("lawson_form"), s.get("woccon_reconstituted")
+        f, r = s.get("lawson_form_corrected") or s.get("lawson_form"), s.get("woccon_reconstituted")      # a printer's slip isn't how Lawson spelled
         if f and r and s["id"] not in ids and "|" not in r and "(" not in r and r != f and not ev.hidden(f, s["gloss"]) and re.search("[·́ʔ?ąęįų]|^[a-z]{2,4}$", u.normalize("NFC", r)):
             out.setdefault(letters(f), (letters(f), sounds(r), s["gloss"]))
     return list(out.values())

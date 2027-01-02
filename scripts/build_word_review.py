@@ -198,6 +198,43 @@ def sounds():
     return out
 
 
+def spellings():
+    """{plain spelling: how the page shows the word}: Rebecca Fecher's English-Woccon spelling first, and what was printed in 1709 where that differs."""
+    out = {}
+    for w in ev.read(ev.LANG / "lawson_print.json")["words"]:
+        known = {ev.bare(x) for x in (w["sheet"], w["printed"] or w["ours"])}
+        printed = "not in Lawson's list" if not w["printed"] else f"1709 print: {w['printed']}" if w["printed"].lower() != w["sheet"].lower() else ""
+        if ev.bare(w["ours"]) not in known:
+            printed += f"{'; ' if printed else ''}Rudes reads {w['ours']}"
+        for x in (w["ours"], w["sheet"], *w.get("also", [])):
+            if out.setdefault(ev.bare(x), (w["sheet"], printed)) != (w["sheet"], printed):
+                raise SystemExit(f"lawson_print.json: {x} is there twice")
+    return out
+
+
+def respell(sections):
+    """Puts those spellings on the page. Done after the versions are worked out: a new spelling of the same word doesn't undo an answer."""
+    S = spellings()
+
+    def of(w):
+        if ev.bare(w) not in S:
+            raise SystemExit(f"{w} is on the page: add its 1709 and English-Woccon spellings to lawson_print.json")
+        return S[ev.bare(w)]
+    lead = {"lead:" + "+".join(ev.bare(w) for w in l["lawson"]): l["lawson"] for l in wp.leads()}
+    for i in (i for s in sections for i in s["items"]):
+        if i["kind"] in ("word", "lead"):
+            got = [of(w) for w in lead.get(i["id"], [i["title"]])]
+            i["title"], i["print"] = ", ".join(f for f, _ in got), "; ".join(p for _, p in got if p)
+        elif i["kind"] == "part":
+            i["words"] = [{"form": of(w["lawson"])[0], "print": of(w["lawson"])[1], "gloss": w["gloss"], "letters": w["letters"]} for w in i["words"]]
+            for r in (i["draft"] or {"rests_on": []})["rests_on"]:
+                if r["label"] == "Lawson":
+                    r["forms"] = [{"form": of(f["form"])[0], "by": of(f["form"])[1]} for f in r["forms"]]
+        elif i["kind"] == "sound":
+            for r in i["spellings"]:
+                r["words"] = [f + (f" ({p})" if p else "") for f, p in map(of, r["words"])]
+
+
 RELATIVES = ("possible", "changed", "same", "other")      # the order they are asked in: least settled first, then those where Catawba uses another word
 
 
@@ -228,18 +265,20 @@ def build():
     strongest = [i["id"] for i in sorted((i for i in parts if len(i["words"]) > 1), key=lambda i: (not i["building"], -len(i["words"])))]
     items = [i for s in sections for i in s["items"]]
     evidence = {f"relative:{p['id'].removeprefix('part:')}": {k: p[k] for k in ("words", "catawba")} for p in parts}
+    shown = lambda i: json.dumps({k: v for k, v in i.items() if k != "id"} | {"rules": [r["text"] for r in i.get("rules", [])], "leads": []}, ensure_ascii=False)
     twice = [k for k, n in collections.Counter(i["id"] for i in items).items() if n > 1]
     if twice:
         raise SystemExit(f"two items share an id: {twice}")
     for i in items:
-        if names_held_back(json.dumps(i, ensure_ascii=False), held):
-            raise SystemExit(f"{i['id']} would show a word held back for the test")
-        shown = json.dumps({k: v for k, v in i.items() if k != "id"} | {"rules": [r["text"] for r in i.get("rules", [])], "leads": []}, ensure_ascii=False)
-        if re.search(r"grammar_\w{8}|section_\w+|\w+\.py|[a-z]+\d{4}[a-z]?:\d|siebert_\w+:", shown):
-            raise SystemExit(f"{i['id']} would show one of our own codes: {shown[:400]}")
         # an answer on a relative is about Lawson's words and the match, so a change in either asks again
         # an older form is built on the piece, so adding one doesn't undo what people said about the piece itself
         i["version"] = hashlib.sha1(json.dumps({k: v for k, v in i.items() if k not in ("older", "draft")} | evidence.get(i["id"], {}), ensure_ascii=False, sort_keys=True).encode()).hexdigest()[:12]
+    respell(sections)
+    for i in items:
+        if names_held_back(json.dumps(i, ensure_ascii=False), held):
+            raise SystemExit(f"{i['id']} would show a word held back for the test")
+        if re.search(r"grammar_\w{8}|section_\w+|\w+\.py|[a-z]+\d{4}[a-z]?:\d|siebert_\w+:", shown(i)):
+            raise SystemExit(f"{i['id']} would show one of our own codes: {shown(i)[:400]}")
     ids = {pm.key(p): i["id"] for p, i in zip(pi.parts(), parts)}
     return {"pairs": len(ls.pairs()), "strongest": strongest, "needs": {f"suggest:{w['id']}": needs(w, ids) for w in word_case.words() if f"suggest:{w['id']}" in {i["id"] for i in items}}, "sections": sections}
 

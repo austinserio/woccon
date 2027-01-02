@@ -2,7 +2,7 @@ import { ReactNode, useEffect, useMemo, useState } from "react";
 import { useSearchParams } from "react-router-dom";
 import { api } from "../api";
 import { AnswerBox, DecisionBox, VerdictMark } from "../components/reconstruction/AnswerBox";
-import { Form, ItemEvidence, Level, RelativeEvidence, WordEvidence } from "../components/reconstruction/Evidence";
+import { Form, ItemEvidence, Level, Print, RelativeEvidence, WordEvidence } from "../components/reconstruction/Evidence";
 import { Answer, Comparison, DECIDED, decidedLabel, Decision, Item, Section, verdictLabel } from "../components/reconstruction/types";
 import { StepTip } from "../components/StepTip";
 import { EmptyState, PageHeader, PillTabs, Spinner, TabStrip } from "../components/ui";
@@ -59,7 +59,7 @@ const INTRO: Record<string, { ask: string; read: string; about: string; how?: st
   parts: {
     ask: "Is each piece real, and does it mean this?",
     read: "The pieces of Woccon words",
-    about: "Every piece of a Woccon word we can name, with the words that show it, the rules behind it and what Catawba and Saraw have.",
+    about: "Every piece of a Woccon word we can name, with the words that show it, the rules behind it and what Catawba and Saraw have. Words are spelled as in Rebecca Fecher's English-Woccon list, with the 1709 print beneath where it differs.",
     tip: "Lawson's list is short, so new words have to be built from parts of the words we have. When people agree a piece is real and what it means, it can be used to build missing words and help explain the ones nobody has worked out yet.",
   },
   relatives: {
@@ -79,7 +79,7 @@ const INTRO: Record<string, { ask: string; read: string; about: string; how?: st
     ask: "Do you know a related word in any language, or see pieces inside one?",
     read: "Words nobody has explained yet",
     about:
-      "Lawson wrote these down with their meanings. Nobody has split them or matched them to a related word in the sources we hold. Possible explanations sit under their word. None is proven, and none is used to make a word.",
+      "Lawson wrote these down with their meanings. Nobody has split them or matched them to a related word in the sources we hold. Possible explanations sit under their word. None is proven, and none is used to make a word. Words are spelled as in Rebecca Fecher's English-Woccon list, with the 1709 print beneath where it differs.",
     tip: "Each of these may hide pieces we don't know about. One good explanation can give us a new piece, and a new piece can help explain other words or build missing ones.",
   },
 };
@@ -128,7 +128,7 @@ function download(sections: Section[], answers: Answer[]) {
 function Row({ item, hint, mine, decision, open, onToggle, children }: { item: Item; hint?: string; mine?: Answer; decision?: Decision; open: boolean; onToggle: () => void; children: ReactNode }) {
   const { canAnswer } = useAuth();
   const leads = item.leads?.length ?? 0;
-  const aside = hint ?? (item.kind === "sound" ? item.spellings?.filter((s) => s.letters !== "not written").map((s) => s.letters).slice(0, 5).join(", ") : item.kind === "part" ? ((item.words?.length ?? 0) > 1 ? `In ${item.words!.map((w) => (w.gloss ? `${w.lawson} ‘${w.gloss}’` : w.lawson)).join(", ")}` : item.standing) : "");
+  const aside = hint ?? (item.kind === "sound" ? item.spellings?.filter((s) => s.letters !== "not written").map((s) => s.letters).slice(0, 5).join(", ") : item.kind === "part" ? ((item.words?.length ?? 0) > 1 ? `In ${item.words!.map((w) => (w.gloss ? `${w.form} ‘${w.gloss}’` : w.form)).join(", ")}` : item.standing) : "");
   return (
     <article id={item.id} className={`panel-card scroll-mt-20 lg:scroll-mt-6 ${open ? "border-white/[0.16]" : ""}`}>
       <button type="button" aria-expanded={open} onClick={onToggle} className="flex w-full items-center gap-4 px-5 py-4 text-left">
@@ -137,6 +137,7 @@ function Row({ item, hint, mine, decision, open, onToggle, children }: { item: I
             <Form className={item.kind === "join" ? "text-base !font-medium leading-snug" : "text-xl"}>{item.title}</Form>
             {item.sub && <span className="min-w-0 text-[15px] text-render-text/85">{item.sub}</span>}
           </span>
+          {item.print && <Print>{item.print}</Print>}
           {aside && <span className="mt-0.5 block text-sm text-render-muted">{item.kind === "sound" ? `Lawson wrote ${aside}` : aside}</span>}
           {leads > 0 && (
             <span className="mt-0.5 block text-sm text-woccon">
@@ -350,7 +351,7 @@ export default function Reconstruction() {
   const words = (i: Item) => {
     const p = pieces.get(i.part ?? "") ?? i;
     const forms = i.kind === "relative" ? p.catawba?.forms.map((f) => `${f.form} ${f.gloss}`) : [];
-    return [i.title, i.sub, ...(p.words ?? []).map((w) => `${w.lawson} ${w.gloss}`), ...(forms ?? [])].join(" ");
+    return [i.title, i.sub, i.print ?? "", ...(p.words ?? []).map((w) => `${w.form} ${w.print} ${w.gloss}`), ...(forms ?? [])].join(" ");
   };
   const items = entries.filter(
     (i) =>
@@ -395,6 +396,7 @@ export default function Reconstruction() {
             <p className="mt-2 text-lg">
               <Form>{l.title}</Form> <span className="text-render-muted">{l.sub}</span>
             </p>
+            {l.print && <Print>{l.print}</Print>}
             <ItemEvidence item={l} />
             <AnswerBox item={l} answers={by.get(l.id) ?? []} question={ASK.lead} onSaved={saved} />
           </section>

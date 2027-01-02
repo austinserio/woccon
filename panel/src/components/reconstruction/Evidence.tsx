@@ -367,16 +367,22 @@ function Spellings({ item }: { item: Item }) {
   );
 }
 
+/** What the 1709 book has, under the community's spelling of the same word. */
+export function Print({ children }: { children: string }) {
+  return <span className="block w-full break-words text-sm font-normal text-render-muted">{children}</span>;
+}
+
 function LawsonWords({ words }: { words?: Item["words"] }) {
   if (!words?.length) return null;
   return (
     <Block title="Lawson's words that have it">
       <ul className="divide-y divide-white/[0.08]">
         {words.map((w) => (
-          <li key={w.lawson} className="flex flex-wrap items-baseline gap-x-3 py-2 first:pt-0">
-            <span className="text-lg font-semibold">{w.lawson}</span>
+          <li key={w.form} className="flex flex-wrap items-baseline gap-x-3 py-2 first:pt-0">
+            <span className="text-lg font-semibold">{w.form}</span>
             {w.gloss && <span>{w.gloss}</span>}
             <span className="text-sm text-render-muted sm:ml-auto">{w.letters ? `written ${w.letters}` : "not visible in his spelling"}</span>
+            {w.print && <Print>{w.print}</Print>}
           </li>
         ))}
       </ul>

@@ -40,7 +40,8 @@ export interface Item {
   spellings?: { letters: string; count: number; words: string[] }[];
   place?: string;
   standing?: string;
-  words?: { lawson: string; gloss: string; letters: string }[];
+  print?: string; // what Lawson's 1709 book has, where the English-Woccon spelling shown differs
+  words?: { form: string; print: string; gloss: string; letters: string }[];
   community?: string;
   note?: string;
   building?: boolean;
