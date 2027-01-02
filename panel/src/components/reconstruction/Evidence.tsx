@@ -1,5 +1,5 @@
 import { ReactNode, useState } from "react";
-import { Comparison, Item, OlderDraft, OlderForm, Said } from "./types";
+import { Comparison, DividedWord, Item, OlderDraft, OlderForm, Said } from "./types";
 
 type Piece = NonNullable<Item["pieces"]>[number];
 
@@ -372,17 +372,64 @@ export function Print({ children }: { children: string }) {
   return <span className="block w-full break-words text-sm font-normal text-render-muted">{children}</span>;
 }
 
-function LawsonWords({ words }: { words?: Item["words"] }) {
+/** The whole word as a sum of its parts. The entry's own part is lit, a part nobody has explained is dashed, and the rest open their own entries. */
+function Divided({ word, own, onGo }: { word: DividedWord; own?: string; onGo?: (id: string) => void }) {
+  return (
+    <>
+      <ol className="mt-2.5 flex flex-wrap items-stretch gap-1.5">
+        {word.parts.map((p, i) => {
+          const mine = p.id === own;
+          const box = `block h-full w-full rounded-xl border px-3 py-2 text-left ${
+            mine ? "border-woccon bg-[#0a2b36]" : p.open ? "border-dashed border-water-ice/50" : "border-white/[0.12] bg-white/[0.03]"
+          }`;
+          const inside = (
+            <>
+              <span className={`block text-lg font-semibold leading-snug ${mine ? "text-woccon" : ""}`}>{p.letters}</span>
+              <span className={`block text-sm leading-snug ${p.open ? "text-water-ice" : "text-render-muted"}`}>{p.open ? "not explained" : p.means}</span>
+            </>
+          );
+          return (
+            <li key={i} className="flex max-w-full items-stretch gap-1.5">
+              {i > 0 && (
+                <span aria-hidden className="self-center font-display text-lg leading-none text-render-subtle">
+                  +
+                </span>
+              )}
+              <span className="min-w-[3.5rem] max-w-[13rem]">
+                {p.id && !mine && onGo ? (
+                  <button type="button" onClick={() => onGo(p.id)} aria-label={`Open ${p.letters}, ${p.open ? "not explained" : p.means}`} className={`${box} transition-colors hover:border-white/40`}>
+                    {inside}
+                  </button>
+                ) : (
+                  <span className={box}>{inside}</span>
+                )}
+              </span>
+            </li>
+          );
+        })}
+      </ol>
+      {word.unseen.map((u) => (
+        <p key={u.id} className="mt-2 text-sm text-render-muted">
+          {u.id === own ? "Scholars read this piece here too, but" : `Scholars also read ${u.form} here (${u.means}), but`} Lawson's spelling doesn't show it.
+        </p>
+      ))}
+    </>
+  );
+}
+
+function LawsonWords({ words, own, title = "Lawson's words that have it", onGo }: { words?: Item["words"]; own?: string; title?: string; onGo?: (id: string) => void }) {
   if (!words?.length) return null;
   return (
-    <Block title="Lawson's words that have it">
+    <Block title={title}>
       <ul className="divide-y divide-white/[0.08]">
         {words.map((w) => (
-          <li key={w.form} className="flex flex-wrap items-baseline gap-x-3 py-2 first:pt-0">
-            <span className="text-lg font-semibold">{w.form}</span>
-            {w.gloss && <span>{w.gloss}</span>}
-            <span className="text-sm text-render-muted sm:ml-auto">{w.letters ? `written ${w.letters}` : "not visible in his spelling"}</span>
-            {w.print && <Print>{w.print}</Print>}
+          <li key={w.form} className="py-4 first:pt-0">
+            <p className="flex flex-wrap items-baseline gap-x-3">
+              <span className="text-lg font-semibold">{w.form}</span>
+              {w.gloss && <span>{w.gloss}</span>}
+              {w.print && <Print>{w.print}</Print>}
+            </p>
+            {(w.parts.length > 1 || w.unseen.length > 0) && <Divided word={w} own={own} onGo={onGo} />}
           </li>
         ))}
       </ul>
@@ -391,17 +438,17 @@ function LawsonWords({ words }: { words?: Item["words"] }) {
 }
 
 /** What is needed to judge a relative, and nothing else: Lawson's words with the piece, and the sister language's words beside them. */
-export function RelativeEvidence({ piece }: { piece: Item }) {
+export function RelativeEvidence({ piece, onGo }: { piece: Item; onGo?: (id: string) => void }) {
   return (
     <div className="text-[15px] leading-relaxed">
-      <LawsonWords words={piece.words} />
+      <LawsonWords words={piece.words} own={piece.id} onGo={onGo} />
       {piece.catawba && <CatawbaMatch match={piece.catawba} />}
     </div>
   );
 }
 
 /** What stands behind a piece, a sound, a joining rule or a possible explanation. `relative` is the question about its Catawba match. */
-export function ItemEvidence({ item, relative }: { item: Item; relative?: ReactNode }) {
+export function ItemEvidence({ item, relative, onGo }: { item: Item; relative?: ReactNode; onGo?: (id: string) => void }) {
   const rules = item.rules ?? [];
   const cites = item.cites ?? [];
   return (
@@ -417,7 +464,12 @@ export function ItemEvidence({ item, relative }: { item: Item; relative?: ReactN
           <Spellings item={item} />
         </Block>
       )}
-      <LawsonWords words={item.words} />
+      <LawsonWords words={item.words} own={item.id} title={item.kind === "rest" ? "The word it's in" : undefined} onGo={onGo} />
+      {item.known && (
+        <Block title="What is known">
+          <p className="max-w-3xl">{item.known}</p>
+        </Block>
+      )}
       {item.community && (
         <Block title="In the community word list or guide">
           <p>{item.community}</p>

@@ -12,7 +12,7 @@ import { useReviewCounts } from "../context/ReviewCounts";
 
 const TABS = [
   { id: "parts", label: "Word parts" },
-  { id: "words", label: "Unexplained words" },
+  { id: "words", label: "Not explained yet" },
   { id: "suggested", label: "Suggested words" }, // the server sends only those whose pieces are all agreed
 ];
 
@@ -76,10 +76,10 @@ const INTRO: Record<string, { ask: string; read: string; about: string; how?: st
     tip: "Knowing the pieces isn't enough: they have to go in the right order, with the right endings. Agreeing on this keeps new words built the Woccon way, not the English or Catawba way.",
   },
   words: {
-    ask: "Do you know a related word in any language, or see pieces inside one?",
-    read: "Words nobody has explained yet",
+    ask: "Do you know a related word in any language, or what a part means?",
+    read: "Parts and words nobody has explained yet",
     about:
-      "Lawson wrote these down with their meanings. Nobody has split them or matched them to a related word in the sources we hold. Possible explanations sit under their word. None is proven, and none is used to make a word. Words are spelled as in Rebecca Fecher's English-Woccon list, with the 1709 print beneath where it differs.",
+      "First come parts left over in words that are otherwise explained, then whole words. Nobody has split those words or matched them to a related word in the sources we hold. Possible explanations sit under their word. None is proven, and none is used to make a word. Words are spelled as in Rebecca Fecher's English-Woccon list, with the 1709 print beneath where it differs.",
     tip: "Each of these may hide pieces we don't know about. One good explanation can give us a new piece, and a new piece can help explain other words or build missing ones.",
   },
 };
@@ -90,6 +90,7 @@ const ASK: Record<Item["kind"], string> = {
   sound: "Is the sound right, and are the spellings believable?",
   join: "Does this hold?",
   word: "Can you explain this word?",
+  rest: "Do you know what this part means?",
   lead: "Is this explanation likely?",
   relative: "Is it the same word in origin?",
 };
@@ -101,7 +102,7 @@ type Show = "all" | "open" | "answered" | "unsettled";
 function download(sections: Section[], answers: Answer[]) {
   // A leading = + - or @ would run as a formula in a spreadsheet, so those cells get a quote in front.
   const cell = (v: string) => `"${(/^[=+\-@\t\r]/.test(v) ? `'${v}` : v).replace(/"/g, '""')}"`;
-  const at = new Map(sections.flatMap((s) => s.items.map((i) => [i.id, { item: i, cells: [s.label, i.title, i.sub] }] as const)));
+  const at = new Map(sections.flatMap((s) => s.items.map((i) => [i.id, { item: i, cells: [s.label, i.heading ? `${i.heading} (${i.title})` : i.title, i.sub || (i.words ?? []).map((w) => `in ${w.form}, ${w.gloss}`).join("; ")] }] as const)));
   const rows = answers.map((a) => [
     ...(at.get(a.item_id)?.cells ?? ["No longer on the page", a.item_id, ""]),
     a.who,
@@ -128,16 +129,21 @@ function download(sections: Section[], answers: Answer[]) {
 function Row({ item, hint, mine, decision, open, onToggle, children }: { item: Item; hint?: string; mine?: Answer; decision?: Decision; open: boolean; onToggle: () => void; children: ReactNode }) {
   const { canAnswer } = useAuth();
   const leads = item.leads?.length ?? 0;
-  const aside = hint ?? (item.kind === "sound" ? item.spellings?.filter((s) => s.letters !== "not written").map((s) => s.letters).slice(0, 5).join(", ") : item.kind === "part" ? ((item.words?.length ?? 0) > 1 ? `In ${item.words!.map((w) => (w.gloss ? `${w.form} ‘${w.gloss}’` : w.form)).join(", ")}` : item.standing) : "");
+  const aside = hint ?? (item.kind === "sound" ? item.spellings?.filter((s) => s.letters !== "not written").map((s) => s.letters).slice(0, 5).join(", ") : item.kind === "part" || item.kind === "rest" ? ((item.words?.length ?? 0) > 0 ? `In ${item.words!.map((w) => (w.gloss ? `${w.form} ‘${w.gloss}’` : w.form)).join(", ")}` : item.standing) : "");
   return (
     <article id={item.id} className={`panel-card scroll-mt-20 lg:scroll-mt-6 ${open ? "border-white/[0.16]" : ""}`}>
       <button type="button" aria-expanded={open} onClick={onToggle} className="flex w-full items-center gap-4 px-5 py-4 text-left">
         <span className="min-w-0 flex-1">
           <span className="flex flex-wrap items-baseline gap-x-3">
-            <Form className={item.kind === "join" ? "text-base !font-medium leading-snug" : "text-xl"}>{item.title}</Form>
+            <Form className={item.kind === "join" ? "text-base !font-medium leading-snug" : "text-xl"}>{item.heading || item.title}</Form>
             {item.sub && <span className="min-w-0 text-[15px] text-render-text/85">{item.sub}</span>}
           </span>
           {item.print && <Print>{item.print}</Print>}
+          {item.heading && (
+            <span className="mt-0.5 block text-sm text-render-muted">
+              {(item.also?.length ?? 0) > 0 && `Also written ${item.also!.join(", ")}. `}Worked-out form <Form className="!font-medium">{item.title}</Form>
+            </span>
+          )}
           {aside && <span className="mt-0.5 block text-sm text-render-muted">{item.kind === "sound" ? `Lawson wrote ${aside}` : aside}</span>}
           {leads > 0 && (
             <span className="mt-0.5 block text-sm text-woccon">
@@ -275,6 +281,14 @@ export default function Reconstruction() {
     window.scrollTo({ top: 0 });
   };
 
+  // From a part of a divided word to that part's own entry, wherever it is listed.
+  const open = (id: string) => {
+    go(id.startsWith("rest:") ? { tab: "words" } : { tab: "parts", part: "parts" });
+    setShows((old) => ({ ...old, rest: "all" }));
+    setOpened((old) => [...old.filter((x) => x !== id), id]);
+    setTarget(id);
+  };
+
   // One suggested word at a time, on its own page.
   const at = tab.id === "suggested" ? section.items.findIndex((i) => i.id === params.get("word")) : -1;
   if (at >= 0) {
@@ -327,10 +341,12 @@ export default function Reconstruction() {
   }
 
   const leads = new Map((sections.find((s) => s.id === "leads")?.items ?? []).map((l) => [l.id, l]));
-  const linked = new Set(section.items.flatMap((i) => i.leads ?? []));
-  // Unexplained words end with the possible explanations that aren't about one of them.
-  const entries = tab.id === "words" ? [...section.items, ...[...leads.values()].filter((l) => !linked.has(l.id))] : section.items;
-  const everything = tab.id === "words" ? [...section.items, ...leads.values()] : section.items;
+  const rests = tab.id === "words" ? sections.find((s) => s.id === "rests")?.items ?? [] : [];
+  const asked = [...rests, ...section.items];
+  const linked = new Set(asked.flatMap((i) => i.leads ?? []));
+  // Not explained yet: the leftover parts, then whole words. The list ends with the possible explanations that aren't about one of them.
+  const entries = tab.id === "words" ? [...asked, ...[...leads.values()].filter((l) => !linked.has(l.id))] : section.items;
+  const everything = tab.id === "words" ? [...asked, ...leads.values()] : section.items;
 
   // Pieces seen in two or more of Lawson's words come first, and are what the count is about until they're all answered.
   const start = tab.id === "parts" && part.id === "parts" ? strongest.flatMap((id) => section.items.find((i) => i.id === id) ?? []) : [];
@@ -351,7 +367,7 @@ export default function Reconstruction() {
   const words = (i: Item) => {
     const p = pieces.get(i.part ?? "") ?? i;
     const forms = i.kind === "relative" ? p.catawba?.forms.map((f) => `${f.form} ${f.gloss}`) : [];
-    return [i.title, i.sub, i.print ?? "", ...(p.words ?? []).map((w) => `${w.form} ${w.print} ${w.gloss}`), ...(forms ?? [])].join(" ");
+    return [i.title, i.heading ?? "", ...(i.also ?? []), i.sub, i.print ?? "", ...(p.words ?? []).map((w) => `${w.form} ${w.print} ${w.gloss}`), ...(forms ?? [])].join(" ");
   };
   const items = entries.filter(
     (i) =>
@@ -385,9 +401,9 @@ export default function Reconstruction() {
       onToggle={() => setOpened((old) => (old.includes(i.id) ? old.filter((x) => x !== i.id) : [...old, i.id]))}
     >
       {i.kind === "relative" ? (
-        <RelativeEvidence piece={pieces.get(i.part!)!} />
+        <RelativeEvidence piece={pieces.get(i.part!)!} onGo={open} />
       ) : (
-        <ItemEvidence item={i} relative={i.kind === "part" && relativeOf.has(i.id) ? besidePiece(relativeOf.get(i.id)!) : undefined} />
+        <ItemEvidence item={i} onGo={open} relative={i.kind === "part" && relativeOf.has(i.id) ? besidePiece(relativeOf.get(i.id)!) : undefined} />
       )}
       {nested(i).map((l) =>
         home.get(l.id) === i.id ? (
@@ -524,7 +540,22 @@ export default function Reconstruction() {
           ) : null
         )
       ) : (
-        <div className="mt-7 space-y-2.5">{items.map(row)}</div>
+        [
+          { id: "rests", label: "Parts of words", here: items.filter((i) => i.kind === "rest") },
+          { id: "whole", label: rests.length ? "Whole words" : "", here: items.filter((i) => i.kind !== "rest") },
+        ].map((g) =>
+          g.here.length ? (
+            <section key={g.id} className="mt-7">
+              {g.label && (
+                <h2 className="section-title mb-4 flex items-center gap-2">
+                  {g.label}
+                  <span className="count-pill">{g.here.length}</span>
+                </h2>
+              )}
+              <div className="space-y-2.5">{g.here.map(row)}</div>
+            </section>
+          ) : null
+        )
       )}
       {items.length === 0 && <EmptyState message={section.id === "relatives" && show === "open" && !want ? "Nothing left for you here. Choose All entries to look back." : "Nothing matches."} />}
     </div>

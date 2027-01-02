@@ -194,7 +194,7 @@ The staging files themselves are only changed by hand: save `GET /api/catawba-re
 
 ### Reconstruction page
 
-`/panel/reconstruction` has the word parts, sounds and joining statements, and the unexplained Lawson words with any possible explanation, for everyone who is signed in; community members only read.
+`/panel/reconstruction` has the word parts, sounds and joining statements, and the parts and whole Lawson words nobody has explained, with any possible explanation, for everyone who is signed in; community members only read.
 Pieces seen in two or more of Lawson's words come first (`strongest` in `word_review.json`), and the menu number counts the ones you haven't answered.
 
 **Settling a piece.** An admin sees everyone's answers on a piece and marks it agreed, not agreed or needs more evidence, always with a reason (`PUT /api/word-review/decision`). No number of answers is required; the box shows how many there are.
@@ -219,10 +219,14 @@ On each entry a reviewer agrees, disagrees or is unsure (or has an idea about an
 - Below that is **The older form**: what scholars have published for the word behind it, what that rests on and what is open, from `woccon_language/piece_older_forms.json`. A form has to be in the source it names
   (`python -m woccon_reconstruction.piece_older`). Under it, for the 18 pieces seen in two or more of Lawson's words, is **our draft** (`woccon_language/piece_older_drafts.json`), in its own dashed box and marked for linguists to judge: the form or why there is none, the records it
   rests on, and what is open. The check refuses a draft that claims to be surer than its records allow. Adding either doesn't undo people's answers on the piece. Test: `python scripts/test_piece_older.py`.
-- The entries come from `woccon_language/word_review.json`. After changing `part_inventory.json`, `piece_matches.json`, `piece_older_forms.json`, `piece_older_drafts.json`, `suggested_words.json`, `word_parts.json`, the rules or the spelling key, run
+- The entries come from `woccon_language/word_review.json`. After changing `part_inventory.json`, `piece_matches.json`, `piece_older_forms.json`, `piece_older_drafts.json`, `suggested_words.json`, `word_parts.json`, `word_divisions.json`, `lawson_print.json`, the rules or the spelling key, run
   `python scripts/build_word_review.py`. It refuses to write a word held back for the locked test. Don't edit the file by hand.
 - Lawson's words are shown in Rebecca Fecher's English-Woccon spelling, with the 1709 print in small type where it differs. Both come from `woccon_language/lawson_print.json`;
   the build stops if a word on the page isn't in it. Entry ids keep the older spelling, because answers hang on them.
+- **Every word is shown whole.** Each piece lists Lawson's words cut into all their parts, and tapping a part opens its own entry. The cuts are in `woccon_language/word_divisions.json`: which parts a word has comes from
+  the scholars (`word_parts.json`), and which letters go with which part is ours. The build stops if the letters don't add up to the word or the file disagrees with `part_inventory.json`.
+  A piece is headed by its Woccon spelling (*seunne*), with the worked-out form (*í·suwą*) in small type.
+- **Not explained yet** lists the parts left over in words that are otherwise explained (`"open": true` in that file, each with what is known and its source), then the whole words nobody has explained.
 - Test: `python scripts/test_word_review.py`.
 
 ### Email (invites and password reset)

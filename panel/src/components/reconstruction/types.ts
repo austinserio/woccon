@@ -30,18 +30,30 @@ export interface OlderDraft {
   rests_on: { label: string; forms: { form: string; by: string }[] }[];
 }
 
+/** One of Lawson's words cut into its parts, in order. */
+export interface DividedWord {
+  form: string;
+  print: string;
+  gloss: string;
+  parts: { letters: string; means: string; id: string; open: boolean }[]; // id: its entry on this page, if it has one
+  unseen: { form: string; means: string; id: string }[]; // parts scholars read in it that the spelling doesn't show
+}
+
 export interface Item {
   id: string;
   version: string;
-  kind: "suggest" | "sound" | "part" | "join" | "word" | "lead" | "relative";
+  kind: "suggest" | "sound" | "part" | "join" | "word" | "rest" | "lead" | "relative";
   title: string;
+  heading?: string; // a piece or its relative: the spelling Woccon words have, shown first; `title` is then the worked-out form
+  also?: string[]; // its other spellings
   sub: string;
   total?: number;
   spellings?: { letters: string; count: number; words: string[] }[];
   place?: string;
   standing?: string;
   print?: string; // what Lawson's 1709 book has, where the English-Woccon spelling shown differs
-  words?: { form: string; print: string; gloss: string; letters: string }[];
+  words?: DividedWord[];
+  known?: string; // a part nobody has explained: what has been said about it
   community?: string;
   note?: string;
   building?: boolean;
@@ -136,7 +148,7 @@ export function verdictLabel(item: Item | undefined, v: Verdict) {
 
 /** What an answer can be: some entries ask for an idea rather than whether something is right. */
 export function verdictsFor(item: Item): Verdict[] {
-  return item.kind === "word" || item.match === "other" ? ["idea", "none"] : ["agree", "disagree", "unsure"];
+  return item.kind === "word" || item.kind === "rest" || item.match === "other" ? ["idea", "none"] : ["agree", "disagree", "unsure"];
 }
 
 export function decidedLabel(item: Item, d: DecisionValue) {

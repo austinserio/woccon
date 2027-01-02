@@ -6,7 +6,7 @@
 
 The live site doesn't have the files that say which words are held back for the locked test, so the list is made here,
 where they are. It stops if a held-back word would be shown. Run it again after changing part_inventory.json,
-piece_matches.json, piece_older_forms.json, piece_older_drafts.json, word_parts.json, suggested_words.json, the rules or the spelling key.
+piece_matches.json, piece_older_forms.json, piece_older_drafts.json, word_parts.json, word_divisions.json, lawson_print.json, suggested_words.json, the rules or the spelling key.
 """
 import collections
 import hashlib
@@ -212,9 +212,59 @@ def spellings():
     return out
 
 
-def respell(sections):
+def divisions(parts):
+    """{plain spelling: how the word is cut up}, each part with its letters, its meaning and the entry it has on the page; `open` is a part nobody has explained.
+
+    Stops if the letters don't add up to the word, or if this and the inventory disagree on which pieces a word holds."""
+    S, out, bad = spellings(), {}, []
+    has = collections.defaultdict(list)
+    for p, i in zip(pi.parts(), parts):
+        for w, x in p["words"].items():
+            has[ev.bare(w)].append((p["piece"], x, i))
+    for d in ev.read(ev.LANG / "word_divisions.json")["words"]:
+        w = ev.bare(d["lawson"])
+        here, used, row = {n: (x, i) for n, x, i in has.pop(w, [])}, set(), []
+        if "".join(p["letters"] for p in d["parts"]) != S[w][0]:
+            bad.append(f"{d['lawson']}: the parts don't add up to {S[w][0]}")
+        for p in d["parts"]:
+            letters = p["letters"].strip(" -")
+            if "piece" in p:
+                if p["piece"] not in here:
+                    bad.append(f"{d['lawson']}: {p['piece']} isn't in the inventory for this word")
+                    continue
+                x, i = here[p["piece"]]
+                if w == ev.bare(S[w][0]) and not (x and ev.bare(x) in ev.bare(letters)):
+                    bad.append(f"{d['lawson']}: the inventory has {x or 'no letters'} for {p['piece']}, not {letters}")
+                used.add(p["piece"])
+                row.append({"letters": letters, "means": i["sub"], "id": i["id"], "open": False})
+            else:
+                row.append({"letters": letters, "means": p.get("means", ""), "id": f"rest:{w}:{ev.bare(letters)}" if p.get("open") else "", "open": bool(p.get("open"))})
+        unseen = d.get("unseen", [])
+        if set(here) != used | set(unseen) or any(here[n][0] for n in unseen if n in here):
+            bad.append(f"{d['lawson']}: the inventory has {sorted(here)}")
+        if any(p["open"] for p in row) != bool(d.get("says") and d.get("cite")):
+            bad.append(f"{d['lawson']}: a part nobody has explained needs what is known and its source")
+        out[w] = {**d, "row": row, "unseen": [{"form": n, "means": here[n][1]["sub"], "id": here[n][1]["id"]} for n in unseen if n in here]}
+    bad += [f"{w}: not divided in word_divisions.json" for w in has]
+    if bad:
+        raise SystemExit("word_divisions.json: " + "; ".join(bad))
+    return out
+
+
+def heading(p):
+    """(the piece as Woccon words spell it, its other spellings): the community's spelling where Lawson's words have it, else the one seen most."""
+    seen = collections.Counter(ev.bare(w["letters"]) for w in p["words"] if w["letters"])
+    if not seen:
+        return "", []
+    ours = [x.strip() for x in re.split(r"[/,]", p["community"]) if ev.bare(x) in seen]
+    top = ours[0].strip("-") if ours else min(seen, key=lambda x: (-seen[x], len(x)))
+    mark = {"ending": "-{}", "opening": "{}-"}.get(p["place"], "{}").format
+    return mark(top), [mark(x) for x in seen if x != ev.bare(top)]
+
+
+def respell(sections, D):
     """Puts those spellings on the page. Done after the versions are worked out: a new spelling of the same word doesn't undo an answer."""
-    S = spellings()
+    S, pieces = spellings(), {i["id"]: i for s in sections if s["id"] == "parts" for i in s["items"]}
 
     def of(w):
         if ev.bare(w) not in S:
@@ -225,11 +275,15 @@ def respell(sections):
         if i["kind"] in ("word", "lead"):
             got = [of(w) for w in lead.get(i["id"], [i["title"]])]
             i["title"], i["print"] = ", ".join(f for f, _ in got), "; ".join(p for _, p in got if p)
-        elif i["kind"] == "part":
-            i["words"] = [{"form": of(w["lawson"])[0], "print": of(w["lawson"])[1], "gloss": w["gloss"], "letters": w["letters"]} for w in i["words"]]
-            for r in (i["draft"] or {"rests_on": []})["rests_on"]:
+        elif i["kind"] in ("part", "rest"):
+            if i["kind"] == "part":
+                i["heading"], i["also"] = heading(i)
+            i["words"] = [{"form": of(w["lawson"])[0], "print": of(w["lawson"])[1], "gloss": w["gloss"], "parts": D[ev.bare(w["lawson"])]["row"], "unseen": D[ev.bare(w["lawson"])]["unseen"]} for w in i["words"]]
+            for r in (i.get("draft") or {"rests_on": []})["rests_on"]:
                 if r["label"] == "Lawson":
                     r["forms"] = [{"form": of(f["form"])[0], "by": of(f["form"])[1]} for f in r["forms"]]
+        elif i["kind"] == "relative":
+            i["heading"] = pieces[i["part"]]["heading"]
         elif i["kind"] == "sound":
             for r in i["spellings"]:
                 r["words"] = [f + (f" ({p})" if p else "") for f, p in map(of, r["words"])]
@@ -256,11 +310,14 @@ def build():
         for w in l["lawson"]:
             by[ev.bare(w)].append(x["id"])
     words = [{"id": f"word:{ev.bare(f)}", "kind": "word", "title": f, "sub": g, "leads": by[ev.bare(f)]} for f, g in sorted(wp.unexplained(), key=lambda w: w[1].lower())]
+    D = divisions(parts)
+    rests = [{"id": p["id"], "kind": "rest", "title": p["letters"], "sub": "", "words": [{"lawson": d["lawson"], "gloss": means[w]}], "known": readable(d["says"]), "cites": [cite(c) for c in d["cite"]], "leads": by[w]}
+             for w, d in D.items() for p in d["row"] if p["open"]]
     # the same pieces, asked only about their Catawba match; a piece held back for the test isn't asked about
     relatives = [{"id": "relative:" + p["id"].removeprefix("part:"), "kind": "relative", "title": p["title"], "sub": p["sub"], "part": p["id"], "match": p["catawba"]["answer"]}
                  for a in RELATIVES for p in parts if p["catawba"] and p["catawba"]["answer"] == a]
     sections = [{"id": "suggested", "label": "Suggested words", "items": suggested()}, {"id": "sounds", "label": "Sounds", "items": sounds()}, {"id": "parts", "label": "Word parts", "items": parts}, {"id": "relatives", "label": "Relatives", "items": relatives}, {"id": "joining", "label": "How parts join", "items": joins},
-                {"id": "words", "label": "Unexplained words", "items": words}, {"id": "leads", "label": "Leads", "items": leads}]
+                {"id": "rests", "label": "Unexplained parts", "items": rests}, {"id": "words", "label": "Unexplained words", "items": words}, {"id": "leads", "label": "Leads", "items": leads}]
     # where reviewers start: pieces seen in two or more of Lawson's words, most words first, those not used for building last
     strongest = [i["id"] for i in sorted((i for i in parts if len(i["words"]) > 1), key=lambda i: (not i["building"], -len(i["words"])))]
     items = [i for s in sections for i in s["items"]]
@@ -273,7 +330,7 @@ def build():
         # an answer on a relative is about Lawson's words and the match, so a change in either asks again
         # an older form is built on the piece, so adding one doesn't undo what people said about the piece itself
         i["version"] = hashlib.sha1(json.dumps({k: v for k, v in i.items() if k not in ("older", "draft")} | evidence.get(i["id"], {}), ensure_ascii=False, sort_keys=True).encode()).hexdigest()[:12]
-    respell(sections)
+    respell(sections, D)
     for i in items:
         if names_held_back(json.dumps(i, ensure_ascii=False), held):
             raise SystemExit(f"{i['id']} would show a word held back for the test")

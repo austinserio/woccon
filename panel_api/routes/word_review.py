@@ -36,7 +36,7 @@ def content() -> dict:
 
 
 def _choices(item: dict) -> tuple:
-    return IDEAS if item["kind"] == "word" or item.get("match") == "other" else AGREE
+    return IDEAS if item["kind"] in ("word", "rest") or item.get("match") == "other" else AGREE
 
 
 def _agreed(db) -> set[str]:
