@@ -62,6 +62,7 @@ def _get_g2p():
 SYLLABLES = {
     "ay": "A", "ayk": "Ak", "ayn": "An", "ayp": "Ap", "ayt": "At",
     "nah": "nɑ", "wahy": "wI", "woch": "wOʧ", "ttay": "tA", "k": "k",
+    "chk": "ʧk", "pohs": "pOs", "reen": "ɹin",
 }
 
 

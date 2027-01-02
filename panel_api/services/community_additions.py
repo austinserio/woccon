@@ -12,6 +12,7 @@ from typing import Any, Dict, List, Optional
 from sqlalchemy.orm import Session
 
 from panel_api.db import CanonicalLexicon, SourceDocument
+from panel_api.services.pronunciation import normalize_pronunciation
 from panel_api.services.lexicon_classifier import apply_lexicon_classification
 from panel_api.services.vocab_match import fuzzy_woccon_key, normalize_woccon
 
@@ -59,7 +60,7 @@ def _form(woccon: str) -> tuple:
 
 def apply_community_additions(db: Session) -> Dict[str, int]:
     """Add what is missing and link the older spellings under the newer ones. Safe to run again."""
-    stats = {"entries": 0, "already_listed": 0, "created": 0, "kept": 0, "older_spellings_linked": 0}
+    stats = {"entries": 0, "already_listed": 0, "created": 0, "kept": 0, "older_spellings_linked": 0, "guides_set": 0}
     entries = load_additions()
     if not entries:
         return stats
@@ -99,6 +100,11 @@ def apply_community_additions(db: Session) -> Dict[str, int]:
                 db.add(head)
                 rows.append(head)
             db.flush()
+        if not normalize_pronunciation(head.pronunciation):  # one a person has typed in the portal stands
+            same_word = (normalize_pronunciation(r.pronunciation) for r in rows if r is not head and _form(r.woccon) == _form(woccon))
+            guide = e.get("guide") or next((g for g in same_word if g), None)
+            stats["guides_set"] += head.pronunciation != guide
+            head.pronunciation = guide
         if not e.get("replaces"):
             continue
         words = set(_gloss(english).split())
@@ -111,6 +117,13 @@ def apply_community_additions(db: Session) -> Dict[str, int]:
             r.is_base_entry, r.base_entry_id = False, head.id
             r.base_match_score, r.base_match_method = 1.0, METHOD
             stats["older_spellings_linked"] += 1
+    # The same word with another meaning is said the same way: Mo "yes" and mo "good".
+    guides = {_form(e["woccon"]): e["guide"] for e in entries if e.get("guide")}
+    for r in rows:
+        if r.is_base_entry and (r.source == "english_woccon" or r.source_document_id in sheets) and not normalize_pronunciation(r.pronunciation):
+            guide = guides.get(_form(r.woccon))
+            stats["guides_set"] += bool(guide)
+            r.pronunciation = guide
     db.commit()
     log.info("Community additions: %s", stats)
     return stats

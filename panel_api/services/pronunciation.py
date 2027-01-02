@@ -6,6 +6,8 @@ from pathlib import Path
 
 _SOUND_GUIDES = Path(__file__).resolve().parents[2] / "woccon_language" / "sound_guides.json"
 _MULTI_ALT_RE = re.compile(r"\s+or\s+", re.I)
+# Remarks in the word lists' parentheses, read as guides by mistake: (because -re is "he is"), (reduplication as is Woccon way, ...)
+_REMARK_RE = re.compile(r"[\u201c\u201d\"]|\b(?:because|reduplication|literally|using)\b", re.I)
 _HYPHENATED_GUIDE_RE = re.compile(r"^[a-z][a-z-]*$", re.I)
 
 
@@ -43,6 +45,8 @@ def normalize_pronunciation(value: str | None) -> str | None:
         s = s[1:-1].strip()
     # Collapse internal whitespace
     s = re.sub(r"\s+", " ", s).strip()
+    if _REMARK_RE.search(s):
+        return None
     return _corrected_guides().get(s, s) or None
 
 

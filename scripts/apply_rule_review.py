@@ -93,8 +93,14 @@ def close_waiting(db, corr):
 
 
 def fix_db(db, corr):
-    from panel_api.db import CanonicalRule as Rule, PendingRule
+    from panel_api.db import CanonicalRule as Rule, PendingRule, SourceDocument
     from panel_api.services.duplicates import normalize_text
+
+    def of_type(kind):      # for a source with no link, such as Rebecca Fecher's list
+        doc = db.query(SourceDocument).filter(SourceDocument.source_type == kind).first()
+        if doc is None:
+            raise SystemExit(f"no {kind} document yet: run scripts/apply_community_additions.py first")
+        return doc.id
 
     changed, missing = 0, []
     rows, doc_of = {}, {}
@@ -141,7 +147,8 @@ def fix_db(db, corr):
                        "pos_tag": a["pos_tag"], "provenance_status": "verified",
                        "source_url": src.source_url if src else None,
                        "source_document_id": src.source_document_id if src else None, **own,
-                       **({"source_document_id": doc_of.get(own["source_url"])} if "source_url" in own else {})}))
+                       **({"source_document_id": doc_of.get(own["source_url"])} if "source_url" in own else {}),
+                       **({"source_document_id": of_type(a["source_type"])} if "source_type" in a else {})}))
         changed += 1
     return changed, missing
 

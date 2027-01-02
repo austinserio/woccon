@@ -1,33 +1,6 @@
 {
   "version": 2,
   "entries": {
-    "7f525154e857f3d57a641a83dddc584f42addc6a": {
-      "hash": "7f525154e857f3d57a641a83dddc584f42addc6a",
-      "filename": "-re - He-is (ray)__2.mp3",
-      "woccon": "-re",
-      "english": "He is",
-      "pronunciation": "ray",
-      "kokoro_text": "[ray](/ɹA/)",
-      "tts_text": "[ray](/ɹA/)",
-      "woccon_ids": [
-        "-re"
-      ],
-      "lexicon_rows": [
-        {
-          "id": "-re",
-          "woccon": "-re",
-          "english": "He is"
-        },
-        {
-          "id": "-re",
-          "woccon": "-re",
-          "english": "There are"
-        }
-      ],
-      "voice": "af_heart",
-      "speed": 0.8,
-      "model": "Kokoro-82M"
-    },
     "1ebda951b2048b40f68dec3d8c16abff28755ab9": {
       "hash": "1ebda951b2048b40f68dec3d8c16abff28755ab9",
       "filename": "-wa - Theirs (wa)__2.mp3",
@@ -77,50 +50,6 @@
           "id": "atter",
           "woccon": "atter",
           "english": "Swan"
-        }
-      ],
-      "voice": "af_heart",
-      "speed": 0.8,
-      "model": "Kokoro-82M"
-    },
-    "6750b177c75af62f338ef160d72bea7ef7b3d276": {
-      "hash": "6750b177c75af62f338ef160d72bea7ef7b3d276",
-      "filename": "aucummato - History (a-oo-coo-ma-toh)__2.mp3",
-      "woccon": "aucummato",
-      "english": "History",
-      "pronunciation": "a-oo-coo-ma-toh",
-      "kokoro_text": "[a-oo-coo-ma-toh](/ɐ u ku mɑ tO/)",
-      "tts_text": "[a-oo-coo-ma-toh](/ɐ u ku mɑ tO/)",
-      "woccon_ids": [
-        "aucummato"
-      ],
-      "lexicon_rows": [
-        {
-          "id": "aucummato",
-          "woccon": "aucummato",
-          "english": "History"
-        }
-      ],
-      "voice": "af_heart",
-      "speed": 0.8,
-      "model": "Kokoro-82M"
-    },
-    "8045dde65876b8e56641a5eaffca3de2f98e9553": {
-      "hash": "8045dde65876b8e56641a5eaffca3de2f98e9553",
-      "filename": "aucummato - Remember-it (ahw-choo-mah-toh)__2.mp3",
-      "woccon": "aucummato",
-      "english": "Remember it",
-      "pronunciation": "ahw-choo-mah-toh",
-      "kokoro_text": "[ahw-choo-mah-toh](/ɑwə ʧu mɑ tO/)",
-      "tts_text": "[ahw-choo-mah-toh](/ɑwə ʧu mɑ tO/)",
-      "woccon_ids": [
-        "aucummato"
-      ],
-      "lexicon_rows": [
-        {
-          "id": "aucummato",
-          "woccon": "aucummato",
-          "english": "Remember it"
         }
       ],
       "voice": "af_heart",
@@ -589,28 +518,6 @@
       "speed": 0.8,
       "model": "Kokoro-82M"
     },
-    "82f21483cd65a09ee56f80df80665c57edd60082": {
-      "hash": "82f21483cd65a09ee56f80df80665c57edd60082",
-      "filename": "Hehunahun - Owl (reduplication-as-is-Woccon-way-He-hun-is)__2.mp3",
-      "woccon": "Hehunahun",
-      "english": "Owl",
-      "pronunciation": "reduplication as is Woccon way, He-hun is the Catawba word",
-      "kokoro_text": "[reduplication as is Woccon way, He-hun is the Catawba word](/ɹidupləkAʃən æz ɪz wˈɑkən wA, hˈi hʌn ɪz ðə kˈətɔbə wɜɹd/)",
-      "tts_text": "[reduplication as is Woccon way, He-hun is the Catawba word](/ɹidupləkAʃən æz ɪz wˈɑkən wA, hˈi hʌn ɪz ðə kˈətɔbə wɜɹd/)",
-      "woccon_ids": [
-        "Hehunahun"
-      ],
-      "lexicon_rows": [
-        {
-          "id": "Hehunahun",
-          "woccon": "Hehunahun",
-          "english": "Owl"
-        }
-      ],
-      "voice": "af_heart",
-      "speed": 0.8,
-      "model": "Kokoro-82M"
-    },
     "a9cb53e1324f88b3e66a6de49b41bfb398346833": {
       "hash": "a9cb53e1324f88b3e66a6de49b41bfb398346833",
       "filename": "hooheh - Pine-tree (WHO-hay)__2.mp3",
@@ -723,12 +630,12 @@
     },
     "72b11df0768a9a0b2e75754d93c11c7affe0e8fd": {
       "hash": "72b11df0768a9a0b2e75754d93c11c7affe0e8fd",
-      "filename": "intome-posswa - Hat (een-toh-may-pohs-swah)__2.mp3",
+      "filename": "intome-posswa - Hat (een-toh-may-pohs-swah).mp3",
       "woccon": "intome-posswa",
       "english": "Hat",
       "pronunciation": "een-toh-may-pohs-swah",
-      "kokoro_text": "[een-toh-may-pohs-swah](/in tO mA pOz swɑ/)",
-      "tts_text": "[een-toh-may-pohs-swah](/in tO mA pOz swɑ/)",
+      "kokoro_text": "[een-toh-may-pohs-swah](/in tO mA pOs swɑ/)",
+      "tts_text": "[een-toh-may-pohs-swah](/in tO mA pOs swɑ/)",
       "woccon_ids": [
         "intome-posswa"
       ],
@@ -875,50 +782,6 @@
       "speed": 0.8,
       "model": "Kokoro-82M"
     },
-    "2b3483756c29829de81b21b9588f86ae79a196fe": {
-      "hash": "2b3483756c29829de81b21b9588f86ae79a196fe",
-      "filename": "itto - Moss (eet-toh)__2.mp3",
-      "woccon": "itto",
-      "english": "Moss",
-      "pronunciation": "eet-toh",
-      "kokoro_text": "[eet-toh](/it tO/)",
-      "tts_text": "[eet-toh](/it tO/)",
-      "woccon_ids": [
-        "itto"
-      ],
-      "lexicon_rows": [
-        {
-          "id": "itto",
-          "woccon": "itto",
-          "english": "Moss"
-        }
-      ],
-      "voice": "af_heart",
-      "speed": 0.8,
-      "model": "Kokoro-82M"
-    },
-    "d3f2c02ab2852dcf034116cb8021dbfbfaff937b": {
-      "hash": "d3f2c02ab2852dcf034116cb8021dbfbfaff937b",
-      "filename": "kittape - Tomorrow (keet-tah-pay)__2.mp3",
-      "woccon": "kittape",
-      "english": "Tomorrow",
-      "pronunciation": "keet-tah-pay",
-      "kokoro_text": "[keet-tah-pay](/kit tɑ pA/)",
-      "tts_text": "[keet-tah-pay](/kit tɑ pA/)",
-      "woccon_ids": [
-        "kittape"
-      ],
-      "lexicon_rows": [
-        {
-          "id": "kittape",
-          "woccon": "kittape",
-          "english": "Tomorrow"
-        }
-      ],
-      "voice": "af_heart",
-      "speed": 0.8,
-      "model": "Kokoro-82M"
-    },
     "7ffadb70ceb4e33ab8137c212c1e03935198d8ec": {
       "hash": "7ffadb70ceb4e33ab8137c212c1e03935198d8ec",
       "filename": "kitte - Broken-in-two (ke-TAY)__2.mp3",
@@ -1034,28 +897,6 @@
       "speed": 0.8,
       "model": "Kokoro-82M"
     },
-    "b483ccfe6c863b7ab8588f3033b1f912cb79ec3c": {
-      "hash": "b483ccfe6c863b7ab8588f3033b1f912cb79ec3c",
-      "filename": "mo - Good (because--re-is-he-is)__2.mp3",
-      "woccon": "mo",
-      "english": "Good",
-      "pronunciation": "because -re is “he is”",
-      "kokoro_text": "[because -re is “he is”](/bəkʌz ɹA ɪz “hi ɪz”/)",
-      "tts_text": "[because -re is “he is”](/bəkʌz ɹA ɪz “hi ɪz”/)",
-      "woccon_ids": [
-        "mo"
-      ],
-      "lexicon_rows": [
-        {
-          "id": "mo",
-          "woccon": "mo",
-          "english": "Good"
-        }
-      ],
-      "voice": "af_heart",
-      "speed": 0.8,
-      "model": "Kokoro-82M"
-    },
     "7ee2c0c45e80ed04f817ffafbe29c5c8073fe755": {
       "hash": "7ee2c0c45e80ed04f817ffafbe29c5c8073fe755",
       "filename": "monwittetau - Alligator (mahn-we-tay-ta-oo)__2.mp3",
@@ -1099,28 +940,6 @@
           "id": "more",
           "woccon": "more",
           "english": "Good at"
-        }
-      ],
-      "voice": "af_heart",
-      "speed": 0.8,
-      "model": "Kokoro-82M"
-    },
-    "f162cf0e889a56cc0da2ace2bed86a45eb58d55b": {
-      "hash": "f162cf0e889a56cc0da2ace2bed86a45eb58d55b",
-      "filename": "Morene - Are-you-good (ma-ray-nay)__2.mp3",
-      "woccon": "Morene",
-      "english": "Are you good?",
-      "pronunciation": "ma-ray-nay",
-      "kokoro_text": "[ma-ray-nay](/mɑ ɹA nA/)",
-      "tts_text": "[ma-ray-nay](/mɑ ɹA nA/)",
-      "woccon_ids": [
-        "Morene"
-      ],
-      "lexicon_rows": [
-        {
-          "id": "Morene",
-          "woccon": "Morene",
-          "english": "Are you good?"
         }
       ],
       "voice": "af_heart",
@@ -1789,12 +1608,12 @@
     },
     "9ae124da3f5ad7e94d4e8309ba4f74046a095aed": {
       "hash": "9ae124da3f5ad7e94d4e8309ba4f74046a095aed",
-      "filename": "rockcumne - Mad (roh-chk-choom-nay)__2.mp3",
+      "filename": "rockcumne - Mad (roh-chk-choom-nay).mp3",
       "woccon": "rockcumne",
       "english": "Mad",
       "pronunciation": "roh-chk-choom-nay",
-      "kokoro_text": "[roh-chk-choom-nay](/ɹO siAʧkA ʧum nA/)",
-      "tts_text": "[roh-chk-choom-nay](/ɹO siAʧkA ʧum nA/)",
+      "kokoro_text": "[roh-chk-choom-nay](/ɹO ʧk ʧum nA/)",
+      "tts_text": "[roh-chk-choom-nay](/ɹO ʧk ʧum nA/)",
       "woccon_ids": [
         "rockcumne"
       ],
@@ -2023,50 +1842,6 @@
           "id": "rope-pau",
           "woccon": "rope-pau",
           "english": "Hoe"
-        }
-      ],
-      "voice": "af_heart",
-      "speed": 0.8,
-      "model": "Kokoro-82M"
-    },
-    "5b2f53714ec5da1e2b5728ef818036def12823fa": {
-      "hash": "5b2f53714ec5da1e2b5728ef818036def12823fa",
-      "filename": "ru-roo- - Made-by-hand (rue-RUE)__2.mp3",
-      "woccon": "ru-/roo-",
-      "english": "Made by hand",
-      "pronunciation": "rue/ RUE",
-      "kokoro_text": "[rue/ RUE](/ɹu ɹˈu/)",
-      "tts_text": "[rue/ RUE](/ɹu ɹˈu/)",
-      "woccon_ids": [
-        "ru-/roo-"
-      ],
-      "lexicon_rows": [
-        {
-          "id": "ru-/roo-",
-          "woccon": "ru-/roo-",
-          "english": "Made by hand"
-        }
-      ],
-      "voice": "af_heart",
-      "speed": 0.8,
-      "model": "Kokoro-82M"
-    },
-    "06db89aec18a0e6c0aaa30b4cc5980e50c12ab86": {
-      "hash": "06db89aec18a0e6c0aaa30b4cc5980e50c12ab86",
-      "filename": "ru-roo- - Manufactured-items (rooROH)__2.mp3",
-      "woccon": "ru-/roo-",
-      "english": "Manufactured items",
-      "pronunciation": "roo/ROH",
-      "kokoro_text": "[roo/ROH](/ɹˈu slæʃ ɹO/)",
-      "tts_text": "[roo/ROH](/ɹˈu slæʃ ɹO/)",
-      "woccon_ids": [
-        "ru-/roo-"
-      ],
-      "lexicon_rows": [
-        {
-          "id": "ru-/roo-",
-          "woccon": "ru-/roo-",
-          "english": "Manufactured items"
         }
       ],
       "voice": "af_heart",
@@ -2479,28 +2254,6 @@
       "speed": 0.8,
       "model": "Kokoro-82M"
     },
-    "cc2b0ffb93dcdae99d2d897191cd6c928c0809e3": {
-      "hash": "cc2b0ffb93dcdae99d2d897191cd6c928c0809e3",
-      "filename": "sop - On-top (so-pay).mp3",
-      "woccon": "sop",
-      "english": "On top",
-      "pronunciation": "so-pay",
-      "kokoro_text": "[so-pay](/sO pA/)",
-      "tts_text": "[so-pay](/sO pA/)",
-      "woccon_ids": [
-        "sop"
-      ],
-      "lexicon_rows": [
-        {
-          "id": "sop",
-          "woccon": "sop",
-          "english": "On top"
-        }
-      ],
-      "voice": "af_heart",
-      "speed": 0.8,
-      "model": "Kokoro-82M"
-    },
     "da54b4e6fb0ac02270ece0a7d7a6dfcf2713c4e3": {
       "hash": "da54b4e6fb0ac02270ece0a7d7a6dfcf2713c4e3",
       "filename": "soppe - Feathers (sohp-pay)__2.mp3",
@@ -2877,12 +2630,12 @@
     },
     "1fa19f07fb84bcbcabc98b06b3020161275f8f80": {
       "hash": "1fa19f07fb84bcbcabc98b06b3020161275f8f80",
-      "filename": "tontarinte - How-many (tohn-tah-reen-tay)__2.mp3",
+      "filename": "tontarinte - How-many (tohn-tah-reen-tay).mp3",
       "woccon": "tontarinte",
       "english": "How many",
       "pronunciation": "tohn-tah-reen-tay",
-      "kokoro_text": "[tohn-tah-reen-tay](/tOn tɑ ɹiɛn tA/)",
-      "tts_text": "[tohn-tah-reen-tay](/tOn tɑ ɹiɛn tA/)",
+      "kokoro_text": "[tohn-tah-reen-tay](/tOn tɑ ɹin tA/)",
+      "tts_text": "[tohn-tah-reen-tay](/tOn tɑ ɹin tA/)",
       "woccon_ids": [
         "tontarinte"
       ],
@@ -4061,28 +3814,6 @@
       "speed": 0.8,
       "model": "Kokoro-82M"
     },
-    "81ca5a884b075dffa1e12454933f99a467162bff": {
-      "hash": "81ca5a884b075dffa1e12454933f99a467162bff",
-      "filename": "wąse - Arrow (WAWN-she)__2.mp3",
-      "woccon": "wą'se",
-      "english": "Arrow",
-      "pronunciation": "WAWN-she",
-      "kokoro_text": "[WAWN-she](/wˈɔn ʃi/)",
-      "tts_text": "[WAWN-she](/wˈɔn ʃi/)",
-      "woccon_ids": [
-        "wą'se"
-      ],
-      "lexicon_rows": [
-        {
-          "id": "wą'se",
-          "woccon": "wą'se",
-          "english": "Arrow"
-        }
-      ],
-      "voice": "af_heart",
-      "speed": 0.8,
-      "model": "Kokoro-82M"
-    },
     "3726dee5bece35b1ae7a3f251c98f82886c40389": {
       "hash": "3726dee5bece35b1ae7a3f251c98f82886c40389",
       "filename": "ya-yi- - YoursYour (ya--ye-)__2.mp3",
@@ -4297,28 +4028,6 @@
       "speed": 0.8,
       "model": "Kokoro-82M"
     },
-    "36522cb560d92a9b8c87ee3c2b719897b89b5db8": {
-      "hash": "36522cb560d92a9b8c87ee3c2b719897b89b5db8",
-      "filename": "yauka - A-little-while-ago (ya-oo-ka)__2.mp3",
-      "woccon": "yauka",
-      "english": "A little while ago",
-      "pronunciation": "ya-oo-ka",
-      "kokoro_text": "[ya-oo-ka](/jə u kɑ/)",
-      "tts_text": "[ya-oo-ka](/jə u kɑ/)",
-      "woccon_ids": [
-        "yauka"
-      ],
-      "lexicon_rows": [
-        {
-          "id": "yauka",
-          "woccon": "yauka",
-          "english": "A little while ago"
-        }
-      ],
-      "voice": "af_heart",
-      "speed": 0.8,
-      "model": "Kokoro-82M"
-    },
     "4ea752a888daae3a29d8ac00390d1b9aec0bb84e": {
       "hash": "4ea752a888daae3a29d8ac00390d1b9aec0bb84e",
       "filename": "yauta - Red (yahw-tah)__2.mp3",
@@ -4384,28 +4093,6 @@
           "id": "yehau",
           "woccon": "yehau",
           "english": "Squirrel"
-        }
-      ],
-      "voice": "af_heart",
-      "speed": 0.8,
-      "model": "Kokoro-82M"
-    },
-    "fb2642839e667edc2b91713cdcb023fde94bbdce": {
-      "hash": "fb2642839e667edc2b91713cdcb023fde94bbdce",
-      "filename": "yendare - Fat (yayn-dah-ray)__2.mp3",
-      "woccon": "yendare",
-      "english": "Fat",
-      "pronunciation": "yayn-dah-ray",
-      "kokoro_text": "[yayn-dah-ray](/jAn dɑ ɹA/)",
-      "tts_text": "[yayn-dah-ray](/jAn dɑ ɹA/)",
-      "woccon_ids": [
-        "yendare"
-      ],
-      "lexicon_rows": [
-        {
-          "id": "yendare",
-          "woccon": "yendare",
-          "english": "Fat"
         }
       ],
       "voice": "af_heart",
@@ -4593,28 +4280,6 @@
       "speed": 0.8,
       "model": "Kokoro-82M"
     },
-    "89bf2afca6c024c33d3b34a129ea452cf424ff58": {
-      "hash": "89bf2afca6c024c33d3b34a129ea452cf424ff58",
-      "filename": "yottoha - Yesterday (yoht-toh-hah)__2.mp3",
-      "woccon": "yottoha",
-      "english": "Yesterday",
-      "pronunciation": "yoht-toh-hah",
-      "kokoro_text": "[yoht-toh-hah](/jOt tO hɑ/)",
-      "tts_text": "[yoht-toh-hah](/jOt tO hɑ/)",
-      "woccon_ids": [
-        "yottoha"
-      ],
-      "lexicon_rows": [
-        {
-          "id": "yottoha",
-          "woccon": "yottoha",
-          "english": "Yesterday"
-        }
-      ],
-      "voice": "af_heart",
-      "speed": 0.8,
-      "model": "Kokoro-82M"
-    },
     "8f16126de551b47502c66fade68e14adde734663": {
       "hash": "8f16126de551b47502c66fade68e14adde734663",
       "filename": "yuh - Wind (yuh)__2.mp3",
@@ -4785,50 +4450,6 @@
           "id": "yupyupseunne",
           "woccon": "yupyupseunne",
           "english": "Runlet (tree lined river)"
-        }
-      ],
-      "voice": "af_heart",
-      "speed": 0.8,
-      "model": "Kokoro-82M"
-    },
-    "1d08f4c5e33f39893aa4a3f7cdff64955652c18d": {
-      "hash": "1d08f4c5e33f39893aa4a3f7cdff64955652c18d",
-      "filename": "aucummato - History (aw-choo-ma-toh).mp3",
-      "woccon": "aucummato",
-      "english": "History",
-      "pronunciation": "aw-choo-ma-toh",
-      "kokoro_text": "[aw-choo-ma-toh](/ɔ ʧu mɑ tO/)",
-      "tts_text": "[aw-choo-ma-toh](/ɔ ʧu mɑ tO/)",
-      "woccon_ids": [
-        "aucummato"
-      ],
-      "lexicon_rows": [
-        {
-          "id": "aucummato",
-          "woccon": "aucummato",
-          "english": "History"
-        }
-      ],
-      "voice": "af_heart",
-      "speed": 0.8,
-      "model": "Kokoro-82M"
-    },
-    "ea81e9df6b068fdf518801a97d757b529e06c00e": {
-      "hash": "ea81e9df6b068fdf518801a97d757b529e06c00e",
-      "filename": "aucummato - Remember-it (aw-choo-mah-toh).mp3",
-      "woccon": "aucummato",
-      "english": "Remember it",
-      "pronunciation": "aw-choo-mah-toh",
-      "kokoro_text": "[aw-choo-mah-toh](/ɔ ʧu mɑ tO/)",
-      "tts_text": "[aw-choo-mah-toh](/ɔ ʧu mɑ tO/)",
-      "woccon_ids": [
-        "aucummato"
-      ],
-      "lexicon_rows": [
-        {
-          "id": "aucummato",
-          "woccon": "aucummato",
-          "english": "Remember it"
         }
       ],
       "voice": "af_heart",
@@ -6317,28 +5938,6 @@
           "id": "yauh-he",
           "woccon": "yauh-he",
           "english": "Relatives"
-        }
-      ],
-      "voice": "af_heart",
-      "speed": 0.8,
-      "model": "Kokoro-82M"
-    },
-    "0766e7be06e151a151685f4467d621e78d832bd3": {
-      "hash": "0766e7be06e151a151685f4467d621e78d832bd3",
-      "filename": "yauka - A-little-while-ago (yaw-ka).mp3",
-      "woccon": "yauka",
-      "english": "A little while ago",
-      "pronunciation": "yaw-ka",
-      "kokoro_text": "[yaw-ka](/jɔ kɑ/)",
-      "tts_text": "[yaw-ka](/jɔ kɑ/)",
-      "woccon_ids": [
-        "yauka"
-      ],
-      "lexicon_rows": [
-        {
-          "id": "yauka",
-          "woccon": "yauka",
-          "english": "A little while ago"
         }
       ],
       "voice": "af_heart",

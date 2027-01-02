@@ -85,6 +85,10 @@ au = aw). `normalize_pronunciation()` applies it everywhere, so re-reading the o
 sounds back, and a clip made for an old guide no longer plays. The 79 clips for the changed guides were made on Dec 30, 2026. Clips for the
 old guides are still in the folder, but nothing plays them.
 
+The words Rebecca sent on Dec 30, 2026 came without guides. The `guide` beside each in `woccon_language/community_additions.json` was put together from the
+community's guides for its pieces and the key above, and is waiting for Rebecca to check; change it there, make a new clip, and run
+`scripts/apply_community_additions.py` (it never replaces a guide already in the dictionary, so clear the old one first).
+
 ---
 
 ## CAPS = stress (critical)
