@@ -21,14 +21,14 @@ def check(label: str, cond: bool, detail: str = "") -> None:
 
 
 def test_eye_prefix_collision() -> None:
-    print("\nEye: neetooh (my) vs heetoooh (his) — gloss collision risk")
+    print("\nEye: neetooh (my) vs heetooh (his) — gloss collision risk")
     item = {
         "item_type": "crosscheck",
         "gloss": "Eye",
         "woccon": "neetooh",
         "lawson_form": "neetooh",
-        "rudes_catawba": "heetoooh",
-        "staging_catawba": "heetoooh",
+        "rudes_catawba": "heetooh",
+        "staging_catawba": "heetooh",
         "source_path": "Catawba Language_Gallatin-ArchaeologiaAmericana-Vol2-1836.pdf",
         "match_kind": "exact_gloss+scholar_agree",
         "form_similarity": 1.0,

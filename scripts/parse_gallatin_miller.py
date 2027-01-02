@@ -4,6 +4,9 @@
 Reads vision-OCR cache for Archaeologia Americana Vol. II and extracts tribe #41
 (Catawba, J. L. Miller) from Vocabulary No. I, printed pp. 310–366 (PDF ~352–408).
 
+This was the first reading. It put some words in the wrong column and left out pp. 307–309 and 367, so the staging file
+was corrected against the page on Jan 1, 2027. It no longer replaces a file that holds corrections unless told to.
+
     python scripts/parse_gallatin_miller.py
     python scripts/parse_gallatin_miller.py --cache data/catawba_ocr/Gallatin-ArchaeologiaAmericana-Vol2-1836_p352-408.json
 """
@@ -48,7 +51,7 @@ VII_START = re.compile(r"^VII\.\s*41\b(.*)$", re.I)
 # Fallback: known Miller forms on pages where column OCR collapsed (printed page -> gloss -> regex).
 PAGE_FORM_HINTS = {
     351: [("Cold", r"chehuh\s*chara|chehuhcheara")],
-    363: [("To Eat", r"\bnoyah\b"), ("To Drink", r"\bdehashnowya\b")],
+    363: [("To Eat", r"\bnoyah\b"), ("To Drink", r"\bkorooksa\b")],
 }
 
 
@@ -202,6 +205,7 @@ def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--cache", type=Path, default=DEFAULT_CACHE)
     ap.add_argument("--write", action="store_true", default=True)
+    ap.add_argument("--replace-corrected", action="store_true", help="overwrite the file even though it was corrected against the page")
     args = ap.parse_args()
 
     if not args.cache.exists():
@@ -243,6 +247,9 @@ def main() -> int:
 
     staging_name = "Catawba Language_Gallatin-ArchaeologiaAmericana-Vol2-1836.pdf.json"
     staging_path = STAGING / staging_name
+    if staging_path.exists() and '"corrections"' in staging_path.read_text(encoding="utf-8") and not args.replace_corrected:
+        print(f"Left alone: {staging_path.name} was corrected against the page (see --replace-corrected).", file=sys.stderr)
+        return 1
     staging_path.write_text(json.dumps(out, ensure_ascii=False, indent=2), encoding="utf-8")
     print(f"Wrote {len(unique)} Catawba entries -> {staging_path}")
     return 0
